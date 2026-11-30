@@ -321,7 +321,8 @@ window.OUTILS_VEILLE = [
   "interet": 1,
   "categorie": "Agents & automatisation",
   "videos": [
-   "FpC4SVVjlsw"
+   "FpC4SVVjlsw",
+   "fJTEUyC93jE"
   ]
  },
  {
@@ -739,7 +740,9 @@ window.OUTILS_VEILLE = [
   "interet": 1,
   "categorie": "Agents & automatisation",
   "videos": [
-   "2Ti48KW51Gg"
+   "2Ti48KW51Gg",
+   "BpEiVsIs1yU",
+   "QfrcerXKBtw"
   ]
  },
  {
@@ -769,7 +772,139 @@ window.OUTILS_VEILLE = [
   "interet": 2,
   "categorie": "Développement",
   "videos": [
-   "PBydIj_m5n8"
+   "PBydIj_m5n8",
+   "h3nnaBEEqrY",
+   "CdzKD9v5ysk"
+  ]
+ },
+ {
+  "nom": "Node (n8n Labs)",
+  "quoi": "Agent personnel open source qui agit dans son propre navigateur, avec un coffre à mots de passe et un vérificateur d'actions ; piloté par Telegram, modèle au choix.",
+  "donnees": "Variable",
+  "interet": 2,
+  "categorie": "Agents & automatisation",
+  "videos": [
+   "WP7_dkBXmpk"
+  ]
+ },
+ {
+  "nom": "Claude Ship (/ship)",
+  "quoi": "Commande de Claude Code qui ouvre une pull request et confie relecture, correction et approbation à des agents, selon des règles écrites dans approvals.yml.",
+  "donnees": "En ligne",
+  "interet": 2,
+  "categorie": "Développement",
+  "videos": [
+   "unv8LUwImcs"
+  ]
+ },
+ {
+  "nom": "Install as app (Claude)",
+  "quoi": "Installe sur Windows ou Mac, avec icône et fenêtre, une application créée dans Claude, qui peut utiliser Claude et les connecteurs.",
+  "donnees": "En ligne",
+  "interet": 1,
+  "categorie": "Texte & assistants",
+  "videos": [
+   "U8posHkZxaA"
+  ]
+ },
+ {
+  "nom": "PhoneBox",
+  "quoi": "Transforme un vieux téléphone Android en écran de widgets pour l'ordinateur, dont le suivi des sessions et autorisations de Claude Code.",
+  "donnees": "Local",
+  "interet": 1,
+  "categorie": "Développement",
+  "videos": [
+   "3KBeG9AWyGE"
+  ]
+ },
+ {
+  "nom": "Code Mode (Cloudflare)",
+  "quoi": "Approche de Cloudflare qui remplace de nombreux outils MCP par deux outils pour réduire le contexte consommé par un agent (chiffres de l'éditeur).",
+  "donnees": "En ligne",
+  "interet": 2,
+  "categorie": "Agents & automatisation",
+  "videos": [
+   "RkvvQ2a99uY"
+  ]
+ },
+ {
+  "nom": "Torchada",
+  "quoi": "Adaptateur open source de Moore Threads qui fait tourner du code PyTorch écrit pour CUDA sur ses cartes graphiques, sans réécriture.",
+  "donnees": "Local",
+  "interet": 1,
+  "categorie": "IA locale",
+  "videos": [
+   "9SRmkhbZrts"
+  ]
+ },
+ {
+  "nom": "Stitch (Google)",
+  "quoi": "Outil Google qui génère l'interface d'un site ou d'une application à partir d'un prompt.",
+  "donnees": "En ligne",
+  "interet": 1,
+  "categorie": "Développement",
+  "videos": [
+   "u8BpjVgvrKY"
+  ]
+ },
+ {
+  "nom": "Gemini Canvas",
+  "quoi": "Espace de Gemini qui transforme un document en présentation.",
+  "donnees": "En ligne",
+  "interet": 1,
+  "categorie": "Texte & assistants",
+  "videos": [
+   "u8BpjVgvrKY"
+  ]
+ },
+ {
+  "nom": "PostHog",
+  "quoi": "Analyse d'usage d'un produit (erreurs, replays de session) dont les données peuvent être confiées à un agent de code pour proposer des corrections (sponsor de la vidéo).",
+  "donnees": "En ligne",
+  "interet": 1,
+  "categorie": "Développement",
+  "videos": [
+   "ftexqszrMRY"
+  ]
+ },
+ {
+  "nom": "Free LLM API",
+  "quoi": "Plugin pour Claude Code qui donnerait accès gratuitement à de nombreux modèles avec bascule automatique quand une limite est atteinte (chiffres non vérifiés).",
+  "donnees": "En ligne",
+  "interet": 1,
+  "categorie": "Modèles & accès",
+  "videos": [
+   "fJTEUyC93jE"
+  ]
+ },
+ {
+  "nom": "Claude Mem",
+  "quoi": "Plugin qui donne à Claude Code une mémoire des projets et fichiers d'une session à l'autre.",
+  "donnees": "Variable",
+  "interet": 2,
+  "categorie": "Développement",
+  "videos": [
+   "fJTEUyC93jE"
+  ]
+ },
+ {
+  "nom": "Claude Code Setup",
+  "quoi": "Plugin présenté comme officiel d'Anthropic : lit le code et recommande skills, hooks, sous-agents et serveurs MCP pour le projet.",
+  "donnees": "Variable",
+  "interet": 2,
+  "categorie": "Développement",
+  "videos": [
+   "fJTEUyC93jE"
+  ]
+ },
+ {
+  "nom": "Cloudflare (recherche pour agents)",
+  "quoi": "Option qui indexe un site et l'expose aux agents IA via une adresse de recherche dédiée, avec journal des requêtes (nom exact non donné).",
+  "donnees": "En ligne",
+  "interet": 1,
+  "categorie": "Développement",
+  "videos": [
+   "hog6UN7ChN0"
   ]
  }
 ];
