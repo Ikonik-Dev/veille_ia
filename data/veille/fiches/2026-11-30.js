@@ -1,4 +1,4 @@
-/* Fiches de veille ajoutées le 2026-11-30 (38). Format : voir README. */
+/* Fiches de veille ajoutées le 2026-11-30 (39). Format : voir README. */
 window.VEILLE = (window.VEILLE || []).concat([
  {
   "id": "3KBeG9AWyGE",
@@ -36,7 +36,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 158,
   "lot": "2026-11-30",
   "categorie": "Actualité",
-  "interet": 3,
+  "interet": 2,
   "dev": 1,
   "usages": [
    "fondamentaux"
@@ -51,7 +51,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "En France, selon la vidéo, la banque peut invoquer une négligence grave en cas de prêt des codes, à condition de la prouver.",
    "Les sources (contrats, Fed, TechCrunch) sont listées en description."
   ],
-  "avis": "Directement utile pour une formation sur la sécurité des données : ne pas confier ses identifiants à un agent IA, et comprendre qui porte le risque. Contexte américain, mais la vidéo fait le lien avec le droit français. Format court et sourcé en description.",
+  "avis": "Bon éclairage de contexte, à lire comme veille informative plutôt que comme support de formation : la vidéo porte sur des contrats bancaires américains. Elle illustre bien une règle utile en formation (ne pas confier ses identifiants à un agent IA) et fait le lien avec le droit français. Format court, sources listées en description.",
   "tags": [
    "agents ia",
    "sécurité",
@@ -633,16 +633,17 @@ window.VEILLE = (window.VEILLE || []).concat([
   "usages": [
    "metiers"
   ],
-  "resume": "La vidéo liste cinq certifications liées à l'IA, de la plus rapide à la plus longue, avec durée et coût approximatifs. Elle affirme que les recruteurs les regardent, sans source.",
+  "resume": "La vidéo liste cinq certifications liées à l'IA, de la plus rapide à la plus longue, avec durée et coût approximatifs ; elle affirme sans source que les recruteurs les regardent. Les chiffres ont été vérifiés le 30/11/2026 sur les pages officielles, et plusieurs diffèrent de la vidéo.",
   "points": [
-   "Cours d'Anthropic : gratuits, à son rythme, avec un petit test final pour obtenir un certificat ; commencer par celui sur le travail avec l'IA.",
-   "Google AI Essentials : moins de 10 heures, pour utiliser l'IA au quotidien (écrire, résumer, s'organiser).",
-   "GitHub Foundations : examen de moins de 2 heures, moins de 100 dollars, sur les bases de GitHub.",
-   "AWS Certified AI Practitioner : quelques semaines de préparation, environ 100 dollars ; vérifie qu'on comprend ce que l'IA peut et ne peut pas faire pour une entreprise.",
-   "IBM Generative AI Engineering : 16 cours, environ 6 mois à quelques heures par semaine, pour apprendre à construire des applications.",
-   "Mention d'une certification d'architecte Claude réservée pour l'instant aux partenaires d'Anthropic. Durées et prix non vérifiés."
+   "Cours d'Anthropic (Anthropic Academy) : gratuits selon la page officielle, avec un quiz par cours (par exemple « AI Fluency », environ 4 h). La page ne mentionne pas de certificat, contrairement à ce que dit la vidéo.",
+   "Google AI Essentials : « moins de 10 heures » selon la vidéo. Les pages officielles annoncent de 4 à 10 heures selon l'endroit. Payant : abonnement Coursera (49 USD par mois aux États-Unis après 7 jours d'essai, prix local variable), aide financière possible. Cours en anglais.",
+   "GitHub Foundations : examen de 100 minutes, niveau débutant. Prix selon le pays, non affiché. Pas de version française de l'examen.",
+   "AWS Certified AI Practitioner : examen de 90 minutes, 65 questions, 100 USD (prix local variable). Disponible en français. Valable 3 ans, sans prérequis.",
+   "IBM Generative AI Engineering : 16 cours, « 6 mois à 6 heures par semaine » selon Coursera. Abonnement Coursera ; cours en anglais avec sous-titres, dont le français. Niveau débutant annoncé, mais le contenu vise des développeurs.",
+   "Certifications Claude (Associate, Developer, Architect) : de 99 à 175 USD, examen en anglais. Réservées pour l'instant aux organisations du réseau de partenaires d'Anthropic (adhésion gratuite pour une entreprise).",
+   "Ce que regardent les recruteurs : aucune source, ni dans la vidéo ni ailleurs dans cette vérification."
   ],
-  "avis": "Directement utile pour orienter des personnes en reconversion vers le numérique : la liste couvre des niveaux très différents, des cours gratuits à un parcours de six mois. Réserves : aucune source sur ce que regardent les recruteurs, et prix, durées et conditions sont à vérifier sur les sites officiels avant de les conseiller.",
+  "avis": "Utile pour orienter des personnes en reconversion vers le numérique : les niveaux vont de cours gratuits à un parcours de six mois. Réserves : pour un public francophone, seul l'examen AWS existe en français ; Google et IBM passent par un abonnement Coursera ; les cours d'Anthropic ne donnent pas de certificat visible. Prix vérifiés le 30/11/2026, à revérifier avant de conseiller.",
   "tags": [
    "certifications",
    "compétences",
@@ -1176,6 +1177,33 @@ window.VEILLE = (window.VEILLE || []).concat([
    "prix des modèles",
    "évaluation",
    "stratégie"
+  ]
+ },
+ {
+  "id": "1sLdlCJfJ0c",
+  "titre": "Exosquelette Hypershell : démonstration commerciale",
+  "chaine": "Frandroid",
+  "duree": 64,
+  "lot": "2026-11-30",
+  "categorie": "Outil",
+  "interet": 1,
+  "dev": 0,
+  "usages": [
+   "fondamentaux"
+  ],
+  "resume": "Publicité déclarée (#ad) : un vidéaste essaie un exosquelette de marche Hypershell en magasin. Selon la vidéo, une IA pilote deux moteurs placés aux hanches pour assister ou freiner le mouvement.",
+  "points": [
+   "Contenu sponsorisé : la vidéo et sa description font la promotion de la marque et d'un point de vente, avec les prix (de 849 à 1 699 €).",
+   "Selon la vidéo, « une intelligence artificielle » commande deux moteurs qui assistent la marche, sans plus de détail technique.",
+   "Un mode « fitness » fait l'inverse : il résiste au mouvement pour faire travailler davantage.",
+   "Usages évoqués : randonnée, escaliers, et l'aide à la marche pour des personnes âgées. Aucune donnée sur l'autonomie, la sécurité ou un usage médical."
+  ],
+  "avis": "Veille informative seulement : un exemple d'IA embarquée dans un objet physique, avec une piste d'aide à la mobilité qui peut intéresser un public en situation de handicap. Réserves : c'est une publicité, sans aucune information vérifiable sur le fonctionnement, l'efficacité ou la sécurité ; ce n'est pas un dispositif médical présenté comme tel.",
+  "tags": [
+   "exosquelette",
+   "ia embarquée",
+   "mobilité",
+   "publicité"
   ]
  }
 ]);
