@@ -774,7 +774,8 @@ window.OUTILS_VEILLE = [
   "videos": [
    "PBydIj_m5n8",
    "h3nnaBEEqrY",
-   "CdzKD9v5ysk"
+   "CdzKD9v5ysk",
+   "TI1RxOGLYb8"
   ]
  },
  {
@@ -894,7 +895,8 @@ window.OUTILS_VEILLE = [
   "interet": 2,
   "categorie": "Développement",
   "videos": [
-   "fJTEUyC93jE"
+   "fJTEUyC93jE",
+   "78CsfHYxyOs"
   ]
  },
  {
@@ -905,6 +907,106 @@ window.OUTILS_VEILLE = [
   "categorie": "Développement",
   "videos": [
    "hog6UN7ChN0"
+  ]
+ },
+ {
+  "nom": "free-programming-books",
+  "quoi": "Dépôt GitHub qui recense des livres, cours et fiches mémo gratuits sur l'informatique, avec une section en français et un site de recherche.",
+  "donnees": "En ligne",
+  "interet": 3,
+  "categorie": "Pédagogie",
+  "videos": [
+   "w0N7rR5lSgw"
+  ]
+ },
+ {
+  "nom": "Klap",
+  "quoi": "Service en ligne qui découpe une vidéo longue en clips courts sous-titrés et les publie sur les réseaux.",
+  "donnees": "En ligne",
+  "interet": 1,
+  "categorie": "Image & vidéo",
+  "videos": [
+   "dETlBYvwWqg"
+  ]
+ },
+ {
+  "nom": "Context7",
+  "quoi": "Plugin qui fournit à Claude Code la documentation à jour des bibliothèques utilisées.",
+  "donnees": "Variable",
+  "interet": 2,
+  "categorie": "Développement",
+  "videos": [
+   "78CsfHYxyOs"
+  ]
+ },
+ {
+  "nom": "Playwright",
+  "quoi": "Pilote un vrai navigateur pour que l'agent teste les pages d'un site comme un visiteur.",
+  "donnees": "Local",
+  "interet": 2,
+  "categorie": "Développement",
+  "videos": [
+   "78CsfHYxyOs"
+  ]
+ },
+ {
+  "nom": "Ponytail",
+  "quoi": "Plugin Claude Code qui ferait vérifier qu'un code est utile ou n'existe pas déjà avant de l'écrire.",
+  "donnees": "Variable",
+  "interet": 1,
+  "categorie": "Développement",
+  "videos": [
+   "78CsfHYxyOs"
+  ]
+ },
+ {
+  "nom": "Unslop",
+  "quoi": "Plugin Claude Code qui repère les marques d'une interface « faite par IA » et la redessine.",
+  "donnees": "Variable",
+  "interet": 1,
+  "categorie": "Développement",
+  "videos": [
+   "78CsfHYxyOs"
+  ]
+ },
+ {
+  "nom": "Bland",
+  "quoi": "Service d'appels téléphoniques par IA : Claude Code peut appeler son utilisateur et transcrire sa réponse.",
+  "donnees": "En ligne",
+  "interet": 1,
+  "categorie": "Audio & voix",
+  "videos": [
+   "90pPMiYBmrw"
+  ]
+ },
+ {
+  "nom": "Reverse API Engineer",
+  "quoi": "Outil open source : un agent navigue sur un site puis génère un outil réutilisable pour en extraire les données.",
+  "donnees": "Variable",
+  "interet": 1,
+  "categorie": "Agents & automatisation",
+  "videos": [
+   "VBwY5-4wbHM"
+  ]
+ },
+ {
+  "nom": "Anaconda",
+  "quoi": "Distribution qui installe Python, Jupyter, Spyder et de nombreuses bibliothèques, avec un environnement isolé par projet.",
+  "donnees": "Local",
+  "interet": 2,
+  "categorie": "Développement",
+  "videos": [
+   "dau2aXmENak"
+  ]
+ },
+ {
+  "nom": "Claude in Chrome",
+  "quoi": "Extension qui laisse Claude piloter le navigateur : ouvrir des sites, chercher, comparer et rédiger une synthèse.",
+  "donnees": "En ligne",
+  "interet": 2,
+  "categorie": "Agents & automatisation",
+  "videos": [
+   "Var6KzhZnKU"
   ]
  }
 ];
