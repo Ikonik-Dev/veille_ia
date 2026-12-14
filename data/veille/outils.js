@@ -333,7 +333,8 @@ window.OUTILS_VEILLE = [
   "categorie": "Image & vidéo",
   "videos": [
    "olbLO9ZTAq4",
-   "post-8-repos"
+   "post-8-repos",
+   "ZPLe0WNyo1U"
   ]
  },
  {
@@ -650,7 +651,8 @@ window.OUTILS_VEILLE = [
   "interet": 2,
   "categorie": "Agents & automatisation",
   "videos": [
-   "Vv1eXHqOZlI"
+   "Vv1eXHqOZlI",
+   "Ja1CmgpGMl4"
   ]
  },
  {
@@ -1007,6 +1009,86 @@ window.OUTILS_VEILLE = [
   "categorie": "Agents & automatisation",
   "videos": [
    "Var6KzhZnKU"
+  ]
+ },
+ {
+  "nom": "Qwen 4 (35B)",
+  "quoi": "Modèle à poids ouverts d'Alibaba (licence Apache 2.0) dont une grande table de mémoire peut être placée en RAM ou sur SSD ; versions quantifiées annoncées pour 8 à 16 Go de VRAM.",
+  "donnees": "Local",
+  "interet": 2,
+  "categorie": "IA locale",
+  "videos": [
+   "1G9SWVxtwj0"
+  ]
+ },
+ {
+  "nom": "llama.cpp",
+  "quoi": "Moteur d'inférence open source pour faire tourner en local des modèles quantifiés (format GGUF).",
+  "donnees": "Local",
+  "interet": 2,
+  "categorie": "IA locale",
+  "videos": [
+   "1G9SWVxtwj0"
+  ]
+ },
+ {
+  "nom": "Open WebUI",
+  "quoi": "Interface web de discussion, installée chez soi, pour utiliser des modèles locaux.",
+  "donnees": "Local",
+  "interet": 2,
+  "categorie": "IA locale",
+  "videos": [
+   "1G9SWVxtwj0"
+  ]
+ },
+ {
+  "nom": "Colibri",
+  "quoi": "Outil open source qui fait tourner un très gros modèle sans carte graphique en lisant ses paramètres depuis le disque ; API compatible OpenAI et Anthropic. Très lent.",
+  "donnees": "Local",
+  "interet": 2,
+  "categorie": "IA locale",
+  "videos": [
+   "9GMMfCcQXB0"
+  ]
+ },
+ {
+  "nom": "Obsidian Skills",
+  "quoi": "Skills officiels d'Obsidian qui apprennent à un agent IA à lire et écrire des notes Markdown locales (tableaux, kanban, cartes mentales).",
+  "donnees": "Local",
+  "interet": 2,
+  "categorie": "Agents & automatisation",
+  "videos": [
+   "VSFAM7h3e7k"
+  ]
+ },
+ {
+  "nom": "Remotion Create",
+  "quoi": "Skill pour agents de code qui crée un projet vidéo Remotion (code React) à partir d'une phrase et ouvre l'aperçu ; licence de Remotion à vérifier.",
+  "donnees": "Local",
+  "interet": 1,
+  "categorie": "Image & vidéo",
+  "videos": [
+   "ct3vSqM57BY"
+  ]
+ },
+ {
+  "nom": "MiroFish",
+  "quoi": "Logiciel open source qui simule des milliers de personnages débattant d'une idée sur de faux réseaux sociaux, puis rédige un rapport. Avis simulés, pas de vrais clients.",
+  "donnees": "Local",
+  "interet": 1,
+  "categorie": "Agents & automatisation",
+  "videos": [
+   "Bvy9CLhoJJk"
+  ]
+ },
+ {
+  "nom": "Manus",
+  "quoi": "Agent en ligne qui produit jeux, présentations et montages vidéo à partir d'une consigne (version 2.0 présentée de façon promotionnelle).",
+  "donnees": "En ligne",
+  "interet": 1,
+  "categorie": "Agents & automatisation",
+  "videos": [
+   "bub7d_XdSsI"
   ]
  }
 ];
