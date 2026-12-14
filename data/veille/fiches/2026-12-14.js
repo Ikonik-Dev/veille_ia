@@ -1,4 +1,4 @@
-/* Fiches de veille ajoutées le 2026-12-14 (19). Format : voir README. */
+/* Fiches de veille ajoutées le 2026-12-14 (20). Format : voir README. */
 window.VEILLE = (window.VEILLE || []).concat([
  {
   "id": "To0Ztw-brr8",
@@ -566,6 +566,41 @@ window.VEILLE = (window.VEILLE || []).concat([
    "astuce",
    "applications",
    "débutants"
+  ]
+ },
+ {
+  "id": "eP3dSNeYOlY",
+  "titre": "L'IA comme source de travail pour les développeurs",
+  "chaine": "UNDER NDA",
+  "duree": 1366,
+  "lot": "2026-12-14",
+  "categorie": "Analyse",
+  "interet": 2,
+  "dev": 2,
+  "usages": [
+   "metiers",
+   "dev"
+  ],
+  "resume": "Un développeur expérimenté défend l'idée que l'IA, en poussant des non-spécialistes à créer applications et agents sans architecture ni garde-fous, va créer beaucoup de travail pour les développeurs. Selon lui, leur valeur se déplace de la syntaxe vers l'architecture, l'algorithmique, la sécurité et la responsabilité des systèmes.",
+  "points": [
+   "Chronologie selon l'auteur : il y a deux ans, du code « nul » ; il y a un an, un junior faible ; depuis environ deux mois, avec les derniers modèles, l'IA code plus vite et mieux que beaucoup de développeurs.",
+   "Explosion de la production : 378 000 applications soumises par semaine sur l'App Store, forte hausse sur Steam et dans les cadrans de montres connectées (chiffres oraux ; seul l'App Store est sourcé en description).",
+   "Incidents cités, sourcés en description : base de production effacée par un agent de code, faille ouverte sur un site généré (« 48 heures » à l'oral, 48 jours dans la description), fermeture d'une start-up de génération d'applications.",
+   "Questions laissées de côté par ceux qui déploient : où vont les données des clients collées dans les chatbots, que faire si le service tombe en panne, qui est responsable quand un agent promet des remboursements, qui surveille la facture de tokens (anecdote d'un agent laissé tourner un week-end, sans source).",
+   "Selon lui, le problème n'est pas la qualité du code mais l'absence de cadre : agents non « bornés », sans architecture ni algorithmique. Il cite la relecture d'architecture chez Amazon et l'apparition de « nettoyeurs de code généré » ; la description précise qu'Amazon conteste que l'IA soit la cause de ses pannes.",
+   "Signaux d'emploi cités : un tiers des entreprises rouvriraient des postes supprimés ; offres d'ingénieur IA en hausse de 143 % (« tous les mois » à l'oral, « en un an » selon la description).",
+   "Il affirme que coder relève d'une logique innée (« on l'a ou on l'a pas »), en s'appuyant sur le chiffre de 0,6 % de la population qui sait coder : opinion non étayée.",
+   "La description nuance le titre : c'est un pari, pas une statistique ; le marché global des développeurs reste stable et les débutants sont en difficulté."
+  ],
+  "avis": "Bon support pour discuter avec des collègues des risques d'un déploiement d'agents sans cadre (données, continuité de service, responsabilité, coûts) : les exemples sont concrets et la plupart sont sourcés en description. Réserves : titre accrocheur que l'auteur nuance lui-même, plusieurs chiffres oraux qui ne correspondent pas à la description, et une thèse sur la logique « innée » à ne pas reprendre auprès de personnes en reconversion.",
+  "avisDev": "Utile pour orienter sa montée en compétences : architecture, cadrage des agents, sécurité et responsabilité plutôt que syntaxe, et liste de sources sur les incidents de « vibe coding » ; réserve : discours de conviction, sans méthode ni exemple technique.",
+  "tags": [
+   "métier de développeur",
+   "architecture",
+   "agents",
+   "sécurité",
+   "emploi",
+   "vibe coding"
   ]
  }
 ]);
