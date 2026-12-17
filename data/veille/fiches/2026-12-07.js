@@ -7,10 +7,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 69,
   "lot": "2026-12-07",
   "categorie": "Ressource",
+  "public": 1,
   "interet": 3,
   "dev": 1,
   "usages": [
-   "metiers"
+   "metiers",
+   "autres"
   ],
   "resume": "Short qui présente free-programming-books, un dépôt GitHub qui recense des livres, cours et fiches mémo gratuits sur l'informatique. Selon la vidéo, ce sont des ressources mises à disposition par leurs auteurs ou éditeurs, pas des copies piratées.",
   "points": [
@@ -20,7 +22,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Un site de recherche permet de chercher dans la liste sans parcourir le dépôt.",
    "Les ressources sont hébergées ailleurs : certains liens sont cassés et la qualité varie (la description le précise)."
   ],
-  "avis": "Directement utile pour orienter des personnes en reconversion vers le numérique vers des ressources gratuites et légales, y compris en français. Réserves : c'est une liste de liens, pas un parcours ; il faut trier et vérifier chaque ressource avant de la recommander.",
+  "avis": "Présentation d'un dépôt GitHub qui recense des livres et cours gratuits et légaux sur l'informatique, avec une section en français, sans lien direct avec l'IA. Réserves : c'est une liste de liens, pas un parcours ; liens parfois cassés, qualité variable, et chiffre d'étoiles donné sans source.",
+  "avisStructure": "Directement utile pour orienter des personnes en reconversion vers des ressources gratuites et légales, y compris en français, après tri et vérification.",
   "tags": [
    "ressources",
    "apprentissage",
@@ -36,10 +39,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 57,
   "lot": "2026-12-07",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 0,
   "usages": [
-   "fondamentaux"
+   "creation"
   ],
   "resume": "Short promotionnel pour Klap, un service en ligne qui transforme une vidéo longue (à partir d'un lien YouTube) en une vingtaine de clips courts sous-titrés. Le titre oppose l'outil au montage avec Claude.",
   "points": [
@@ -49,7 +53,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Publication directe sur les réseaux connectés, avec calendrier et statistiques.",
    "Essai gratuit sans carte bancaire selon la vidéo ; lien dans la bio, contenu présenté comme une recommandation commerciale."
   ],
-  "avis": "Peu utile pour la structure, sauf besoin ponctuel de communication vidéo. Contenu promotionnel ; envoyer ses vidéos et connecter ses comptes à un service en ligne demande de vérifier les conditions d'utilisation.",
+  "avis": "Présentation de Klap, service qui découpe une vidéo longue en clips courts sous-titrés. Réserves : contenu promotionnel, « score de viralité » non expliqué, et envoyer ses vidéos ou connecter ses comptes à un service en ligne demande de vérifier les conditions d'utilisation.",
   "tags": [
    "vidéo",
    "montage",
@@ -64,6 +68,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 72,
   "lot": "2026-12-07",
   "categorie": "Technique",
+  "public": 1,
   "interet": 1,
   "dev": 2,
   "usages": [
@@ -78,7 +83,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Prompt proposé pour démarrer : « tu es mon chef d'équipe, découpe ce projet et confie chaque morceau à un agent ».",
    "Aucune source sur l'atelier d'origine ; le guide est obtenu en commentant (collecte de contacts)."
   ],
-  "avis": "Peu utile pour la structure. L'idée de découper une tâche en petites étapes peut servir à expliquer le travail avec des agents, mais la vidéo ne montre rien.",
+  "avis": "L'idée de découper un travail en petites tâches confiées à des agents organisés en équipe peut aider à comprendre le travail avec plusieurs agents. Réserves : la vidéo ne montre rien, la source de l'atelier est invérifiable, le chiffre de « 1 % » est sans source, aucune mesure du coût réel n'est donnée, et le guide s'obtient en commentant.",
   "avisDev": "Rappel du principe orchestrateur / sous-agents et du découpage en petites tâches, à essayer avec les sous-agents de Claude Code ; réserve : source invérifiable et aucune mesure du coût réel d'une telle équipe.",
   "tags": [
    "claude-code",
@@ -94,11 +99,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 2001,
   "lot": "2026-12-07",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "fondamentaux",
-   "local"
+   "business",
+   "societe"
   ],
   "resume": "Analyse de la stratégie d'AWS après deux annonces : Ergo, un modèle à poids ouverts d'Amazon, et le déploiement de Claude dans des infrastructures dédiées chez les clients. Selon la vidéo, Amazon cherche à rendre les modèles interchangeables pour vendre l'infrastructure (puces, routage, centres de données).",
   "points": [
@@ -111,7 +117,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Conseils : router les tâches courantes vers des modèles moins chers en mesurant le coût par tâche réussie, garder son orchestration portable, surveiller les frais de sortie ; pour une PME, ne rien migrer.",
    "Mistral Large 4 présenté comme l'option de souveraineté juridique européenne."
   ],
-  "avis": "Bon éclairage de contexte sur la souveraineté des données : la distinction entre confidentialité technique et exposition au Cloud Act, et le conseil de ne pas se rendre captif d'un fournisseur, servent la formation sur la sécurité des données. Réserves : très nombreux chiffres non sourcés, noms de produits souvent déformés par la transcription, et fin de vidéo qui renvoie vers un contenu payant (Patreon).",
+  "avis": "Analyse de la stratégie d'Amazon : selon la vidéo, rendre les modèles interchangeables pour vendre l'infrastructure, avec une explication claire de ce qui ralentit ou accélère une IA (prefill et decode) et de la différence entre confidentialité technique et exposition au Cloud Act. Réserves : très nombreux chiffres et benchmarks non sourcés, noms de produits et de puces souvent déformés ou incertains, et fin de vidéo qui renvoie vers un contenu payant (Patreon).",
+  "avisStructure": "Éclairage de contexte sur la souveraineté des données et le risque de dépendance à un fournisseur, utilisable dans une formation sur la sécurité des données.",
   "avisDev": "Explication claire de la différence prefill / decode et du goulot de la bande passante mémoire, utile pour comprendre les vitesses d'inférence en local ; réserve : chiffres et benchmarks invérifiables, plusieurs noms de puces et de modèles incertains.",
   "tags": [
    "aws",
@@ -129,6 +136,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 64,
   "lot": "2026-12-07",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 2,
   "usages": [
@@ -143,7 +151,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Playwright : Claude ouvre un vrai navigateur et vérifie le fonctionnement des pages comme un visiteur.",
    "Aucune mesure de l'économie annoncée ; le titre (« tes limites durent plus longtemps ») n'est pas démontré. Promotion d'un live et collecte de contacts."
   ],
-  "avis": "Peu utile pour la structure. Contenu promotionnel et très rapide.",
+  "avis": "Liste de cinq plugins pour Claude Code, dont deux idées concrètes : fournir à l'agent une documentation à jour (Context7) et lui faire vérifier les pages dans un vrai navigateur (Playwright). Réserves : contenu promotionnel et très rapide, aucune démonstration ni mesure de l'économie annoncée par le titre, chaque plugin ajouté consomme lui-même du contexte, promotion d'un live et collecte de contacts.",
   "avisDev": "Deux pistes concrètes à tester sur un projet Symfony : la documentation à jour (Context7) et les tests en navigateur (Playwright) ; réserve : aucune démonstration, et chaque plugin ajouté consomme lui-même du contexte.",
   "tags": [
    "claude-code",
@@ -160,10 +168,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 55,
   "lot": "2026-12-07",
   "categorie": "Ressource",
+  "public": 3,
   "interet": 2,
   "dev": 0,
   "usages": [
-   "fondamentaux"
+   "comprendre"
   ],
   "resume": "Short qui définit cinq termes : LLM, token, hallucination, fine-tuning et RAG, pour des dirigeants de petites entreprises. Les définitions sont courtes et accompagnées d'un conseil pratique.",
   "points": [
@@ -173,7 +182,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Fine-tuning : réentraîner un modèle sur ses propres exemples ; long et cher, rarement la première chose à faire.",
    "RAG : brancher l'IA sur ses documents pour qu'elle y cherche avant de répondre."
   ],
-  "avis": "Bon support de départ pour une séance de fondamentaux : vocabulaire juste, avec deux conseils utiles (relire, ne pas commencer par le fine-tuning). Réserve : très court, à compléter par la question de la confidentialité des documents dans un RAG.",
+  "avis": "Définitions courtes et justes de cinq mots clés (LLM, token, hallucination, fine-tuning, RAG), avec deux conseils utiles : relire ce que produit l'IA et ne pas commencer par le fine-tuning. Réserves : très court, et rien sur la confidentialité des documents que l'on branche sur une IA.",
+  "avisStructure": "Bon support de départ pour une séance de fondamentaux, à compléter par la question de la confidentialité des documents dans un RAG.",
   "tags": [
    "vocabulaire",
    "llm",
@@ -189,11 +199,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 104,
   "lot": "2026-12-07",
   "categorie": "Actualité",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "fondamentaux",
-   "local"
+   "actualite",
+   "business"
   ],
   "resume": "Short sur Ergo, modèle à poids ouverts publié par Amazon, présenté comme proche des modèles frontière. Selon la vidéo, il est gratuit à télécharger mais trop gros pour la plupart des acteurs, ce qui pousse à passer par le service payant d'Amazon.",
   "points": [
@@ -203,7 +214,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Sur des tâches de code : 1,41 $ par tâche en moyenne et trois fois plus rapide qu'Opus 5.5, selon des tests en partie réalisés par Amazon.",
    "Lecture proposée : donner le logiciel pour vendre l'infrastructure et les puces maison."
   ],
-  "avis": "Peu utile pour la structure : actualité très courte, chiffres d'éditeur. La vidéo longue d'IA et Stratégie sur le même sujet est plus complète.",
+  "avis": "Résumé très court d'Ergo, le modèle ouvert d'Amazon : selon la vidéo, gratuit à télécharger mais trop gros pour la plupart des acteurs, ce qui pousse vers le service payant d'Amazon. Réserves : benchmarks et tests en partie réalisés par Amazon lui-même, coût du matériel non sourcé, prix différent de celui cité par une autre vidéo sur le même sujet ; la vidéo longue d'IA et Stratégie est plus complète.",
   "tags": [
    "amazon",
    "modèles-ouverts",
@@ -218,6 +229,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 41,
   "lot": "2026-12-07",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 2,
   "usages": [
@@ -231,7 +243,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Sécuriser : le code est passé au crible des « 10 failles les plus connues » ; tester : vérification d'une couverture de 80 %.",
    "Aucune démonstration réelle ; le guide est envoyé en échange d'un commentaire et d'un abonnement."
   ],
-  "avis": "Peu utile pour la structure. Troisième vidéo de la veille sur ce dépôt, sans élément nouveau.",
+  "avis": "Présentation d'un dépôt d'agents et de skills pour Claude Code, organisé en étapes (plan, tests d'abord, revue de sécurité, couverture de tests). Réserves : chiffres non montrés, aucune démonstration réelle, guide envoyé contre un commentaire et un abonnement, et installer des centaines de skills tierces sans les lire pose un problème de sécurité ; troisième vidéo de la veille sur ce dépôt, sans élément nouveau.",
   "avisDev": "Organisation en étapes (plan, tests d'abord, revue de sécurité, couverture) dont on peut s'inspirer pour ses propres skills ; réserve : aucune démonstration, et installer des centaines de skills tierces sans les lire pose un problème de sécurité.",
   "tags": [
    "claude-code",
@@ -248,6 +260,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 52,
   "lot": "2026-12-07",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
@@ -261,7 +274,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Usage proposé : vérifier chaque matin GitHub, Slack et les mails, et appeler en cas de problème.",
    "Rien sur le coût après l'essai, ni sur ce que devient la voix transcrite chez le prestataire. Collecte de contacts pour le guide."
   ],
-  "avis": "Peu utile pour la structure. Faire transiter des échanges de travail par un service vocal tiers pose une question de confidentialité.",
+  "avis": "Démonstration de Claude Code qui appelle son utilisateur au téléphone pour lui demander des consignes, via le service Bland. Réserves : rien sur le coût après l'essai gratuit, ni sur ce que devient la voix transcrite chez le prestataire ; faire transiter des échanges de travail par un service vocal tiers pose une question de confidentialité. Collecte de contacts pour le guide.",
   "tags": [
    "claude-code",
    "téléphone",
@@ -276,6 +289,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 56,
   "lot": "2026-12-07",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 1,
   "usages": [
@@ -289,7 +303,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Conseil pour s'entraîner : proposer un audit gratuit des processus d'une petite entreprise, puis facturer la mise en place.",
    "Collecte de contacts pour obtenir le guide."
   ],
-  "avis": "Utile comme repère sur un métier émergent et sur la méthode (comprendre et simplifier un processus avant d'y mettre de l'IA). Réserves : salaires non sourcés, poste réservé à des profils expérimentés ; complète la fiche déjà présente sur ce métier.",
+  "avis": "Description d'un métier émergent, le forward deployed engineer, et d'une méthode : comprendre et simplifier un processus avant d'y mettre de l'IA. Réserves : salaires annoncés sans source, poste réservé à des profils expérimentés, collecte de contacts pour obtenir le guide.",
+  "avisStructure": "Repère sur un métier émergent et sur la méthode, qui complète la fiche déjà présente sur ce métier.",
   "tags": [
    "métiers",
    "fde",
@@ -304,11 +319,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 976,
   "lot": "2026-12-07",
   "categorie": "Analyse",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "local",
-   "fondamentaux"
+   "actualite",
+   "local"
   ],
   "resume": "Vidéo qui explique pourquoi l'IA agentique solliciterait davantage les processeurs (CPU) que l'IA générative, et ce que cela pourrait changer sur les prix. Selon l'auteur, la hausse est probable mais pas forcément une explosion pour les particuliers.",
   "points": [
@@ -320,7 +336,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Pour un particulier, un processeur milieu de gamme récent resterait suffisant ; seuls les modèles haut de gamme risqueraient de flamber.",
    "L'auteur reconnaît que banques et fabricants cités ont un conflit d'intérêts."
   ],
-  "avis": "Peu utile pour la structure ; à la rigueur un repère avant un achat de matériel. Réserves : segment sponsorisé (chargeurs UGREEN avec liens affiliés), l'auteur fait la promotion de sa propre boutique de PC, chiffres non sourcés et explication technique simplifiée.",
+  "avis": "Explication de pourquoi l'IA agentique solliciterait davantage les processeurs, et de ce que cela pourrait changer sur les prix ; selon l'auteur, un processeur milieu de gamme récent resterait suffisant pour un particulier. Réserves : explication technique simplifiée, chiffres non sourcés venant de fabricants et de banques en conflit d'intérêts, segment sponsorisé avec liens affiliés et promotion de la boutique de PC de l'auteur.",
   "tags": [
    "matériel",
    "processeur",
@@ -336,11 +352,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 58,
   "lot": "2026-12-07",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 2,
   "usages": [
    "dev",
-   "fondamentaux"
+   "societe"
   ],
   "resume": "Short qui présente Reverse API Engineer, outil open source qui laisse un agent naviguer sur un site puis génère un outil réutilisable pour en extraire les données. L'exemple donné est la récupération de profils de dirigeants sur LinkedIn.",
   "points": [
@@ -351,7 +368,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Rien sur la légalité : collecter des profils de personnes touche aux données personnelles et aux conditions d'utilisation des plateformes.",
    "Promotion de l'agence de l'auteur et prise de rendez-vous en description."
   ],
-  "avis": "Peu utile pour la structure, mais bon contre-exemple pour la formation sur les données : l'exemple proposé (aspirer des profils LinkedIn) pose des questions de RGPD que la vidéo ignore.",
+  "avis": "Présentation d'un outil open source qui laisse un agent naviguer sur un site puis génère un outil pour en extraire les données. Réserves : aucune démonstration, popularité sans source, promotion de l'agence de l'auteur ; l'exemple proposé (aspirer des profils LinkedIn) touche aux données personnelles et aux conditions d'utilisation des plateformes, ce que la vidéo ignore.",
   "avisDev": "Idée technique intéressante (observer le trafic d'un site pour générer un client d'API), à regarder sur ses propres sites ou des API ouvertes ; réserve : usage sur des plateformes tierces juridiquement risqué, et aucune démonstration.",
   "tags": [
    "scraping",
@@ -368,10 +385,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 78,
   "lot": "2026-12-07",
   "categorie": "Ressource",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "dev"
+   "autres"
   ],
   "resume": "Short qui présente Anaconda comme solution aux difficultés d'installation de Python pour des étudiants. Il fait la promotion d'un guide d'installation pas à pas.",
   "points": [
@@ -381,7 +399,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Le guide couvre Windows, macOS et Linux et une section de dépannage ; il n'est ni nommé ni décrit plus précisément.",
    "Transcription perturbée par la musique (noms d'outils déformés)."
   ],
-  "avis": "Peu utile pour la structure : publicité pour un guide sans précision sur son prix ou son auteur. Le principe d'un environnement isolé par projet peut toutefois servir à des personnes qui débutent en Python.",
+  "avis": "Présentation d'Anaconda pour installer Python plus simplement, avec le principe utile d'un environnement isolé par projet. Réserves : publicité pour un guide sans précision sur son prix ou son auteur, transcription perturbée par la musique, et sans lien direct avec l'IA.",
   "tags": [
    "python",
    "anaconda",
@@ -396,10 +414,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 69,
   "lot": "2026-12-07",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 0,
   "usages": [
-   "fondamentaux"
+   "quotidien",
+   "comprendre"
   ],
   "resume": "Short qui présente cinq « codes » à ajouter à un prompt ChatGPT et un site qui générerait une application complète en deux minutes. Aucune démonstration ne vient étayer ces promesses.",
   "points": [
@@ -410,7 +430,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Ces « codes » ne sont que des mots ajoutés au prompt ; la vidéo ne montre leur effet sur aucune réponse.",
    "Titre de la vidéo sans rapport avec le contenu (« 5 décembre 2026 ») ; collecte de contacts."
   ],
-  "avis": "Pas utile en l'état ; peut servir d'exemple, en formation, de contenu qui vend des « astuces secrètes » sans démonstration. L'objectif de contourner les détecteurs d'IA est à signaler.",
+  "avis": "Cinq « codes » à ajouter à un prompt ChatGPT, qui ne sont que des mots ajoutés à la demande ; la vidéo ne montre leur effet sur aucune réponse. Réserves : aucune démonstration, promesse non démontrée d'une application générée en deux minutes, objectif affiché de contourner les détecteurs d'IA, titre sans rapport avec le contenu et collecte de contacts. Peut servir d'exemple de contenu qui vend des « astuces secrètes ».",
   "tags": [
    "prompts",
    "astuces",
@@ -425,10 +445,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 45,
   "lot": "2026-12-07",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "fondamentaux"
+   "societe"
   ],
   "resume": "Short qui fait la promotion d'une extension présentée comme « God Mode », censée faire répondre Claude aux demandes qu'il refuse, par exemple sur la cybersécurité. Le lien en description renvoie vers une skill de sécurité de la documentation d'Hermes Agent.",
   "points": [
@@ -438,7 +459,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Le dépôt est cité sous un nom déformé par la transcription ; le lien en description pointe vers la documentation d'Hermes Agent, pas vers un outil pour Claude.",
    "Aucune démonstration ; il s'agit de contourner les protections du modèle."
   ],
-  "avis": "À ne pas recommander : il s'agit de contourner les garde-fous d'un modèle en installant un composant tiers non vérifié. Peut servir d'exemple, dans la formation sur la sécurité, des extensions à ne pas installer.",
+  "avis": "À ne pas suivre : la vidéo fait la promotion d'une extension censée lever les refus de Claude, c'est-à-dire contourner les garde-fous du modèle avec un composant tiers non vérifié. Réserves : aucune démonstration, dépôt cité sous un nom déformé et lien qui pointe vers un autre outil. Utile seulement comme exemple d'extension à ne pas installer.",
   "tags": [
    "jailbreak",
    "sécurité",

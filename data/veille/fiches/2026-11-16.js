@@ -7,10 +7,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 2352,
   "lot": "2026-11-16",
   "categorie": "Business",
+  "public": 2,
   "interet": 2,
   "dev": 1,
   "usages": [
-   "metiers"
+   "metiers",
+   "business"
   ],
   "resume": "Le présentateur, qui dirige un cabinet de conseil et une école en IA, décrit cinq étapes pour devenir consultant IA sans coder : se former, auditer ses tâches, utiliser l'IA à la main, automatiser, puis vendre ses résultats. Il illustre la méthode avec le cas fictif d'une responsable e-commerce.",
   "points": [
@@ -23,7 +25,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Étape 5 : présenter les gains à son employeur, puis chercher deux ou trois clients dans son propre secteur avant de se mettre à son compte.",
    "La vidéo se termine par la promotion de l'école payante du présentateur (plus de 700 élèves actifs selon lui)."
   ],
-  "avis": "La grille d'audit des tâches, avec ses critères de risque et de sensibilité des données, peut servir telle quelle en formation, de même que la règle qui consiste à n'automatiser que ce qu'on a déjà réussi à la main. En revanche, la vidéo envoie des captures de tableaux et des données de boutique à des services en ligne sans parler de RGPD, et ses chiffres sur l'emploi ne sont pas sourcés. C'est surtout une porte d'entrée vers une formation payante.",
+  "avis": "Méthode en cinq étapes pour devenir consultant IA depuis son poste, avec une grille d'audit de ses tâches (temps, valeur humaine, risque d'erreur, sensibilité des données) et une règle saine : n'automatiser que ce qu'on a déjà réussi à la main. La vidéo envoie des captures de tableaux et des données de boutique à des services en ligne sans parler de RGPD, et ses chiffres sur l'emploi ne sont pas sourcés. C'est surtout une porte d'entrée vers l'école payante du présentateur.",
+  "avisStructure": "La grille d'audit des tâches et la règle d'automatiser seulement ce qui marche à la main peuvent servir telles quelles en formation, en ajoutant le cadrage RGPD absent de la vidéo.",
   "tags": [
    "reconversion",
    "consultant ia",
@@ -40,11 +43,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 2244,
   "lot": "2026-11-16",
   "categorie": "Outil",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
    "dev",
-   "fondamentaux"
+   "quotidien"
   ],
   "resume": "La vidéo présente Hermes Agent, un agent autonome open source qu'on pilote par messagerie, le compare à OpenClaw et à Claude Code, puis l'installe sur un serveur loué chez le sponsor. Trois démonstrations suivent : schémas, organisation d'un événement, préparation d'une conférence.",
   "points": [
@@ -57,7 +61,9 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Dans une démonstration, l'agent propose des intervenants très connus pour un petit meet-up ; le présentateur reconnaît que l'agent s'est emballé.",
    "Limites citées : chaque accès donné à l'agent est un risque, c'est l'utilisateur qui l'héberge et le surveille, et la qualité dépend du modèle branché."
   ],
-  "avis": "La distinction entre chatbot, assistant de code et agent autonome est claire et réutilisable en formation, comme la mise en garde sur l'injection de prompt. Mais la vidéo est sponsorisée, ses comparaisons de coût et d'adoption ne sont pas sourcées, et elle envoie le profil et des données personnelles vers des API en ligne. Pour la structure, un tel agent n'a pas sa place sans cadre validé par l'informatique et le DPO.",
+  "avis": "Présentation d'Hermes Agent, un agent autonome open source piloté par messagerie, avec une distinction claire entre chatbot, assistant de code et agent autonome, et une mise en garde utile sur l'injection de prompt et l'isolement de la machine. La vidéo est sponsorisée par l'hébergeur utilisé, ses comparaisons de coût et d'adoption ne sont pas sourcées, et elle envoie un profil et des données personnelles vers des services en ligne. Le présentateur reconnaît lui-même que l'agent s'emballe dans une démonstration.",
+  "avisStructure": "La distinction chatbot / assistant de code / agent autonome et l'alerte sur l'injection de prompt sont réutilisables en formation, mais un tel agent n'a pas sa place sans cadre validé par l'informatique et le DPO.",
+  "avisDev": "Présente un agent autonome open source compatible avec Ollama, avec une mise en garde utile sur l'injection de prompt et l'isolement de la machine ; vidéo sponsorisée, comparaisons de coût non sourcées.",
   "tags": [
    "agents autonomes",
    "hermes agent",
@@ -65,8 +71,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "injection de prompt",
    "sponsor",
    "auto-hébergement"
-  ],
-  "avisDev": "Présente un agent autonome open source compatible avec Ollama, avec une mise en garde utile sur l'injection de prompt et l'isolement de la machine ; vidéo sponsorisée, comparaisons de coût non sourcées."
+  ]
  },
  {
   "id": "-NDOTGepfo8",
@@ -75,10 +80,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 1153,
   "lot": "2026-11-16",
   "categorie": "Ressource",
+  "public": 3,
   "interet": 3,
   "dev": 1,
   "usages": [
-   "fondamentaux"
+   "comprendre"
   ],
   "resume": "La vidéo retrace l'histoire de l'IA, du neurone formel de 1943 aux agents autonomes de 2026, en passant par l'hiver de l'IA, AlphaGo, le Transformer et ChatGPT. Elle s'ouvre sur le coût matériel de l'IA (centres de données, électricité, puces).",
   "points": [
@@ -91,7 +97,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Événements récents rapportés sans source : un modèle d'OpenAI aurait amélioré en mai 2026 un problème posé par Paul Erdős en 1946 ; un modèle chinois aurait fait perdre 600 milliards de dollars à Nvidia en une journée début 2025.",
    "Conclusion : personne ne sait exactement ce qui se passe à l'intérieur de ces modèles, mais on peut comprendre d'où ils viennent, sur quoi ils reposent et où ils s'arrêtent."
   ],
-  "avis": "Bon support pour une séance de fondamentaux : récit accessible, explication claire de l'attention et de l'effet Eliza, utile pour parler de la confiance excessive envers les chatbots. Le ton est parfois dramatique (le titre parle d'un cours qui devrait être obligatoire) et plusieurs chiffres et événements récents ne sont pas sourcés : à vérifier avant de les reprendre. Pas de promotion dans le contenu, seulement des liens en description.",
+  "avis": "Récit accessible de l'histoire de l'IA, du neurone formel de 1943 aux agents, avec une explication simple du Transformer et de l'effet Eliza, utile pour comprendre la confiance excessive envers les chatbots. Le ton est parfois dramatique (le titre parle d'un cours qui devrait être obligatoire) et plusieurs chiffres et événements récents ne sont pas sourcés : à vérifier avant de les reprendre. Pas de promotion dans le contenu, seulement des liens en description.",
+  "avisStructure": "Bon support pour une séance de fondamentaux auprès de salariés non spécialistes, notamment pour parler de la confiance excessive envers les chatbots.",
   "tags": [
    "histoire de l'ia",
    "fondamentaux",
@@ -107,10 +114,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 2729,
   "lot": "2026-11-16",
   "categorie": "Actualité",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "fondamentaux"
+   "business",
+   "societe"
   ],
   "resume": "Revue de presse commentée sur la forte baisse des grandes valeurs technologiques fin octobre et sur le piratage de la plateforme Binance. L'auteur y voit la « purge » d'une bulle de l'IA comparable à la crise du rail, tout en affirmant que l'IA change le monde.",
   "points": [
@@ -122,7 +131,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Plusieurs affirmations non sourcées ou invérifiables (espionnage visant le patron de Nvidia, propos sur des dirigeants politiques), longues digressions sur Marx, Napoléon et les prix d'économie.",
    "Conseils d'achat de Bitcoin assortis de « ce n'est pas un conseil d'investissement », et renvoi vers une masterclass payante et un abonnement."
   ],
-  "avis": "Peu utile pour la structure : c'est surtout un commentaire boursier et crypto, avec beaucoup de digressions et d'affirmations non sourcées ; le titre parle de krach, la vidéo parle surtout de cours de bourse. Seule idée réutilisable en séance sécurité : un seul poste compromis suffit, et un agent qui a des accès élargit la surface d'attaque. Contenu promotionnel (masterclass, abonnement) et conseils d'investissement à ne pas relayer.",
+  "avis": "Commentaire boursier et crypto sur la baisse des valeurs technologiques et le piratage de Binance, avec beaucoup de digressions et d'affirmations non sourcées ; le titre parle de krach, la vidéo parle surtout de cours de bourse. Seule idée utile : un seul poste compromis suffit, et un agent qui a des accès élargit la surface d'attaque. Contenu promotionnel (masterclass, abonnement) et conseils d'investissement à ne pas relayer.",
   "tags": [
    "bourse",
    "bulle ia",
@@ -138,6 +147,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 2339,
   "lot": "2026-11-16",
   "categorie": "Témoignage",
+  "public": 2,
   "interet": 2,
   "dev": 3,
   "usages": [
@@ -155,15 +165,16 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Souveraineté : appel d'offres européen de cloud souverain remporté notamment par un consortium incluant Clever Cloud, et clause donnant au client une licence illimitée si l'entreprise passe sous contrôle étranger. Chiffres (1,8 milliard, 180 millions) non sourcés.",
    "Vidéo sponsorisée par Mammouth AI (accès à plusieurs modèles, « aucun prompt stocké », conforme au RGPD selon le sponsor). L'étude citée en ouverture (6000 patrons, aucun gain de productivité) n'est pas identifiable dans les sous-titres."
   ],
-  "avis": "Bon éclairage pour le référent en tant que développeur : l'idée que les tests et le typage servent de garde-fou aux agents se transpose à un projet Symfony. Pour les stagiaires en reconversion, le témoignage sur les seniors avantagés est à mettre en regard de la raréfaction des postes de débutants. Réserves : témoignage d'un dirigeant sur sa propre entreprise, gains non mesurés, et une politique « achetez ce que vous voulez » qui ne convient pas à une structure qui traite des données de personnes accompagnées.",
+  "avis": "Le dirigeant d'un hébergeur français raconte comment son équipe de développement est passée aux agents de code, et pourquoi tests, typage et contrôles automatiques sont la condition pour que cela marche. Le passage sur les profils seniors qui gagnent le plus éclaire l'évolution des métiers. C'est le témoignage d'un dirigeant sur sa propre entreprise, sans mesure des gains, et la vidéo est sponsorisée par Mammouth AI, dont les garanties RGPD sont celles du sponsor ; l'étude citée en ouverture n'est pas identifiable.",
+  "avisStructure": "Pour les stagiaires en reconversion, le témoignage sur les seniors avantagés est à mettre en regard de la raréfaction des postes de débutants ; la politique « achetez les outils que vous voulez » ne convient pas à une structure qui traite des données de personnes accompagnées.",
+  "avisDev": "Retour d'expérience d'une équipe de développement sur l'encadrement des agents de code par les tests, le typage et les contrôles automatiques, transposable à un projet Symfony ; témoignage d'un dirigeant sans mesure des gains.",
   "tags": [
    "agents de code",
    "tests",
    "développement",
    "souveraineté",
    "emploi"
-  ],
-  "avisDev": "Retour d'expérience d'une équipe de développement sur l'encadrement des agents de code par les tests, le typage et les contrôles automatiques, transposable à un projet Symfony ; témoignage d'un dirigeant sans mesure des gains."
+  ]
  },
  {
   "id": "XE1hvCUSeZM",
@@ -172,6 +183,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 808,
   "lot": "2026-11-16",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 3,
   "usages": [
@@ -189,15 +201,16 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Limite de l'IA sur le matériel : selon une étude de l'université Duke citée, Claude réussit 37 tâches Arduino simples sur 42 mais beaucoup moins sur des systèmes complexes, surtout à cause d'erreurs électroniques.",
    "L'autrice illustre avec sa propre application d'enregistrement d'écran (Rust sous Windows, Swift sous Mac)."
   ],
-  "avis": "Utile pour orienter les stagiaires en reconversion : choisir un langage selon un objectif et selon les offres d'emploi, et comprendre pourquoi le typage aide les assistants de code. Pour le référent, le conseil « tests d'abord » rejoint d'autres témoignages. Réserves : vidéo d'origine turque traduite, chiffres cités sans vérification ici, et l'exemple personnel fait aussi la promotion de l'application de l'autrice.",
+  "avis": "La vidéo explique pourquoi des projets connus ont été réécrits en Go ou en Rust : le compilateur d'un langage typé signale ses erreurs à l'agent d'IA, qui corrige aussitôt. Elle conseille d'écrire les tests d'abord et de choisir le langage à apprendre d'après les offres d'emploi. Vidéo d'origine turque traduite, chiffres cités non vérifiés ici, et l'exemple personnel fait aussi la promotion de l'application de l'autrice.",
+  "avisStructure": "Utile pour orienter des stagiaires en reconversion : choisir un langage selon un objectif et selon les offres d'emploi, et comprendre pourquoi le typage aide les assistants de code.",
+  "avisDev": "Explique pourquoi le typage strict et les tests écrits d'abord aident les agents de code, avec des exemples de migrations ; chiffres cités non vérifiés ici.",
   "tags": [
    "langages",
    "rust",
    "typage",
    "emploi",
    "tests"
-  ],
-  "avisDev": "Explique pourquoi le typage strict et les tests écrits d'abord aident les agents de code, avec des exemples de migrations ; chiffres cités non vérifiés ici."
+  ]
  },
  {
   "id": "F1qWG0T3aXI",
@@ -206,10 +219,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 1901,
   "lot": "2026-11-16",
   "categorie": "Ressource",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "dev"
+   "dev",
+   "quotidien"
   ],
   "resume": "L'auteur compile 31 projets réalisés avec Claude ou Claude Code, tirés surtout de réseaux sociaux, de ses clients et de son expérience : bricolage d'appareils, domotique, sécurité, recherche, jeux. Chaque cas renvoie vers un prompt à récupérer dans sa communauté, et la vidéo promeut son offre commerciale « AIOS ».",
   "points": [
@@ -221,7 +236,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "L'auteur reconnaît qu'une partie des cas vient de la vidéo d'un autre créateur, et met en garde sur le plan juridique pour la décompilation de jeux commerciaux.",
    "Promotion répétée de « l'AIOS », offre payante de l'auteur pour les entreprises, et d'un club en ligne où se trouvent les prompts. Le titre parle de « 2027 », sans rapport avec le contenu."
   ],
-  "avis": "Peu utile pour la structure : catalogue d'anecdotes non vérifiées, souvent spectaculaires, et vitrine commerciale. Plusieurs conseils posent problème pour la séance sécurité : donner à un agent l'accès à son routeur, à ses e-mails ou à des appareils, sans aucune mise en garde sur les risques. Le cas des podcasts résumés et l'expérience de négociation entre agents peuvent servir d'exemples, avec prudence.",
+  "avis": "Catalogue de 31 projets réalisés avec Claude ou Claude Code, souvent spectaculaires, tirés surtout de réseaux sociaux : bricolage d'appareils, domotique, sécurité, recherche. Les récits et chiffres ne sont pas vérifiés, une partie vient de la vidéo d'un autre créateur, et plusieurs exemples donnent à un agent l'accès à un routeur, à des e-mails ou à des appareils sans mise en garde sur les risques. Promotion répétée d'une offre payante et d'un club en ligne ; le titre parle de « 2027 », sans rapport avec le contenu.",
   "tags": [
    "claude code",
    "cas d'usage",
@@ -237,11 +252,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 1605,
   "lot": "2026-11-16",
   "categorie": "Actualité",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "fondamentaux",
-   "local"
+   "comprendre",
+   "actualite"
   ],
   "resume": "La vidéo examine deux annonces virales : un papier de Yann LeCun et Randall Balestriero sur l'architecture JEPA, et un billet de chercheurs du MIT où un grand modèle modifie les poids d'un petit modèle. Elle traite aussi de la sortie des poids de Kimi K3.1 Pro et de la chute des valeurs technologiques du 5 novembre.",
   "points": [
@@ -254,15 +270,16 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Chute boursière du 5 novembre attribuée par l'auteur aux élections de mi-mandat américaines et aux menaces sur les autorisations de centres de données (chiffres de sondages et d'une banque cités sans lien). Il n'y voit pas l'éclatement d'une bulle, mais un ralentissement probable des constructions : c'est son interprétation.",
    "Coupure publicitaire pour la masterclass de l'auteur sur le « second cerveau »."
   ],
-  "avis": "Bon éclairage pour la séance sur les fondamentaux : la vidéo montre comment une annonce virale se dégonfle à la lecture, et explique simplement le pré-entraînement et l'apprentissage par renforcement. L'idée de séparer les modèles selon la sensibilité des données rejoint la séance sécurité, mais le choix d'un hébergeur reste à vérifier. Réserves : plusieurs affirmations non sourcées (accusation contre Anthropic, sondages), une partie boursière et politique hors sujet pour la structure, et une promotion de masterclass.",
+  "avis": "La vidéo montre comment deux annonces de recherche virales se dégonflent à la lecture, et explique simplement le pré-entraînement et l'apprentissage par renforcement ; elle donne aussi l'idée de choisir son modèle selon la sensibilité des données. Les deux travaux cités ne sont pas relus par les pairs, plusieurs affirmations ne sont pas sourcées (accusation contre Anthropic, sondages, comparaison de coût de Kimi), et la partie boursière relève de l'interprétation de l'auteur. Coupure publicitaire pour une masterclass.",
+  "avisStructure": "Bon support pour une séance de fondamentaux sur l'esprit critique face aux annonces virales ; l'idée de séparer les modèles selon la sensibilité des données rejoint la sécurité, le choix d'un hébergeur restant à vérifier.",
+  "avisDev": "Décortique deux annonces de recherche virales (JEPA, modification des poids) et la sortie des poids de Kimi K3.1 Pro, avec l'idée de choisir le modèle selon la sensibilité des données ; plusieurs affirmations non sourcées.",
   "tags": [
    "world models",
    "recherche",
    "modèles ouverts",
    "esprit critique",
    "marchés"
-  ],
-  "avisDev": "Décortique deux annonces de recherche virales (JEPA, modification des poids) et la sortie des poids de Kimi K3.1 Pro, avec l'idée de choisir le modèle selon la sensibilité des données ; plusieurs affirmations non sourcées."
+  ]
  },
  {
   "id": "5V3t7YXYjZc",
@@ -271,10 +288,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 1276,
   "lot": "2026-11-16",
   "categorie": "Technique",
+  "public": 3,
   "interet": 3,
   "dev": 3,
   "usages": [
-   "local"
+   "local",
+   "comprendre"
   ],
   "resume": "La vidéo explique sans code le fonctionnement du RAG : découpage des documents, transformation en vecteurs, recherche des passages proches puis génération d'une réponse fondée sur ces passages. Elle présente ensuite trois faiblesses du RAG de base et les parades courantes : reformulation de la question, reclassement des résultats et vérification en boucle.",
   "points": [
@@ -287,15 +306,16 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Faiblesse 3, hallucination : RAG « correctif » ou « adaptatif », qui vérifie la pertinence des documents et l'ancrage de la réponse, puis reformule ou régénère si besoin.",
    "Chiffres non sourcés (« 90 % des données qui comptent sont privées », « toutes les boîtes » utilisent le RAG). Seule source citée : les travaux d'un ingénieur de LangChain."
   ],
-  "avis": "Très utile pour la séance sur l'IA locale et le RAG, et pour le projet RAG avec Ollama : le vocabulaire (chunking, embedding, similarité, reclassement) est posé simplement et les causes d'échec sont concrètes. Réserves : les exemples et outils cités sont surtout en ligne, rien n'est montré en local, et les réglages conseillés sont des ordres de grandeur de l'auteur, à tester sur ses propres documents.",
+  "avis": "Explication claire et sans code du RAG, la méthode qui fait répondre une IA à partir de vos documents : découpage, vecteurs, recherche des passages proches, puis génération. Elle présente aussi trois faiblesses courantes et leurs parades (reformulation de la question, reclassement, vérification en boucle). Rien n'est montré en local, les outils cités sont surtout en ligne, les réglages conseillés sont des ordres de grandeur de l'auteur à tester, et quelques chiffres ne sont pas sourcés.",
+  "avisStructure": "Très utile pour une séance sur l'IA locale et le RAG : le vocabulaire (découpage, embedding, similarité, reclassement) est posé simplement et les causes d'échec sont concrètes.",
+  "avisDev": "Pose clairement les étapes d'un RAG et les parades courantes (multi-query, HyDE, reclassement par cross-encoder, RAG correctif), directement applicables au projet avec Ollama ; rien n'est montré en local et les réglages sont à tester.",
   "tags": [
    "rag",
    "embeddings",
    "base vectorielle",
    "formation",
    "fiabilité"
-  ],
-  "avisDev": "Pose clairement les étapes d'un RAG et les parades courantes (multi-query, HyDE, reclassement par cross-encoder, RAG correctif), directement applicables au projet avec Ollama ; rien n'est montré en local et les réglages sont à tester."
+  ]
  },
  {
   "id": "MdHZW40zLJE",
@@ -304,10 +324,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 504,
   "lot": "2026-11-16",
   "categorie": "Outil",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "dev"
+   "dev",
+   "quotidien"
   ],
   "resume": "L'auteur soutient qu'un « skill » n'est pas une compétence mais un prompt enregistré dans un fichier, pour ne plus le recopier à chaque fois. Il montre deux exemples créés en le demandant simplement à Claude Code : générer ses descriptions YouTube et empêcher Claude de se déclarer co-auteur de ses commits.",
   "points": [
@@ -318,15 +340,16 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Deuxième exemple : un skill de commit qui vérifie que Claude n'ajoute pas de mention de co-auteur, ajoutée par défaut selon l'auteur.",
    "Vidéo courte et démonstrative ; la définition « juste un prompt » est l'avis de l'auteur, pas une description complète de l'outil."
   ],
-  "avis": "Utile pour démystifier les skills auprès de collègues : l'idée d'un prompt réutilisable rangé dans un fichier est simple à transmettre. Le titre force le trait, et la vidéo ne parle ni des scripts qu'un skill peut contenir ni des précautions à prendre avec des skills récupérés ailleurs. À retenir aussi : l'auteur supprime une trace de l'usage de l'IA dans ses commits, ce qui pose une question de transparence à discuter.",
+  "avis": "Vidéo courte qui démystifie les « skills » de Claude Code : selon l'auteur, un prompt réutilisable rangé dans un fichier, qu'on crée simplement en le demandant à Claude. Le titre force le trait : la vidéo ne parle ni des scripts qu'un skill peut contenir ni des précautions à prendre avec des skills récupérés ailleurs. L'auteur supprime aussi la mention de l'IA dans ses commits, ce qui pose une question de transparence.",
+  "avisStructure": "L'idée d'un prompt réutilisable rangé dans un fichier est simple à transmettre à des collègues, et la suppression de la trace de l'IA dans les commits peut ouvrir une discussion sur la transparence.",
+  "avisDev": "Montre comment créer simplement un skill Claude Code à partir d'un prompt existant ; présentation introductive qui n'aborde ni les scripts d'un skill ni la sécurité des skills récupérés.",
   "tags": [
    "claude code",
    "skills",
    "prompts",
    "automatisation",
    "git"
-  ],
-  "avisDev": "Montre comment créer simplement un skill Claude Code à partir d'un prompt existant ; présentation introductive qui n'aborde ni les scripts d'un skill ni la sécurité des skills récupérés."
+  ]
  },
  {
   "id": "7Tv_JwZMEog",
@@ -335,11 +358,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 1097,
   "lot": "2026-11-16",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "fondamentaux",
-   "dev"
+   "actualite",
+   "comprendre"
   ],
   "resume": "Selon la vidéo, Anthropic présente Claude Fable 5.2 comme capable de concevoir des appareils électroniques qui fonctionnent, à partir d'une demande d'un paragraphe. L'auteur en tire une leçon plus large : seul compte le coût d'une tâche réussie, mesuré sur ses propres cas.",
   "points": [
@@ -352,7 +376,9 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Thèse : ce qui se vérifie sur un écran perd de la valeur, ce qui se vérifie dans le monde réel (tests, certification, savoir quoi construire) en gagne. Le coût réel de calcul des trois cartes reste inconnu.",
    "La vidéo renvoie vers un Patreon et un atelier payant sur l'évaluation d'agents."
   ],
-  "avis": "Le volet électronique concerne peu la structure. L'idée centrale est en revanche utile en formation : un tarif ou un score ne dit rien tant qu'on n'a pas testé sur ses propres tâches avec un critère de réussite. Résultats publiés par l'éditeur et un partenaire commercial, non reproduits de façon indépendante ; promotion d'un Patreon payant.",
+  "avis": "Selon Anthropic, Claude Fable 5.2 aurait conçu trois appareils électroniques fonctionnels ; l'auteur en tire une leçon utile : un tarif ou un score ne dit rien tant qu'on n'a pas mesuré le coût d'une tâche réussie sur ses propres cas. Les résultats sont publiés par l'éditeur et un partenaire commercial, non reproduits de façon indépendante, et les prototypes n'ont subi ni test de sécurité électrique ni certification. Le coût réel de calcul reste inconnu, et la vidéo renvoie vers un Patreon et un atelier payants.",
+  "avisStructure": "Le volet électronique concerne peu la structure, mais l'idée de tester un outil sur ses propres tâches avec un critère de réussite est utile en formation.",
+  "avisDev": "Rapporte des capacités annoncées d'un modèle en conception électronique et insiste sur la mesure du coût par tâche réussie sur ses propres cas ; résultats publiés par l'éditeur et un partenaire, non reproduits.",
   "tags": [
    "anthropic",
    "claude",
@@ -360,8 +386,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "évaluation",
    "tarification",
    "métiers"
-  ],
-  "avisDev": "Rapporte des capacités annoncées d'un modèle en conception électronique et insiste sur la mesure du coût par tâche réussie sur ses propres cas ; résultats publiés par l'éditeur et un partenaire, non reproduits."
+  ]
  },
  {
   "id": "rWOSpRJZZyw",
@@ -370,10 +395,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 942,
   "lot": "2026-11-16",
   "categorie": "Analyse",
+  "public": 1,
   "interet": 1,
   "dev": 0,
   "usages": [
-   "fondamentaux"
+   "societe"
   ],
   "resume": "La vidéo soutient qu'OpenAI chercherait à rendre les utilisateurs dépendants de ChatGPT pour collecter leurs données et devenir « le système d'exploitation de nos cerveaux ». Aucun plan ni document n'a « fuité » : le titre ne correspond pas au contenu.",
   "points": [
@@ -385,7 +411,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Spéculation : implants cerveau-machine (Merge Labs, Neuralink) qui relieraient directement l'IA à la pensée. L'auteur affirme que les alternatives open source n'ont presque aucune chance.",
    "Deux promotions commerciales : un PEA chez XTB (partenariat déclaré) et un abonnement payant « Macro Insider », sans rapport avec le sujet."
   ],
-  "avis": "Peu exploitable : le ton est conspirationniste, la plupart des chiffres ne sont pas sourcés dans la vidéo et le titre promet une fuite qui n'existe pas. Seule l'idée de délégation de la réflexion à l'IA peut nourrir une discussion en formation, à condition de retrouver l'étude d'origine. Vidéo sponsorisée par un courtier, avec promotion d'un service payant.",
+  "avis": "Thèse alarmiste selon laquelle OpenAI chercherait à rendre les utilisateurs dépendants de ChatGPT pour collecter leurs données ; le ton est conspirationniste et le titre promet une fuite qui n'existe pas. La plupart des chiffres ne sont pas sourcés ; seule l'idée de délégation de la réflexion à l'IA mérite discussion, à condition de retrouver l'étude d'origine. Vidéo sponsorisée par un courtier, avec promotion d'un service payant sans rapport avec le sujet.",
   "tags": [
    "openai",
    "chatgpt",
@@ -401,10 +427,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 835,
   "lot": "2026-11-16",
   "categorie": "Business",
+  "public": 1,
   "interet": 1,
   "dev": 0,
   "usages": [
-   "fondamentaux"
+   "business"
   ],
   "resume": "La vidéo explique la chute boursière des fabricants de puces du jeudi 5 novembre par trois causes : le coût des centres de données d'IA, la hausse des taux d'intérêt et le résultat des élections américaines de mi-mandat. Elle se termine par des conseils d'épargne.",
   "points": [
@@ -417,7 +444,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Conclusion de l'auteur : une correction, pas encore un krach. Conseils d'épargne : ne pas vendre sous le coup de l'émotion, garder un ETF monde, éviter les ETF à effet de levier.",
    "Vidéo sponsorisée par un VPN (CyberGhost), avec un simulateur renvoyant vers la chaîne."
   ],
-  "avis": "Hors du périmètre de la structure : il s'agit surtout de finance et de bourse. Seul élément de contexte : le coût des centres de données et la contestation locale peuvent peser à terme sur le prix des services d'IA. Chiffres nombreux mais sources non montrées, titre accrocheur, conseils financiers et sponsor.",
+  "avis": "Explication financière de la chute des valeurs des semi-conducteurs le 5 novembre, avec un seul élément lié à l'IA : le coût des centres de données et la contestation locale peuvent peser à terme sur le prix des services. Chiffres nombreux mais sources non montrées, titre accrocheur qui exagère le volet espionnage, conseils d'épargne et vidéo sponsorisée par un VPN.",
   "tags": [
    "bourse",
    "nvidia",
@@ -433,10 +460,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 33,
   "lot": "2026-11-16",
   "categorie": "Témoignage",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "fondamentaux"
+   "societe",
+   "comprendre"
   ],
   "resume": "Extrait de podcast : certains candidats cacheraient dans leur CV du texte blanc sur fond blanc, invisible pour un humain mais lu par une IA de tri. Le but est que l'agent fasse ressortir leur dossier.",
   "points": [
@@ -445,15 +474,16 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Objectif : que l'agent de tri remonte le dossier sur toutes les offres possibles. L'intervenant parle de « pièges » pour les modèles de langage, aussi présents sur des sites web.",
    "L'intervenant pense que c'est exploité mais dit ne pas avoir d'exemple. Aucun chiffre ni source. L'autre intervenant veut l'appliquer à son site."
   ],
-  "avis": "Bon exemple concret pour expliquer l'injection de consignes cachées dans un document, et pour rappeler qu'un tri de candidatures par IA doit rester vérifié par un humain. À ne pas présenter aux stagiaires comme une astuce : l'extrait ne cite aucun cas réel et il s'agit de mentir. Extrait très court, contenu limité.",
+  "avis": "Extrait de podcast qui donne un exemple concret d'instructions cachées dans un document : du texte blanc sur blanc dans un CV, invisible pour un humain mais lu par une IA de tri. Il rappelle qu'un tri automatique doit rester vérifié par un humain. L'intervenant ne cite aucun cas réel, aucun chiffre ni source, et la pratique décrite revient à mentir ; extrait très court.",
+  "avisStructure": "Bon exemple pour expliquer l'injection de consignes cachées et rappeler qu'un tri de candidatures par IA doit être vérifié par un humain, à ne pas présenter aux stagiaires comme une astuce.",
+  "avisDev": "Exemple simple d'instructions cachées dans un document, à prendre en compte pour tout système qui ingère des fichiers (tri, RAG) ; extrait très court, sans cas réel cité.",
   "tags": [
    "cv",
    "recrutement",
    "injection de prompt",
    "sécurité",
    "tri automatique"
-  ],
-  "avisDev": "Exemple simple d'instructions cachées dans un document, à prendre en compte pour tout système qui ingère des fichiers (tri, RAG) ; extrait très court, sans cas réel cité."
+  ]
  },
  {
   "id": "1CXHmfMd4wY",
@@ -462,10 +492,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 44,
   "lot": "2026-11-16",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 0,
   "usages": [
-   "fondamentaux"
+   "quotidien",
+   "metiers"
   ],
   "resume": "Le « workslop » désigne, selon la vidéo, le fait d'envoyer à un collègue la réponse brute d'une IA au lieu de réfléchir à sa question. Le travail n'a pas disparu : il est reporté sur celui qui reçoit.",
   "points": [
@@ -474,7 +506,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Conséquence : le destinataire doit décoder et corriger. L'effort est déplacé, pas supprimé.",
    "Opinion de l'auteur, sans chiffre ni étude citée. Extrait d'une vidéo plus longue de la même chaîne."
   ],
-  "avis": "Notion simple et parlante pour la séance sur les bonnes pratiques : relire et adapter une réponse d'IA avant de la transmettre à un collègue ou à une personne accompagnée. L'extrait ne cite aucune source et reste une opinion. Le terme est transcrit « work slope » dans les sous-titres.",
+  "avis": "Le « workslop » désigne, selon la vidéo, le fait d'envoyer à un collègue la réponse brute d'une IA sans la retravailler : le texte a l'air propre, mais l'effort est reporté sur celui qui reçoit. Notion simple et parlante, mais c'est une opinion de l'auteur, sans chiffre ni étude citée, tirée d'un extrait d'une vidéo plus longue. Le terme est transcrit « work slope » dans les sous-titres.",
+  "avisStructure": "Notion parlante pour une séance sur les bonnes pratiques : relire et adapter une réponse d'IA avant de la transmettre à un collègue ou à une personne accompagnée.",
   "tags": [
    "bonnes pratiques",
    "qualité",
@@ -489,10 +522,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 163,
   "lot": "2026-11-16",
   "categorie": "Actualité",
+  "public": 3,
   "interet": 3,
   "dev": 2,
   "usages": [
-   "fondamentaux"
+   "societe"
   ],
   "resume": "Selon la vidéo, des chercheurs de Cisco Talos ont décrit le 31 octobre Volta, un logiciel malveillant pour Windows qui vole les données d'un ordinateur puis demande à une IA d'estimer ce que vaut la victime. Si une IA refuse, il en essaie une autre.",
   "points": [
@@ -504,15 +538,16 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Thèse : la foule protégeait chacun, car analyser une victime prenait du temps. L'IA supprime ce délai.",
    "Conseils donnés : écrire sa phrase de récupération crypto sur papier, et retirer sa carte bancaire du navigateur (dans Chrome : paramètres, saisie automatique, modes de paiement)."
   ],
-  "avis": "Très utile pour la séance sur la sécurité : exemple concret, sources citées dans la description, et un conseil simple applicable par tous (ne pas enregistrer sa carte dans le navigateur). Il montre aussi que les refus d'une IA ne suffisent pas quand un attaquant peut changer de modèle. Réserve : un seul exemplaire analysé, sans victime connue ; « Anthropic » est transcrit « Tropic ».",
+  "avis": "Exemple concret d'un logiciel malveillant qui vole les données d'un ordinateur puis demande à une IA d'estimer ce que vaut la victime, en changeant de modèle quand l'un refuse : cela montre que les refus d'une IA ne suffisent pas face à un attaquant. Sources citées dans la description, et conseils simples applicables par tous (phrase de récupération crypto sur papier, carte bancaire retirée du navigateur). Réserve : un seul exemplaire analysé, sans victime connue.",
+  "avisStructure": "Très utile pour une séance sur la sécurité, avec un conseil simple applicable par tous les salariés : ne pas enregistrer sa carte bancaire dans le navigateur.",
+  "avisDev": "Décrit un logiciel malveillant qui exploite des API de modèles et contourne les refus en changeant de modèle, utile pour comprendre les limites des garde-fous ; un seul exemplaire analysé, sans victime connue.",
   "tags": [
    "cybersécurité",
    "logiciel malveillant",
    "données personnelles",
    "mots de passe",
    "navigateur"
-  ],
-  "avisDev": "Décrit un logiciel malveillant qui exploite des API de modèles et contourne les refus en changeant de modèle, utile pour comprendre les limites des garde-fous ; un seul exemplaire analysé, sans victime connue."
+  ]
  },
  {
   "id": "GaYppkDHRMQ",
@@ -521,10 +556,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 95,
   "lot": "2026-11-16",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "dev"
+   "dev",
+   "quotidien"
   ],
   "resume": "La vidéo liste dix usages de Claude Code à la maison, du vieil iPad recyclé en écran mural au remplacement d'abonnements logiciels. Elle renvoie vers un guide obtenu en commentant.",
   "points": [
@@ -535,7 +572,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Dernier usage : faire coder ses propres applications pour remplacer des logiciels payants.",
    "Guide et prompts obtenus en commentant ; la description renvoie aussi vers un atelier en direct."
   ],
-  "avis": "Peu utile pour la structure : usages personnels, aucun n'est montré en détail, et plusieurs reviennent à modifier le système d'appareils sans en mesurer les risques. Format promotionnel (guide contre commentaire) et chiffres non sourcés. « Claude Code » est transcrit « Cloudcode ».",
+  "avis": "Liste de dix usages domestiques de Claude Code, du vieil iPad recyclé en écran mural au remplacement d'abonnements logiciels, sans qu'aucun ne soit montré en détail. Plusieurs reviennent à modifier le système d'appareils sans en mesurer les risques, les chiffres et anecdotes ne sont pas sourcés, et le format est promotionnel (guide obtenu contre un commentaire, atelier en direct).",
   "tags": [
    "claude code",
    "domotique",
@@ -550,10 +587,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 32,
   "lot": "2026-11-16",
   "categorie": "Outil",
+  "public": 1,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "dev"
+   "dev",
+   "creation"
   ],
   "resume": "Anatomy est présentée comme une skill gratuite pour Claude Code qui explique une idée en construisant une petite machine animée. Le résultat est une page web qui s'ouvre dans un navigateur.",
   "points": [
@@ -563,14 +602,15 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Popularité annoncée : plus de 24 000 étoiles sur GitHub en moins d'un mois. Chiffre non vérifié.",
    "Le lien est donné en commentaire épinglé ou contre un commentaire."
   ],
-  "avis": "Piste intéressante pour un formateur : produire des supports visuels interactifs pour expliquer une notion technique. Rien n'est dit sur la justesse des explications produites, qui reste à vérifier. Nécessite Claude Code, donc un service en ligne ; présentation très courte et promotionnelle.",
+  "avis": "Présentation d'Anatomy, un skill gratuit pour Claude Code qui explique une idée en construisant une machine animée dans une page web. Rien n'est dit sur la justesse des explications produites, qui reste à vérifier, et la popularité annoncée n'est pas vérifiée. Présentation très courte et promotionnelle (lien contre un commentaire), qui suppose d'utiliser Claude Code, un service en ligne.",
+  "avisStructure": "Piste pour un formateur qui veut produire des supports visuels interactifs, à condition de vérifier la justesse des explications générées.",
+  "avisDev": "Présente un skill Claude Code gratuit qui génère des pages animées pour expliquer une notion technique ; la justesse des explications n'est pas évaluée et la présentation est courte et promotionnelle.",
   "tags": [
    "claude code",
    "skills",
    "pédagogie",
    "visualisation"
-  ],
-  "avisDev": "Présente un skill Claude Code gratuit qui génère des pages animées pour expliquer une notion technique ; la justesse des explications n'est pas évaluée et la présentation est courte et promotionnelle."
+  ]
  },
  {
   "id": "mPMEolH63BM",
@@ -579,11 +619,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 44,
   "lot": "2026-11-16",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
    "local",
-   "fondamentaux"
+   "societe"
   ],
   "resume": "La vidéo présente trois moyens d'utiliser une IA qui ne refuse aucune question : un service en ligne, le jailbreak et un modèle local. Les noms des outils sont montrés à l'écran mais pas prononcés.",
   "points": [
@@ -592,7 +633,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Troisième moyen : un modèle local dans LM Studio, en tapant un mot-clé dans la recherche (non prononcé). Argument : les conversations restent sur l'ordinateur.",
    "L'autrice affirme que tout est légal et « à titre informatif ». Le message final oppose l'adulte à une IA qui le « babysitte »."
   ],
-  "avis": "Peu utile, et à manier avec prudence : retirer les filtres ne rend pas les réponses plus justes et supprime des garde-fous. Seul point exploitable : le modèle local garde les conversations sur la machine, ce qui est déjà couvert par d'autres fiches. Contenu très court, les noms n'apparaissent qu'à l'écran.",
+  "avis": "La vidéo présente trois moyens d'utiliser une IA qui ne refuse aucune question : un service en ligne, le jailbreak et un modèle local. Retirer les filtres ne rend pas les réponses plus justes et supprime des garde-fous ; seul point utile, un modèle local garde les conversations sur l'ordinateur. Contenu très court, les noms des outils n'apparaissent qu'à l'écran.",
   "tags": [
    "modèles non censurés",
    "jailbreak",
@@ -607,6 +648,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 35,
   "lot": "2026-11-16",
   "categorie": "Outil",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
@@ -620,15 +662,16 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Fonctionne sur Mac, Windows et Linux, s'installe en une commande, et marche avec Claude Code selon la description.",
    "Le guide d'installation est envoyé contre un commentaire."
   ],
-  "avis": "Intéressant pour la séance sur les agents : une autre façon de piloter un ordinateur, qui s'appuie sur les mêmes informations que les lecteurs d'écran. Pas de capture d'écran ne veut pas dire pas de données envoyées : le contenu des fenêtres lu par l'outil part vers le modèle. Un agent qui remplit des formulaires doit rester sous validation humaine ; présentation très courte et promotionnelle.",
+  "avis": "Montre une autre façon de laisser une IA piloter un ordinateur : lire l'arbre d'accessibilité, comme les lecteurs d'écran, plutôt que des captures d'écran. Réserves : pas de capture ne veut pas dire pas de données envoyées, le contenu des fenêtres part vers le modèle. Un agent qui remplit des formulaires doit rester sous validation humaine ; présentation très courte et promotionnelle.",
+  "avisStructure": "Peut servir dans une séance sur les agents pour montrer comment une IA pilote un ordinateur et pourquoi ses actions doivent rester validées par un humain.",
+  "avisDev": "Présente un outil open source qui laisse Claude piloter les applications via l'arbre d'accessibilité plutôt que par captures d'écran ; présentation très courte, et le contenu des fenêtres part quand même vers le modèle.",
   "tags": [
    "agents",
    "accessibilité",
    "automatisation",
    "claude code",
    "open source"
-  ],
-  "avisDev": "Présente un outil open source qui laisse Claude piloter les applications via l'arbre d'accessibilité plutôt que par captures d'écran ; présentation très courte, et le contenu des fenêtres part quand même vers le modèle."
+  ]
  },
  {
   "id": "IPyoPZ-xaPs",
@@ -637,10 +680,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 43,
   "lot": "2026-11-16",
   "categorie": "Analyse",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "metiers"
+   "metiers",
+   "dev"
   ],
   "resume": "Selon l'auteur, le développeur qui se contente d'écrire du code est « hors-jeu ». Sa valeur se déplace vers la conception, l'architecture et la communication.",
   "points": [
@@ -649,7 +694,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Celui qui ne fait qu'écrire des lignes de code serait bientôt remplacé, ou déjà obsolète.",
    "Opinion sans chiffre, sans étude et sans exemple. Extrait d'une vidéo plus longue."
   ],
-  "avis": "Thème important pour les stagiaires en reconversion vers le numérique, mais l'extrait n'apporte qu'une affirmation tranchée, sans élément pour l'étayer. À utiliser au mieux comme amorce de débat, pas comme constat. Le ton peut inquiéter inutilement des débutants.",
+  "avis": "Le thème, l'évolution du métier de développeur vers la conception, est important. Mais l'extrait n'apporte qu'une affirmation tranchée, sans chiffre, sans étude et sans exemple. Le ton peut inquiéter inutilement des débutants.",
   "tags": [
    "métiers",
    "développeur",
@@ -665,10 +710,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 88,
   "lot": "2026-11-16",
   "categorie": "Ressource",
+  "public": 3,
   "interet": 3,
   "dev": 1,
   "usages": [
-   "fondamentaux",
+   "comprendre",
    "local"
   ],
   "resume": "La vidéo explique en quatre étapes pourquoi l'IA utilise des cartes graphiques plutôt que des processeurs : elle fait des milliards de multiplications simples qui peuvent être menées en même temps. Une carte graphique a des milliers de petits cœurs faits pour cela.",
@@ -680,7 +726,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Historique : en 2012, trois chercheurs de Toronto entraînent une IA de reconnaissance d'images sur deux cartes de jeu vidéo. Les puces d'IA de Nvidia ne sont plus faites pour le jeu mais gardent ce nom.",
    "Sources listées en description : fiches techniques Intel et Nvidia, guide CUDA, article de 2012 (Krizhevsky, Sutskever, Hinton), Kaplan et al. (2020)."
   ],
-  "avis": "Explication courte, claire et sourcée, utilisable telle quelle en séance de fondamentaux ou en introduction à l'IA locale (pourquoi la carte graphique compte dans le choix d'une machine). Elle simplifie beaucoup : le rôle de la mémoire de la carte, important pour l'IA locale, n'est pas abordé.",
+  "avis": "Explication courte, claire et sourcée de pourquoi l'IA tourne sur des cartes graphiques : des milliards de multiplications simples menées en même temps. Elle aide aussi à comprendre pourquoi la carte graphique compte dans le choix d'une machine. Elle simplifie beaucoup : le rôle de la mémoire de la carte, important pour l'IA locale, n'est pas abordé.",
+  "avisStructure": "Utilisable telle quelle en séance d'introduction à l'IA ou à l'IA locale, pour expliquer le rôle de la carte graphique.",
   "tags": [
    "fondamentaux",
    "gpu",
@@ -696,6 +743,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 50,
   "lot": "2026-11-16",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
@@ -709,15 +757,16 @@ window.VEILLE = (window.VEILLE || []).concat([
    "L'auteur estime que l'IA fait moins d'erreurs qu'un débutant, mais produit un tel volume de code que valider devient le gros du travail. Comparaison non étayée.",
    "Cette tâche est obligatoire et, selon lui, moins motivante ; elle a changé le métier. Extrait d'une vidéo plus longue."
   ],
-  "avis": "Utile pour la formation des collègues : rappeler que la responsabilité du résultat reste humaine et que la vérification a un coût en temps. Rejoint l'idée, présente dans d'autres fiches, que savoir évaluer devient une compétence clé. Opinion personnelle, centrée sur le développement, sans source.",
+  "avis": "Rappelle que la responsabilité du résultat reste humaine quand on travaille avec des agents, et que vérifier leur production prend du temps. Rejoint l'idée que savoir évaluer devient une compétence clé. Opinion personnelle, centrée sur le développement, sans source ; la comparaison avec un débutant n'est pas étayée.",
+  "avisStructure": "Utile pour former les collègues : la responsabilité du résultat reste humaine et la vérification a un coût en temps.",
+  "avisDev": "Pointe le coût de vérification du code produit par les agents et la responsabilité qui reste au développeur ; opinion personnelle, sans source.",
   "tags": [
    "vérification",
    "responsabilité",
    "agents",
    "développeur",
    "métiers"
-  ],
-  "avisDev": "Pointe le coût de vérification du code produit par les agents et la responsabilité qui reste au développeur ; opinion personnelle, sans source."
+  ]
  },
  {
   "id": "8UrUiW3gV-g",
@@ -726,11 +775,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 30,
   "lot": "2026-11-16",
   "categorie": "Actualité",
+  "public": 2,
   "interet": 3,
   "dev": 3,
   "usages": [
    "dev",
-   "fondamentaux"
+   "societe"
   ],
   "resume": "Selon une enquête de GitGuardian citée par la vidéo, plus de 31 000 secrets liés à Claude Code ont été exposés sur GitHub, dont plus de 5 300 encore valides. En cause : des autorisations permanentes qui enregistrent une clé dans un fichier de configuration.",
   "points": [
@@ -740,14 +790,15 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Conseil : vérifier ses autorisations et ses fichiers de configuration avant de publier un dépôt.",
    "Le titre parle de « Claude Codex », mais la vidéo ne traite que de Claude Code. La transcription s'arrête avant la fin."
   ],
-  "avis": "Directement utile pour le développement et pour la séance sécurité : ne jamais écrire une clé en clair dans une commande, et relire les fichiers de configuration d'un outil d'IA avant de pousser un dépôt. Les chiffres viennent d'un éditeur de sécurité qui vend une solution de détection, et ne sont pas vérifiés ici ; vidéo très courte.",
+  "avis": "Signale un risque concret : en autorisant définitivement une commande qui contient une clé d'API, Claude Code peut l'enregistrer dans un fichier de configuration, qui devient public s'il est publié sur GitHub. Leçon simple : ne jamais écrire une clé en clair et relire ces fichiers avant de publier. Réserves : selon la vidéo, les chiffres viennent de GitGuardian, un éditeur de sécurité qui vend une solution de détection, et l'enquête n'est pas montrée ; vidéo très courte, titre erroné (« Claude Codex »).",
+  "avisStructure": "Utile pour une séance sur la sécurité : ne jamais écrire une clé en clair et relire les fichiers de configuration d'un outil d'IA avant de publier.",
+  "avisDev": "Signale que les autorisations permanentes de Claude Code peuvent enregistrer une clé d'API dans un fichier de configuration publié ensuite sur GitHub ; chiffres attribués à un éditeur de sécurité, non vérifiés ici.",
   "tags": [
    "sécurité",
    "secrets",
    "claude code",
    "github",
    "configuration"
-  ],
-  "avisDev": "Signale que les autorisations permanentes de Claude Code peuvent enregistrer une clé d'API dans un fichier de configuration publié ensuite sur GitHub ; chiffres attribués à un éditeur de sécurité, non vérifiés ici."
+  ]
  }
 ]);

@@ -1,5 +1,10 @@
 /* Synthèse de la veille (L'essentiel, Tendances, Points de vigilance), rédigée à la main. */
 window.VEILLE_SYNTHESE = {
+ "enBref": [
+  "**Rapporté, pas validé.** Noms, chiffres et incidents viennent des vidéos ; certaines se contredisent.",
+  "**Sources promotionnelles.** Beaucoup de vidéos renvoient vers une formation payante, un abonnement ou un sponsor : recouper avant de relayer.",
+  "**Gratuit ne veut pas dire sans coût.** Un outil libre auto-hébergé demande installation, mises à jour et sécurité."
+ ],
  "essentiel": [
   "**Lecture :** seule une minorité des fiches a un intérêt direct pour la structure ; le reste éclaire le contexte ou relève surtout de la promotion. Les chiffres à jour sont calculés au-dessus.",
   "**Sources très concentrées :** 48 des 56 fiches ajoutées le 10 novembre viennent d'une seule chaîne (« IA et Stratégie »). C'est du commentaire stratégique, souvent sans source, qui renvoie à un abonnement payant. À diversifier.",

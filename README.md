@@ -3,7 +3,7 @@
 Site statique (HTML, CSS, JavaScript, sans dépendance) qui réunit deux sources pour l'équipe :
 
 - les **formations IA suivies** : notes structurées, points à retenir, outils présentés ;
-- une **veille sur des vidéos YouTube** : une fiche par vidéo, avec un avis sur son utilité pour la structure.
+- une **veille sur des vidéos YouTube**, pour toute personne curieuse de l'IA : une fiche par vidéo liée à l'IA ou au numérique, avec un avis et trois notes (pour tous, pour une structure qui forme ses équipes, pour un développeur).
 
 Les outils des deux sources sont regroupés dans une seule boîte à outils.
 
@@ -23,10 +23,10 @@ assets/js/
   core/data.js                   → accès aux données, fusion des outils formations + veille
   core/router.js                 → navigation par ancre (#/page/…) ; chaque vue s'y enregistre
   views/accueil.js, formation.js, outils.js, methode.js
-  views/veille/model.js          → usages, lectures « structure / dev », filtres et tri (sans HTML)
+  views/veille/model.js          → thèmes, trois lectures (pour tous / structure / dev), filtres et tri (sans HTML)
   views/veille/fiche.js          → ligne de liste et fiche complète
   views/veille/panel.js          → panneau latéral
-  views/veille/index.js          → assemblage de la page Veille
+  views/veille/index.js          → page Veille : arrivée guidée (cette semaine, à voir, en bref, thèmes) et liste paginée
   views/animer/contenu.js        → onglets d'une séance ; animer/index.js → guide, horloge, clavier
   ui/header.js                   → thème clair / sombre, onglet Animer discret
   main.js                        → démarrage (chargé en dernier)
@@ -73,16 +73,20 @@ Chaque lot a son fichier : `data/veille/fiches/AAAA-MM-JJ.js`, qui commence par 
   "duree": 600,               // en secondes ; 0 pour un post
   "lot": "2026-11-10",        // date d'ajout
   "categorie": "Analyse",     // Actualité, Analyse, Business, Outil, Ressource, Technique, Témoignage
-  "interet": 2,               // utilité pour la structure : 3 élevé, 2 moyen, 1 faible
-  "dev": 2,                   // intérêt pour le développeur : 3 à tester, 2 utile, 1 marginal, 0 hors dev
-  "usages": ["local", "dev"], // 1 ou 2, le principal d'abord : fondamentaux, copilot, local, metiers, dev
+  "public": 2,                // pour tous : 3 à voir, 2 intéressant, 1 secondaire
+  "interet": 2,               // pour la structure : 3 élevé, 2 moyen, 1 faible
+  "dev": 2,                   // pour le développeur : 3 à tester, 2 utile, 1 marginal, 0 hors dev
+  "usages": ["local", "dev"], // thèmes, 1 ou 2, le principal d'abord (voir ci-dessous)
   "resume": "…",
   "points": ["…"],
-  "avis": "Ce que ça apporte à la structure, et les réserves.",
+  "avis": "Ce que ça apporte à une personne curieuse de l'IA, et les réserves.",
+  "avisStructure": "Une phrase : l'utilité pour la structure (seulement si interet >= 2).",
   "avisDev": "Une phrase : ce que ça apporte au développeur (seulement si dev >= 2).",
   "tags": ["…"]
 }
 ```
+
+Thèmes (`usages`) : `comprendre` (fonctionnement, limites, vocabulaire), `actualite` (sorties, annonces, comparatifs), `quotidien` (assistants, Copilot, productivité), `creation` (image, vidéo, audio, design), `local` (modèles chez soi, RAG, souveraineté), `dev` (agents de code, outils, techniques), `metiers` (emploi, compétences, formation), `societe` (sécurité, arnaques, droit, éthique), `business` (entreprises, marchés, promesses), `autres` (numérique hors IA).
 
 Pour un post (pas une vidéo), ajouter `"url": "https://www.youtube.com/post/…"`.
 

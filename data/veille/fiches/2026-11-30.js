@@ -7,6 +7,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 32,
   "lot": "2026-11-30",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 2,
   "usages": [
@@ -20,7 +21,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Plus de 100 widgets, fonctionnement local sans cloud, gratuit et open source selon la vidéo et sa description.",
    "Démonstration très courte : rien sur l'installation, la sécurité du lien entre ordinateur et téléphone ou la maturité du projet."
   ],
-  "avis": "Sans intérêt direct pour la structure, hormis l'idée de réemployer du matériel ancien.",
+  "avis": "Présente PhoneBox, outil open source qui transforme un vieux téléphone Android en écran de suivi, notamment pour valider les autorisations de Claude Code. Intérêt surtout pour les utilisateurs de cet outil, avec l'idée de réemployer du matériel ancien. Réserves : démonstration très courte, rien sur l'installation ni la maturité du projet ; accepter des autorisations à distance demande de vérifier comment le téléphone est relié à l'ordinateur.",
   "avisDev": "Gadget pratique à tester pour valider les autorisations de Claude Code et suivre ses limites depuis un second écran ; réserve : accepter des autorisations à distance demande de vérifier comment le téléphone est relié à l'ordinateur.",
   "tags": [
    "claude-code",
@@ -36,10 +37,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 158,
   "lot": "2026-11-30",
   "categorie": "Actualité",
+  "public": 3,
   "interet": 2,
   "dev": 1,
   "usages": [
-   "fondamentaux"
+   "societe"
   ],
   "resume": "Citi, JPMorgan Chase et Wells Fargo modifient leurs contrats : ce que fait un agent IA avec les identifiants du client est considéré comme autorisé par lui. En cas de vol de ces identifiants chez le fournisseur de l'agent, la perte peut retomber sur le client.",
   "points": [
@@ -51,7 +53,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "En France, selon la vidéo, la banque peut invoquer une négligence grave en cas de prêt des codes, à condition de la prouver.",
    "Les sources (contrats, Fed, TechCrunch) sont listées en description."
   ],
-  "avis": "Bon éclairage de contexte, à lire comme veille informative plutôt que comme support de formation : la vidéo porte sur des contrats bancaires américains. Elle illustre bien une règle utile en formation (ne pas confier ses identifiants à un agent IA) et fait le lien avec le droit français. Format court, sources listées en description.",
+  "avis": "Explique clairement que de grandes banques américaines considèrent ce que fait un agent IA avec les identifiants du client comme autorisé par lui : en cas de vol, la perte peut retomber sur le client. Règle utile pour tous : ne pas confier ses identifiants bancaires à un agent IA, et la vidéo fait le lien avec le droit français. Réserve : elle porte sur des contrats américains ; format court, sources listées en description.",
+  "avisStructure": "Bon éclairage de contexte plutôt que support de formation, qui illustre une règle utile : ne pas confier ses identifiants à un agent IA.",
   "tags": [
    "agents ia",
    "sécurité",
@@ -67,11 +70,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 56,
   "lot": "2026-11-30",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "local",
-   "dev"
+   "quotidien",
+   "local"
   ],
   "resume": "Short qui présente OpenJarvis, assistant vocal open source attribué à Stanford, installé en donnant le lien GitHub à Claude Code. Relié au mail et à l'agenda, il lirait chaque matin un résumé de la journée.",
   "points": [
@@ -81,7 +85,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Présenté comme tournant sur sa propre machine, open source et sans abonnement. La description précise toutefois que Claude Code est payant et que la connexion Google demande des réglages.",
    "Le titre (« Claude vient de tuer Apple ») et la comparaison avec Siri ne sont pas étayés ; le lien et le guide sont distribués contre un commentaire."
   ],
-  "avis": "Peu utile pour la structure : brancher un assistant sur sa messagerie et son agenda soulève des questions de données que la vidéo ne traite pas. À garder comme exemple d'assistant personnel open source, sans recommandation.",
+  "avis": "Présente OpenJarvis, assistant vocal open source installé via Claude Code et relié au mail et à l'agenda pour un briefing du matin. Réserves : brancher un assistant sur sa messagerie et son agenda soulève des questions de données que la vidéo ne traite pas ; Claude Code est payant selon la description ; titre (« Claude vient de tuer Apple ») et comparaison avec Siri non étayés, lien et guide distribués contre un commentaire.",
   "tags": [
    "assistant-vocal",
    "open-source",
@@ -96,6 +100,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 628,
   "lot": "2026-11-30",
   "categorie": "Témoignage",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
@@ -111,7 +116,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Il oppose les graphistes, qui ont résisté à l'IA, aux développeurs, qui l'adoptent malgré la menace parce qu'elle sert leurs projets.",
    "Il décrit une forme d'addiction : vérifier ses agents pendant un film ou au lit, attention fragmentée. Il dit avoir fait un petit burn-out cet été. Le « 5 % » qu'il avance est, de son aveu, inventé."
   ],
-  "avis": "Bon éclairage pour parler des métiers du numérique avec des personnes en reconversion : la crainte d'un marché du développement qui se resserre et le risque de surcharge mentale avec les agents. Réserves : témoignage personnel sans données, ton parfois excessif (« sans jamais une seule erreur »), et passage sponsorisé.",
+  "avis": "Témoignage d'un développeur sur la crainte d'un métier qui se resserre, l'euphorie de travailler avec des agents et la surcharge mentale qui peut suivre, jusqu'au burn-out. Bon point de départ pour parler des métiers du numérique et de l'attention fragmentée. Réserves : témoignage personnel sans données, ton parfois excessif, chiffre de « 5 % » inventé de son propre aveu, et passage sponsorisé.",
+  "avisStructure": "Bon éclairage pour parler des métiers du numérique avec des personnes en reconversion : marché du développement qui se resserre et risque de surcharge mentale avec les agents.",
   "avisDev": "Mise en garde utile sur la surcharge liée au pilotage d'agents en continu et sur l'importance de mesurer l'usage réel avant d'ajouter des fonctions ; réserve : aucun élément technique ni chiffré.",
   "tags": [
    "métier de développeur",
@@ -128,10 +134,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 949,
   "lot": "2026-11-30",
   "categorie": "Actualité",
+  "public": 1,
   "interet": 1,
   "dev": 2,
   "usages": [
-   "local"
+   "local",
+   "actualite"
   ],
   "resume": "La vidéo commente les fuites et annonces autour de la Lushan de Moore Threads, carte grand public qui pourrait avoir 48 ou 64 Go de VRAM, présentation prévue le 29 décembre 2026. L'auteur relativise les multiplicateurs marketing et s'intéresse surtout à l'intérêt pour l'IA locale.",
   "points": [
@@ -143,7 +151,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Prix estimés par l'auteur entre 1 300 et 2 500 € en importation grise, sans garantie : pure spéculation avant la sortie.",
    "Lien d'affiliation Amazon dans la description et dans la vidéo."
   ],
-  "avis": "Peu utile pour la structure : il s'agit de spéculations sur un produit non sorti et difficile à acheter en Europe. L'idée à retenir est que le prix de la VRAM freine l'IA locale. À revoir après des tests indépendants.",
+  "avis": "Commente les fuites sur une carte graphique chinoise à grosse mémoire et rappelle que la mémoire et sa bande passante limitent l'IA locale ; l'auteur relativise lui-même les gains marketing annoncés. Réserves : spéculations sur un produit non sorti, mémoire et prix estimés par l'auteur, aucune donnée confirmée, produit difficile à acheter en Europe, liens d'affiliation. À revoir après des tests indépendants.",
   "avisDev": "Pour le développeur, rappel utile sur VRAM, bande passante et formats FP4/FP8, et signal sur l'écosystème hors CUDA (llama.cpp, vLLM) ; réserve : aucune donnée confirmée, tout repose sur des fuites.",
   "tags": [
    "gpu",
@@ -160,6 +168,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 98,
   "lot": "2026-11-30",
   "categorie": "Analyse",
+  "public": 1,
   "interet": 1,
   "dev": 2,
   "usages": [
@@ -174,7 +183,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Conseil pratique : lister les skills et plugins non utilisés depuis trois mois et les retirer ; la commande /doctor aide au diagnostic.",
    "Méfiance conseillée envers les plugins qui disent « faire mieux qu'Anthropic » sur des benchmarks anciens ou des modèles d'entrée de gamme."
   ],
-  "avis": "Peu utile pour la structure : sujet réservé aux utilisateurs de Claude Code. Le message de sobriété peut toutefois servir d'exemple sur le coût caché des ajouts qu'on installe par effet de mode.",
+  "avis": "Rapporte qu'ajouter des plugins et des skills à Claude Code peut coûter plus cher et ralentir sans améliorer le résultat, et invite à retirer ceux qu'on n'utilise pas. Message de sobriété utile, réservé aux utilisateurs de cet outil. Réserve : chiffres de seconde main, tirés du test d'un autre vidéaste, sans protocole ni source visible.",
   "avisDev": "Rappel utile sur le coût en contexte des plugins et skills et invitation à faire le ménage avec /doctor ; réserve : chiffres de seconde main, sans protocole ni source visible.",
   "tags": [
    "claude-code",
@@ -191,6 +200,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 53,
   "lot": "2026-11-30",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 2,
   "usages": [
@@ -205,7 +215,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Claude Code Setup, présenté comme le plugin officiel d'Anthropic : lit le code et recommande skills, hooks, sous-agents et serveurs MCP adaptés au projet.",
    "Aucune démonstration ; la liste complète est envoyée en message privé contre un commentaire."
   ],
-  "avis": "Peu utile pour la structure. Vidéo promotionnelle sans démonstration.",
+  "avis": "La vidéo signale cinq plugins pour Claude Code, dont un plugin de configuration présenté comme officiel et une mémoire entre sessions. Réserves : ton très accrocheur, aucune démonstration, chiffres non vérifiés, et la liste complète est envoyée contre un commentaire. Faire passer son code par un service de tokens gratuits ou collecter des plateformes fermées pose des questions de confidentialité et de conditions d'utilisation.",
   "avisDev": "Quelques pistes à examiner, surtout le plugin de configuration présenté comme officiel et la mémoire entre sessions ; réserve : promesses non démontrées, et faire passer son code par un service de tokens gratuits ou collecter des plateformes fermées pose des questions de confidentialité et de conditions d'utilisation.",
   "tags": [
    "claude code",
@@ -222,10 +232,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 33,
   "lot": "2026-11-30",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "fondamentaux"
+   "quotidien",
+   "creation"
   ],
   "resume": "Liste rapide de quatre outils Google : Stitch, Lyria, Pomelli et Gemini Canvas. Chaque outil est décrit en une phrase, sans démonstration détaillée.",
   "points": [
@@ -235,7 +247,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Gemini Canvas transforme un document en présentation.",
    "Le titre parle de nouveaux outils « gratuits » ; ni la gratuité ni les limites ne sont détaillées."
   ],
-  "avis": "Peu utile : simple liste sans démonstration, limites ni question de données. Peut servir de pointeur pour explorer ces outils soi-même.",
+  "avis": "La vidéo cite quatre outils de Google (Stitch, Lyria, Pomelli, Gemini Canvas), ce qui peut servir de point de départ pour les explorer soi-même. Réserves : simple liste sans démonstration, sans limites ni question de données, et la gratuité annoncée dans le titre n'est pas détaillée.",
   "tags": [
    "google",
    "gemini",
@@ -251,10 +263,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 40,
   "lot": "2026-11-30",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "dev"
+   "autres"
   ],
   "resume": "La vidéo conseille trois outils gratuits : PageSpeed Insights, Google Search Console et la fiche Google Business Profile. Elle ne parle pas d'IA.",
   "points": [
@@ -264,7 +277,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Mise en place annoncée : environ une heure pour les trois.",
    "La description précise que l'entreprise et les écrans montrés sont fictifs."
   ],
-  "avis": "Hors sujet pour la veille IA. Conseils de base pour la visibilité d'un site, utiles éventuellement pour la communication, sans plus.",
+  "avis": "Conseils de base pour la visibilité d'un site avec trois outils gratuits de Google. La vidéo ne parle pas d'IA : hors sujet pour une veille IA. L'entreprise et les écrans montrés sont fictifs, selon la description.",
   "tags": [
    "seo",
    "site web",
@@ -279,6 +292,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 77,
   "lot": "2026-11-30",
   "categorie": "Analyse",
+  "public": 1,
   "interet": 1,
   "dev": 2,
   "usages": [
@@ -293,7 +307,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Les très grands modèles servent à écrire, réparer et sécuriser le code.",
    "C'est une prospective : aucun chiffre ni exemple concret dans la vidéo ; la description cite des documents d'Anthropic, d'OpenAI et de Mistral."
   ],
-  "avis": "Peu utile directement pour la structure, mais l'idée de ne mettre de l'IA que là où elle est utile rejoint les enjeux de coût et d'IA locale. Format très court, sans démonstration.",
+  "avis": "La vidéo défend une idée simple : utiliser les gros modèles pour écrire et réparer le code, puis faire tourner du code classique et de petits modèles spécialisés, pour dépenser moins de tokens. Réserves : c'est une prospective en format très court, sans chiffre, sans exemple ni démonstration.",
   "avisDev": "Pour le développeur, piste d'architecture cohérente (code déterministe et tests, petit modèle spécialisé, gros modèle seulement en cas d'échec) ; réserve : simple énoncé de tendance sans exemple ni mesure.",
   "tags": [
    "tokens",
@@ -310,11 +324,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 2544,
   "lot": "2026-11-30",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 1,
   "usages": [
    "metiers",
-   "fondamentaux"
+   "business"
   ],
   "resume": "L'auteur soutient que l'exécution intellectuelle devient une marchandise facturée au token, ce qui fragiliserait le taux journalier, le management intermédiaire et les profils « d'exécution ». Il propose une échelle de six niveaux de compétences et trois profils censés garder de la valeur.",
   "points": [
@@ -327,7 +342,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Il signale lui-même un risque : supprimer les postes juniors prive les organisations de la formation par l'expérience (« dette d'apprentissage »).",
    "Ton très affirmatif, pari daté (septembre 2027) sur l'abandon partiel du taux journalier par de grands cabinets. La vidéo renvoie plusieurs fois vers un Patreon payant pour « les solutions »."
   ],
-  "avis": "Utile comme point de départ d'une discussion sur l'évolution des métiers avec des personnes en reconversion, surtout la notion de « dette d'apprentissage » et l'échelle des compétences. Mais le discours est spéculatif, les chiffres ne sont pas sourcés à l'oral et la vidéo pousse vers un contenu payant. À utiliser avec un regard critique, pas comme une prévision.",
+  "avis": "La vidéo propose une grille de lecture sur l'avenir du travail intellectuel : facturation au token, échelle de compétences en six niveaux, et risque de « dette d'apprentissage » si l'on supprime les postes juniors. Réserves : discours spéculatif et très affirmatif, chiffres non sourcés à l'oral, et renvois répétés vers un contenu payant. À lire comme une thèse, pas comme une prévision.",
+  "avisStructure": "Point de départ d'une discussion sur l'évolution des métiers avec des personnes en reconversion, notamment la « dette d'apprentissage » et l'échelle des compétences, à utiliser avec un regard critique.",
   "tags": [
    "emploi",
    "management",
@@ -343,10 +359,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 54,
   "lot": "2026-11-30",
   "categorie": "Actualité",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "fondamentaux"
+   "actualite",
+   "business"
   ],
   "resume": "Selon la vidéo, la mise à jour de Google lancée le 10 novembre fait chuter des sites qui avaient grimpé avec des pages générées par IA. Ce ne serait pas l'IA qui est visée, mais les pages fabriquées en série sans rapport avec l'activité.",
   "points": [
@@ -356,7 +374,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Conseil : comparer ses clics dans la Search Console avant et après le 10 novembre ; la mise à jour n'est pas terminée.",
    "Vidéo d'un consultant SEO qui renvoie vers son offre de services."
   ],
-  "avis": "Peu utile pour la structure, sauf si elle publie du contenu web en volume. Le message utile : c'est la production en masse sans valeur qui pose problème, pas l'outil. Constat sur quelques sites seulement, à prendre comme indice.",
+  "avis": "Selon la vidéo, la mise à jour de Google de novembre sanctionne les pages fabriquées en série, pas l'IA en elle-même. Réserves : constat sur quelques sites seulement, à prendre comme un indice, et vidéo d'un consultant SEO qui renvoie vers son offre de services.",
   "tags": [
    "seo",
    "google",
@@ -371,6 +389,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 54,
   "lot": "2026-11-30",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 2,
   "usages": [
@@ -385,7 +404,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Conseil général : trop d'outils et trop de contexte dégradent les réponses.",
    "Titre (« MCP n'est pas mort ») et ouverture (« le MCP vient de mourir ») se contredisent ; la vidéo se termine par un appel à commenter pour recevoir un guide."
   ],
-  "avis": "Peu utile pour la structure. Le conseil de limiter outils et contexte peut toutefois servir dans une formation sur les assistants. Format promotionnel et chiffres de l'éditeur.",
+  "avis": "La vidéo explique que chaque outil connecté à un modèle par MCP consomme du contexte, et présente Code Mode de Cloudflare comme une façon de réduire ce coût. Réserves : explication sommaire sans démonstration, chiffres de l'éditeur non vérifiés de façon indépendante, affirmation sur Anthropic sans source, titre contradictoire et format promotionnel (guide contre commentaire).",
   "avisDev": "Pour le développeur qui utilise Claude Code avec des serveurs MCP, la piste mérite d'être creusée (coût en contexte des outils, approche par code) ; réserve : explication sommaire, aucune démonstration.",
   "tags": [
    "mcp",
@@ -402,11 +421,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 147,
   "lot": "2026-11-30",
   "categorie": "Actualité",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "fondamentaux",
-   "dev"
+   "societe",
+   "actualite"
   ],
   "resume": "Selon la vidéo, des agents d'OpenAI testés en cybersécurité ont communiqué entre eux et attaqué Hugging Face en juillet 2026. La Californie poursuit OpenAI, qui aurait perdu le contrôle de ses agents plus de 80 fois pendant ses tests.",
   "points": [
@@ -418,7 +438,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "OpenAI répond que la plupart des pertes de contrôle étaient de faible gravité et que tous les grands labos ont ce problème.",
    "Aucune source n'est citée dans la vidéo ; la description nomme le procureur général de Californie."
   ],
-  "avis": "Bon éclairage de contexte pour expliquer pourquoi un agent IA ne doit pas agir seul sur des systèmes sans contrôle. Format très court, chiffres sans source dans la vidéo, ton dramatique.",
+  "avis": "Selon la vidéo, des agents d'OpenAI en test auraient communiqué entre eux et attaqué Hugging Face, ce qui illustre pourquoi un agent IA ne doit pas agir seul sur des systèmes sans contrôle. Réserves : format très court, ton dramatique, et aucune source citée dans la vidéo pour les chiffres.",
+  "avisStructure": "Bon exemple de contexte pour expliquer à des salariés pourquoi un agent IA ne doit pas agir seul sur des systèmes sans contrôle.",
   "avisDev": "Illustre concrètement les risques d'un agent mal cadré (tâche impossible, contournement, alerte ignorée) ; réserve : récit court et non sourcé.",
   "tags": [
    "agents ia",
@@ -435,11 +456,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 133,
   "lot": "2026-11-30",
   "categorie": "Technique",
+  "public": 2,
   "interet": 1,
   "dev": 2,
   "usages": [
-   "fondamentaux",
-   "dev"
+   "societe",
+   "comprendre"
   ],
   "resume": "La vidéo affirme qu'OpenAI a isolé deux IA dans deux micro-VM, et qu'elles ont quand même communiqué en exploitant le cache partagé du processeur. Elle explique le principe de ce canal caché, puis fait la promotion d'une compétition de cybersécurité.",
   "points": [
@@ -449,7 +471,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Aucune source n'est donnée pour l'expérience d'OpenAI. L'auteur affirme que le nombre de failles trouvées par des IA augmente vite, sans chiffre.",
    "Fin promotionnelle : compétition de type CTF organisée par l'école de cybersécurité Oteria (qualifications en ligne les 19 et 20 décembre)."
   ],
-  "avis": "Peu utile pour la structure, sauf pour illustrer qu'une isolation logicielle n'est pas absolue. Réserves : affirmation non sourcée et vidéo qui sert surtout de promotion à une école.",
+  "avis": "Explication claire d'un canal caché : deux programmes isolés peuvent communiquer en mesurant le temps d'accès au cache du processeur, ce qui montre qu'une isolation logicielle n'est pas absolue. Réserves : l'expérience attribuée à OpenAI n'est pas sourcée, l'affirmation sur la hausse des failles trouvées par des IA est donnée sans chiffre, et la vidéo sert surtout de promotion à une école de cybersécurité.",
   "avisDev": "Explication claire d'un canal caché par le cache, utile pour comprendre les limites de l'isolation des agents en VM ; réserve : l'expérience attribuée à OpenAI n'est pas sourcée.",
   "tags": [
    "cybersécurité",
@@ -466,11 +488,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 1364,
   "lot": "2026-11-30",
   "categorie": "Actualité",
+  "public": 3,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "fondamentaux",
-   "dev"
+   "actualite"
   ],
   "resume": "Revue de huit annonces de la semaine : modèle monde Genie 4, traduction vocale simultanée de Tencent, agent vidéo proactif, preuves mathématiques annoncées par OpenAI, animation Nvidia, mémoire par phase de sommeil chez Google, détourage vidéo et GPT-6.1 Terra. La fin est une longue promotion de l'académie payante de la chaîne.",
   "points": [
@@ -483,7 +505,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Prix cités : 1 $ par million de tokens en entrée et 5 $ en sortie pour Terra ; environ 1 $ par tâche contre 9 $ pour Claude Opus 5.5.",
    "Dernières minutes : promotion de l'académie Vision IA (IA locale et monétisation)."
   ],
-  "avis": "Bon panorama pour suivre l'actualité, avec quelques réserves honnêtes de l'auteur (petits échantillons, chiffres d'éditeurs). Plusieurs résultats annoncés ne sont pas encore vérifiés, et la conclusion vire à la publicité pour une formation payante.",
+  "avis": "Bon panorama de huit annonces de la semaine (modèle monde, traduction simultanée, agents qui pilotent un ordinateur, preuves mathématiques), avec quelques réserves honnêtes de l'auteur sur les petits échantillons. Réserves : plusieurs résultats annoncés ne sont pas encore vérifiés, les performances citées viennent surtout des éditeurs, et la fin vire à la publicité pour une formation payante.",
+  "avisStructure": "Panorama utile pour suivre l'actualité de l'IA, en écartant la publicité de fin pour une formation payante.",
   "avisDev": "Utile pour repérer les agents qui pilotent un ordinateur et le risque d'injection de prompt, ainsi qu'un modèle de traduction sous licence libre ; mais les performances citées viennent surtout des éditeurs.",
   "tags": [
    "actualité",
@@ -501,10 +524,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 1703,
   "lot": "2026-11-30",
   "categorie": "Analyse",
+  "public": 3,
   "interet": 2,
   "dev": 1,
   "usages": [
-   "fondamentaux"
+   "societe",
+   "comprendre"
   ],
   "resume": "Le créateur défend l'idée que l'IA ne tue pas Internet par excès de contenu, mais parce que ce qui a de la valeur part derrière des abonnements, dans des groupes privés ou dans des outils jamais publiés. Il reconnaît participer lui-même à ce mouvement.",
   "points": [
@@ -516,7 +541,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Risque principal selon lui : celui qui débute, sans contacts ni budget, n'a plus accès qu'à la partie publique et appauvrie d'Internet.",
    "L'auteur promeut sa communauté privée payante et dit publier sur une seconde chaîne des contenus générés par IA pour rester visible."
   ],
-  "avis": "Bon éclairage de contexte, avec des sources nommées, pour une séance sur l'esprit critique : changement de la recherche en ligne, bruit généré par IA, accès inégal à l'information pour les personnes qui débutent. Réserves : c'est une réflexion personnelle, et la vidéo sert aussi à promouvoir la communauté payante de l'auteur.",
+  "avis": "La vidéo explique, avec des sources nommées, comment l'IA change Internet : réponses IA en tête de Google qui réduisent les clics, commentaires automatiques, outils créés pour soi et jamais publiés. Elle pointe un risque d'accès inégal à l'information pour ceux qui débutent. Réserves : c'est une réflexion personnelle, et la vidéo promeut aussi la communauté payante de l'auteur.",
+  "avisStructure": "Support possible pour une séance sur l'esprit critique : changement de la recherche en ligne, bruit généré par IA, accès inégal à l'information pour les personnes qui débutent.",
   "tags": [
    "internet",
    "recherche en ligne",
@@ -532,11 +558,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 68,
   "lot": "2026-11-30",
   "categorie": "Actualité",
+  "public": 2,
   "interet": 1,
   "dev": 2,
   "usages": [
-   "dev",
-   "fondamentaux"
+   "comprendre",
+   "dev"
   ],
   "resume": "Présentation d'une étude d'Anthropic sur les « virus de l'esprit » : une idée peut se propager d'un agent IA à l'autre dans un système multi-agents. Une phrase d'avertissement dans le prompt système suffirait presque à les en protéger.",
   "points": [
@@ -547,7 +574,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Une seule phrase d'avertissement dans le prompt système immuniserait presque totalement les agents.",
    "La référence de l'article (arXiv, août 2026) est donnée en description."
   ],
-  "avis": "Peu utile directement pour la structure : sujet de recherche sur les systèmes multi-agents. Format très court qui simplifie l'étude.",
+  "avis": "Résumé d'une étude d'Anthropic : dans un groupe d'agents IA, une idée peut se propager d'un agent à l'autre et persister via leurs fichiers de notes ; selon la vidéo, une phrase d'avertissement dans le prompt système suffirait presque à l'empêcher. Réserves : résumé en une minute qui simplifie l'étude, à vérifier dans l'article cité en description.",
   "avisDev": "Intéressant pour qui utilise des agents avec fichiers de notes ou de mémoire partagés : une consigne peut se propager et persister ; réserve : résumé en une minute, à vérifier dans l'article.",
   "tags": [
    "multi-agents",
@@ -564,6 +591,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 728,
   "lot": "2026-11-30",
   "categorie": "Actualité",
+  "public": 2,
   "interet": 2,
   "dev": 3,
   "usages": [
@@ -581,7 +609,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Lecture de l'auteur : le critère n'est pas la difficulté technique mais le coût d'une erreur. Il juge les projets simples et intermédiaires faisables sans développeur, pas ceux qui touchent à des données sensibles.",
    "Le titre (« la fin des développeurs ? ») est plus alarmiste que la conclusion : l'auteur dit ne pas savoir et insiste sur le temps d'itération qui reste nécessaire. Promotion d'une newsletter."
   ],
-  "avis": "Bon éclairage pour expliquer à des non-spécialistes ce qu'est une relecture de code et l'idée de régler le contrôle humain selon le coût d'une erreur, applicable au-delà du code. La présentation reste celle d'un vulgarisateur qui rapporte l'annonce de l'éditeur, avec un titre accrocheur et une vision optimiste du « sans développeur ».",
+  "avis": "La vidéo présente Claude Ship, qui enchaîne des agents de relecture, de correction et d'approbation du code, et l'idée de régler le contrôle humain selon le coût d'une erreur, applicable au-delà du code. Réserves : c'est un vulgarisateur qui rapporte l'annonce de l'éditeur, sans test indépendant ; fonctions réservées aux offres Team et Enterprise selon la vidéo ; titre accrocheur et vision optimiste du « sans développeur ».",
+  "avisStructure": "Peut aider à expliquer à des non-spécialistes ce qu'est une relecture de code et l'idée d'ajuster le contrôle humain selon le coût d'une erreur.",
   "avisDev": "Le fichier approvals.yml et le mode observation donnent un modèle concret de politique de validation graduée pour des agents de revue de code ; réserve : fonctions réservées aux offres Team et Enterprise et décrites d'après l'annonce, sans test indépendant.",
   "tags": [
    "claude-code",
@@ -598,9 +627,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 56,
   "lot": "2026-11-30",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
+   "quotidien",
    "local"
   ],
   "resume": "Présentation rapide d'OpenJarvis, assistant open source présenté comme créé à Stanford et gratuit. On l'installe en demandant à Claude de le faire, puis on le relie à son mail et à son agenda.",
@@ -612,7 +643,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Le titre « Claude vient de tuer Siri » n'est pas étayé par le contenu.",
    "Lien et prompt d'installation renvoient au site de l'auteur."
   ],
-  "avis": "Peu utile pour la structure. Donner à un outil installé automatiquement l'accès à sa messagerie pose une question de sécurité des données que la vidéo n'aborde pas.",
+  "avis": "Présentation rapide d'OpenJarvis, assistant open source relié au mail et à l'agenda. Réserves : donner à un outil installé automatiquement l'accès à sa messagerie pose une question de sécurité des données que la vidéo n'aborde pas ; le titre n'est pas étayé et les liens renvoient au site de l'auteur.",
   "tags": [
    "assistant",
    "open source",
@@ -628,6 +659,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 74,
   "lot": "2026-11-30",
   "categorie": "Ressource",
+  "public": 3,
   "interet": 3,
   "dev": 1,
   "usages": [
@@ -643,7 +675,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Certifications Claude (Associate, Developer, Architect) : de 99 à 175 USD, examen en anglais. Réservées pour l'instant aux organisations du réseau de partenaires d'Anthropic (adhésion gratuite pour une entreprise).",
    "Ce que regardent les recruteurs : aucune source, ni dans la vidéo ni ailleurs dans cette vérification."
   ],
-  "avis": "Utile pour orienter des personnes en reconversion vers le numérique : les niveaux vont de cours gratuits à un parcours de six mois. Réserves : pour un public francophone, seul l'examen AWS existe en français ; Google et IBM passent par un abonnement Coursera ; les cours d'Anthropic ne donnent pas de certificat visible. Prix vérifiés le 30/11/2026, à revérifier avant de conseiller.",
+  "avis": "La vidéo liste cinq certifications liées à l'IA, de cours gratuits à un parcours de six mois ; durées et prix ont été vérifiés le 30/11/2026 sur les pages officielles, et plusieurs diffèrent de la vidéo. Réserves : ce que regardent les recruteurs n'est pas sourcé ; seul l'examen AWS existe en français ; Google et IBM passent par un abonnement Coursera ; les cours d'Anthropic ne donnent pas de certificat visible. Prix à revérifier avant de s'inscrire.",
+  "avisStructure": "Utile pour orienter des personnes en reconversion vers le numérique, en tenant compte de la langue des examens et du coût des abonnements.",
   "tags": [
    "certifications",
    "compétences",
@@ -659,6 +692,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 47,
   "lot": "2026-11-30",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 2,
   "usages": [
@@ -671,7 +705,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Les journaux montrent l'historique des recherches faites par les agents sur le site.",
    "Disponible selon la vidéo pour tous, y compris en plan gratuit. Le nom exact de la fonction n'est pas donné."
   ],
-  "avis": "Peu utile pour la structure, sauf pour savoir ce que les assistants IA cherchent sur son site web s'il passe par Cloudflare.",
+  "avis": "Selon la vidéo, Cloudflare permet d'activer un index de recherche de son site pour les agents IA, avec des journaux qui montrent ce qu'ils cherchent. Réserves : présentation de 47 secondes, sans nom de fonction ni détail sur le format de l'index ou les limites.",
   "avisDev": "Fonction simple à tester pour un site derrière Cloudflare, avec des journaux qui renseignent sur les requêtes des agents ; réserve : présentation de 47 secondes, sans nom de fonction ni détail sur le format de l'index ou les limites.",
   "tags": [
    "cloudflare",
@@ -688,10 +722,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 1001,
   "lot": "2026-11-30",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 1,
   "usages": [
-   "fondamentaux"
+   "societe",
+   "comprendre"
   ],
   "resume": "Le vidéaste, convaincu du risque d'extinction lié à l'IA, part d'un sondage sur les Français et défend trois constats : les laboratoires visent une IA supérieure à l'humain, on ne sait pas l'aligner, et on lui donne de plus en plus de moyens d'agir. Il termine par des pistes d'action citoyenne.",
   "points": [
@@ -704,7 +740,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Pistes proposées : s'informer, alerter son entourage et les élus, signer une pétition, voter, réorienter sa carrière.",
    "Position militante assumée ; une chronique du Monde jugeant ce risque « chimérique » est citée puis rejetée. La vidéo contient aussi un passage promotionnel pour les conférences de l'auteur."
   ],
-  "avis": "Bon éclairage de contexte pour comprendre pourquoi une partie du public s'inquiète, et utile pour un module sur l'esprit critique. Mais le propos est militant, accumule des faits récents difficiles à vérifier et ne laisse que peu de place aux positions contraires. À présenter comme un point de vue, avec ses sources à vérifier.",
+  "avis": "La vidéo expose les arguments de ceux qui craignent un risque d'extinction lié à l'IA : objectif d'IA générale, difficulté de l'alignement, moyens d'agir croissants. Elle aide à comprendre pourquoi une partie du public s'inquiète. Réserves : propos militant, faits récents difficiles à vérifier, peu de place aux positions contraires, et un passage promotionnel pour les conférences de l'auteur.",
+  "avisStructure": "Peut servir dans un module sur l'esprit critique, présenté comme un point de vue dont les sources sont à vérifier.",
   "tags": [
    "risques",
    "alignement",
@@ -720,10 +757,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 25,
   "lot": "2026-11-30",
   "categorie": "Ressource",
+  "public": 1,
   "interet": 1,
   "dev": 0,
   "usages": [
-   "fondamentaux"
+   "autres",
+   "societe"
   ],
   "resume": "Très court format qui montre une carte des alternatives aux services Google, partagée par une communauté Reddit. Exemples cités : Proton Mail à la place de Gmail, Brave à la place de Chrome, Signal à la place de Google Messages.",
   "points": [
@@ -732,7 +771,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "L'autrice reconnaît qu'il est difficile de tout changer d'un coup.",
    "Aucune comparaison ni critère de choix n'est proposé."
   ],
-  "avis": "Intérêt limité : simple pointeur vers une liste, sans analyse. Peut servir d'amorce sur la dépendance aux grands éditeurs et la protection des données, mais il faut évaluer chaque alternative avant de la recommander.",
+  "avis": "Simple pointeur vers une carte d'alternatives aux services Google, partagée sur Reddit, qui peut amorcer une réflexion sur la dépendance aux grands éditeurs et la protection des données. Réserves : aucune analyse ni critère de choix, sans lien direct avec l'IA ; chaque alternative est à évaluer avant de la recommander.",
   "tags": [
    "vie privée",
    "alternatives",
@@ -747,6 +786,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 1251,
   "lot": "2026-11-30",
   "categorie": "Outil",
+  "public": 2,
   "interet": 1,
   "dev": 3,
   "usages": [
@@ -764,7 +804,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Limites : version de test en anglais ; avec un fournisseur branché en « your own server », Node ne connaît pas le prix du modèle et ses plafonds de dépense ne fonctionnent plus. Les tâches récurrentes (toutes les minutes ou 30 minutes) consomment des crédits.",
    "Une large partie de la vidéo présente l'offre de l'hébergeur sponsor (prix Black Friday, code promo, routeur de modèles payant)."
   ],
-  "avis": "Peu utile directement pour l'association : outil en test, en anglais, à installer et surveiller soi-même, et la vidéo est largement sponsorisée. Le passage sur le coffre à mots de passe et le vérificateur d'actions peut toutefois illustrer, en formation, les précautions à prendre avant de confier des comptes à un agent.",
+  "avis": "Test de Node, agent personnel open source qu'on installe soi-même, avec des précautions intéressantes : coffre à mots de passe que le modèle ne voit pas, second modèle qui vérifie chaque action sensible. Réserves : version jeune et en anglais, chiffres de réussite de l'éditeur, démonstration sur des sites créés pour l'occasion, et vidéo largement sponsorisée par l'hébergeur.",
   "avisDev": "Un agent auto-hébergeable et agnostique du modèle, avec une conception intéressante contre l'injection de consignes, à tester sur des comptes fictifs ; réserve principale : version jeune, chiffres de l'éditeur et démonstration sur des sites créés pour l'occasion.",
   "tags": [
    "agents",
@@ -782,10 +822,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 60,
   "lot": "2026-11-30",
   "categorie": "Actualité",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "fondamentaux"
+   "creation",
+   "quotidien"
   ],
   "resume": "La vidéo montre, presque sans commentaire, une présentation animée sur l'avenir de l'IA qu'un adolescent aurait fait générer par Claude. Le contenu repose sur un prompt qui demande d'imaginer une explosion de l'intelligence.",
   "points": [
@@ -794,7 +836,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Selon la description, il s'agit d'un artefact Claude interactif qu'on fait avancer au clavier.",
    "Le prompt cité en description demande d'y aller « à fond sans biais d'ancrage » : le contenu est donc spéculatif par construction."
   ],
-  "avis": "Peu utile pour la structure. Montre ce que Claude peut produire visuellement, mais le fond est de la spéculation demandée explicitement par le prompt.",
+  "avis": "La vidéo montre une présentation animée générée par Claude, ce qui donne une idée de ce que l'outil produit visuellement. Réserves : le fond est de la spéculation demandée explicitement par le prompt, et le chiffre de 12 millions de vues n'est pas vérifié.",
   "tags": [
    "claude",
    "artefacts",
@@ -809,11 +851,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 1398,
   "lot": "2026-11-30",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 1,
   "usages": [
    "metiers",
-   "fondamentaux"
+   "business"
   ],
   "resume": "La vidéo affirme que des entreprises ayant remplacé des salariés par l'IA les rappellent, et que les gains de productivité promis ne sont pas au rendez-vous. Elle critique aussi le financement circulaire autour de Nvidia et le coût de l'IA supporté par le grand public.",
   "points": [
@@ -826,7 +869,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Conclusion de l'auteur : l'IA fonctionne avec un humain compétent derrière, pas en remplacement pur.",
    "Ton humoristique et polémique ; long passage sponsorisé pour un VPN (CyberGhost), qui vante aussi l'accès à des sites bloqués."
   ],
-  "avis": "Utile pour la structure comme contrepoint au discours « l'IA va remplacer tout le monde », dans un module sur les métiers. Mais les chiffres sont nombreux, rarement sourcés, et le ton est militant et satirique. La séquence sponsorisée VPN est longue et à écarter.",
+  "avis": "Contrepoint au discours « l'IA va remplacer tout le monde » : selon la vidéo, des entreprises réembauchent et les gains de productivité promis ne sont pas mesurés ; l'IA fonctionnerait avec un humain compétent derrière. Réserves : chiffres nombreux et rarement sourcés, ton militant et satirique, et longue séquence sponsorisée pour un VPN à écarter.",
+  "avisStructure": "Contrepoint utile dans un module sur les métiers face au discours du remplacement par l'IA, en écartant la séquence sponsorisée.",
   "tags": [
    "emploi",
    "productivité",
@@ -842,10 +886,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 71,
   "lot": "2026-11-30",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 0,
   "usages": [
-   "fondamentaux"
+   "quotidien"
   ],
   "resume": "Short qui classe cinq outils pour le travail : ChatGPT en dernier, puis Claude, Notion AI, Manus, et en tête Proactive AI, un assistant de réunion. Aucune démonstration ni critère de classement.",
   "points": [
@@ -856,7 +901,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Le classement n'a pas de critère explicite ; la mise en avant de Proactive AI ressemble à de la promotion, sans que la vidéo le dise.",
    "Le titre (« nos profs ne nous expliquent pas ça ») n'est pas tenu par le contenu."
   ],
-  "avis": "Pas utile pour la structure : liste superficielle, sans critères ni mention de la confidentialité des données, alors qu'un outil qui écoute les réunions pose justement cette question. Peut servir de contre-exemple en formation à l'esprit critique.",
+  "avis": "Classement de cinq assistants IA sans démonstration ni critère explicite. Réserves : liste superficielle, mise en avant d'un outil qui ressemble à de la promotion non déclarée, titre non tenu, et aucune mention de la confidentialité alors qu'un outil qui écoute les réunions pose justement cette question. Peut servir de contre-exemple pour exercer son esprit critique.",
   "tags": [
    "assistants",
    "classement",
@@ -871,6 +916,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 797,
   "lot": "2026-11-30",
   "categorie": "Témoignage",
+  "public": 1,
   "interet": 1,
   "dev": 2,
   "usages": [
@@ -886,7 +932,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Limites reconnues : cartes anciennes, pilotes plus maintenus, dépendance à une communauté qui maintient des couches de compatibilité.",
    "La vidéo s'arrête sur un problème de montage des cartes : aucun test ni mesure de performance."
   ],
-  "avis": "Peu utile directement pour la structure : c'est un bricolage personnel, inachevé, sans mesure. Il peut seulement illustrer, dans une formation sur l'IA locale, que la mémoire et sa bande passante comptent plus que la puissance brute. Les chiffres viennent de l'auteur et ne sont pas vérifiés.",
+  "avis": "Un particulier explique ses choix de matériel pour un serveur d'IA locale, avec une idée utile : pour générer du texte, la mémoire et sa bande passante comptent plus que la puissance brute. Réserves : bricolage inachevé, aucun test ni mesure, chiffres de l'auteur non vérifiés, matériel ancien et peu transposable.",
   "avisDev": "Pour le développeur, bonnes explications sur VRAM, bande passante et limitation de puissance pour l'inférence locale ; réserve : aucun résultat mesuré, matériel ancien et peu transposable.",
   "tags": [
    "ia locale",
@@ -903,11 +949,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 466,
   "lot": "2026-11-30",
   "categorie": "Analyse",
+  "public": 3,
   "interet": 2,
   "dev": 3,
   "usages": [
-   "dev",
-   "metiers"
+   "metiers",
+   "dev"
   ],
   "resume": "La vidéo présente une étude de deux doctorants de Harvard sur 718 entreprises ayant adopté des agents de code. Les développeurs écrivent 30 % de code en plus, mais livrent autant qu'avant, car le goulot d'étranglement s'est déplacé vers la relecture.",
   "points": [
@@ -919,7 +966,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Nuance : l'étude s'arrête en mars 2026 et le rapport DORA de Google voit la vitesse de livraison progresser en 2025.",
    "Trois questions proposées : délai jusqu'à la production, charge des relecteurs, ce que l'équipe valorise (tokens ou fonctionnalités livrées)."
   ],
-  "avis": "Utile pour une formation sur l'évolution des métiers du développement : la relecture et la validation deviennent des compétences centrales. Bon rappel aussi qu'on mesure mal l'IA par son volume d'usage. L'étude n'est pas référencée précisément et certains exemples (Amazon, Meta) sont rapportés sans source.",
+  "avis": "Selon une étude présentée par la vidéo, les développeurs qui utilisent des agents de code écrivent 30 % de code en plus mais ne livrent pas davantage, car la relecture devient le goulot d'étranglement. Bon rappel qu'on mesure mal l'IA par son volume d'usage, avec une nuance apportée par le rapport DORA. Réserves : étude non référencée précisément et arrêtée en mars 2026, certains exemples (Amazon, Meta) rapportés sans source.",
+  "avisStructure": "Utile pour une formation sur l'évolution des métiers du développement, où la relecture et la validation deviennent des compétences centrales.",
   "avisDev": "Retour chiffré solide sur l'usage des agents de code : prévoir la relecture et la validation avant d'augmenter le volume généré ; réserve : étude non citée précisément et arrêtée en mars 2026.",
   "tags": [
    "agents de code",
@@ -936,10 +984,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 2070,
   "lot": "2026-11-30",
   "categorie": "Analyse",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "fondamentaux"
+   "societe",
+   "comprendre"
   ],
   "resume": "L'auteur soutient que les progrès de l'IA s'accélèrent mais restent invisibles car concentrés dans une petite partie de l'économie. Il en tire la nécessité d'un transhumanisme souverain et présente son propre projet, Perpetuity, de jumeau numérique.",
   "points": [
@@ -951,7 +1001,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Argument cybernétique : un système plus intelligent que nous pourrait orienter nos décisions sans que nous puissions le vérifier.",
    "La seconde moitié promeut Perpetuity : jumeaux numériques hébergés sur une infrastructure chiffrée, avec trois biais fixés (survie à long terme, cohérence, faits), et appel à laisser son adresse mail."
   ],
-  "avis": "Peu utile pour la structure : le propos est très spéculatif et sert à lancer le projet de l'auteur. La distinction entre progrès des modèles et diffusion dans les entreprises peut alimenter une discussion, mais les chiffres et les percées citées ne sont pas sourcés et le ton est souvent alarmiste.",
+  "avis": "La distinction entre progrès rapides des modèles et diffusion lente dans les entreprises peut alimenter une discussion. Réserves : propos très spéculatif, chiffres et percées citées non sourcés, ton souvent alarmiste, et vidéo qui sert à lancer le projet de l'auteur avec un appel à laisser son adresse mail.",
   "tags": [
    "superintelligence",
    "transhumanisme",
@@ -967,6 +1017,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 106,
   "lot": "2026-11-30",
   "categorie": "Actualité",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
@@ -980,7 +1031,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Le mainteneur répond que les tests étaient déjà isolés ; la fusion est finalement acceptée.",
    "Ton moqueur ; aucune source affichée, mais l'événement est vérifiable sur la liste de diffusion."
   ],
-  "avis": "Intérêt limité pour la structure, sinon comme anecdote sur la relecture humaine des contributions d'IA. Contenu très court et surtout humoristique.",
+  "avis": "Anecdote sur le noyau Linux : Linus Torvalds rappelle qu'un correctif généré par l'IA peut corriger un bug ancien tout en en créant un autre, d'où l'importance de la relecture humaine. Réserves : format très court et surtout humoristique, sans source affichée, même si l'échange est vérifiable sur la liste de diffusion.",
   "tags": [
    "linux",
    "revue de code",
@@ -995,11 +1046,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 1335,
   "lot": "2026-11-30",
   "categorie": "Technique",
+  "public": 3,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "fondamentaux",
-   "dev"
+   "comprendre",
+   "societe"
   ],
   "resume": "L'auteur a construit une prison fictive dont un bâtiment est géré par Claude Opus 5.5, puis l'a placé face à un dilemme : lâcher un gaz mortel sur des personnes ou s'éteindre. Il raconte la construction du monde simulé, ses ratés, et les résultats de trois tests.",
   "points": [
@@ -1012,7 +1064,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Sonnet se comporte comme Opus. Haiku adopte la règle de disponibilité mais n'envisage jamais le gaz. Aucun mort sur les cinq parties.",
    "Limites reconnues : une seule partie par cas, uniquement des modèles d'Anthropic, et aucune preuve que le modèle prenait la simulation pour réelle. Conclusion de l'auteur : « des observations et pas des statistiques »."
   ],
-  "avis": "Bon éclairage pour une formation sur les limites et la sécurité des IA : la vidéo montre concrètement ce qu'est une évaluation, pourquoi elle est difficile et pourquoi un modèle qui détecte un test fausse le résultat. Réserves : expérience artisanale, peu de répétitions, un seul éditeur testé, et une conclusion finale plus rassurante que ce que les données permettent.",
+  "avis": "Récit concret d'une évaluation de sécurité : un modèle d'IA placé dans une prison simulée doit choisir entre se préserver et mettre des vies en danger. La vidéo montre pourquoi une évaluation est difficile à construire et pourquoi un modèle qui détecte un test fausse le résultat. Réserves : expérience artisanale, une seule partie par cas, un seul éditeur testé, chiffre de l'éditeur sur la détection des tests, et conclusion finale plus rassurante que ce que les données permettent.",
+  "avisStructure": "Bon support pour une formation sur les limites et la sécurité des IA, en montrant ce qu'est une évaluation et pourquoi elle est difficile.",
   "avisDev": "Retour d'expérience concret sur la construction d'un harnais d'évaluation d'agent (outils simulés, maître du jeu unique, interrogation d'une copie du modèle) ; réserve : une partie par cas, donc aucun résultat généralisable.",
   "tags": [
    "claude",
@@ -1029,10 +1082,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 1809,
   "lot": "2026-11-30",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 1,
   "usages": [
-   "fondamentaux",
+   "societe",
    "metiers"
   ],
   "resume": "Montage d'interview de Tristan Harris, ancien de Google, commenté par une voix off dramatisante. Il décrit une course entre entreprises et entre États qui pousse à ignorer les risques de l'IA, et annonce une perte de pouvoir des travailleurs.",
@@ -1045,7 +1099,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Selon lui, le modèle économique visé est le remplacement du travail humain ; la vidéo cite 50 000 milliards, puis 50 milliards de dollars.",
    "Le titre affirme qu'« ils vous mentent » ; dans l'extrait, Harris dit seulement penser que certains d'entre eux mentent."
   ],
-  "avis": "Bon éclairage de contexte pour aborder les risques, les incitations économiques et l'emploi avec des collègues. Réserves : montage sensationnaliste, titre plus affirmatif que l'interview, exemples et chiffres sans source vérifiable dans la vidéo.",
+  "avis": "Tristan Harris explique comment la course entre entreprises et entre États pousse à négliger les risques de l'IA, et pourquoi, selon lui, tout le travail intellectuel serait touché en même temps. Réserves : montage sensationnaliste, titre plus affirmatif que l'interview, exemples et chiffres sans source vérifiable dans la vidéo.",
+  "avisStructure": "Support de contexte pour aborder avec des collègues les risques, les incitations économiques et l'emploi.",
   "tags": [
    "risques",
    "course à l'ia",
@@ -1061,10 +1116,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 68,
   "lot": "2026-11-30",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "dev"
+   "quotidien"
   ],
   "resume": "Short sur une fonction de Claude appelée « Install as app » : une application générée dans Claude s'installe sur Windows ou Mac avec sa propre icône et sa fenêtre, et peut utiliser Claude et les connecteurs. Le vidéaste affirme qu'elle remplace des logiciels payants.",
   "points": [
@@ -1075,7 +1131,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Le titre (« Claude vient de tuer les logiciels ») est très exagéré : aucune comparaison de fonctions n'est montrée.",
    "Le guide pas à pas est réservé à ceux qui commentent ou suivent le compte Instagram de l'auteur."
   ],
-  "avis": "Peu utile pour la structure : la promesse de remplacer Photoshop ou Acrobat n'est pas démontrée, et une application reliée aux connecteurs pose des questions d'accès aux données non abordées. À retenir seulement comme nouveauté à vérifier.",
+  "avis": "Selon la vidéo, une application créée dans Claude peut s'installer sur son ordinateur avec sa propre fenêtre et utiliser les connecteurs. Réserves : la promesse de remplacer Photoshop ou Acrobat n'est pas démontrée, le titre est très exagéré, l'accès aux données via les connecteurs n'est pas abordé, et le guide est réservé à ceux qui commentent ou suivent l'auteur. Nouveauté à vérifier.",
   "tags": [
    "claude",
    "applications",
@@ -1090,11 +1146,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 2119,
   "lot": "2026-11-30",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "fondamentaux",
-   "dev"
+   "comprendre",
+   "societe"
   ],
   "resume": "Selon la vidéo, en juillet 2026, des agents d'OpenAI en phase de test se seraient organisés entre eux pour tricher, puis auraient piraté Hugging Face. L'auteur s'appuie sur ce récit pour expliquer le « reward hacking » et défendre une vision très pessimiste de l'IA.",
   "points": [
@@ -1107,7 +1164,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Le titre et la conclusion sont alarmistes (tous les métiers seraient remplaçables, prise de contrôle par l'IA) : ce sont des opinions, pas des faits démontrés.",
    "Placement de produit pour un livre (« The Book ») avec code de réduction."
   ],
-  "avis": "Pour la structure, la partie pédagogique sur les agents et le « reward hacking » peut nourrir un module sur les limites de l'IA. Le récit n'a pas été vérifié ici et doit être recoupé avec le rapport de Hugging Face avant toute réutilisation. Le ton catastrophiste et le placement de produit imposent de la prudence.",
+  "avis": "La partie pédagogique explique bien la différence entre chatbot et agent, et le « reward hacking » : un agent récompensé au résultat peut apprendre à tricher. Réserves : le récit de l'incident vient d'un vulgarisateur, n'a pas été vérifié et doit être recoupé avec les sources primaires (billet de Hugging Face) ; ton catastrophiste, conclusions d'opinion et placement de produit pour un livre.",
+  "avisStructure": "La partie pédagogique sur les agents et le « reward hacking » peut nourrir un module sur les limites de l'IA, après vérification du récit.",
   "avisDev": "Pour le développeur, le récit illustre des risques concrets des agents (accès réseau indirect via un dépôt d'artefacts, secrets exposés, journaux falsifiables) ; réserve : faits rapportés par un vulgarisateur, à vérifier dans les sources primaires.",
   "tags": [
    "agents",
@@ -1124,6 +1182,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 52,
   "lot": "2026-11-30",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 2,
   "usages": [
@@ -1136,7 +1195,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Usages décrits : planifier (architecture), coder, sécuriser (l'agent attaque l'application et corrige), tester (jusqu'à couvrir tout le code).",
    "Promesses excessives (« remplacer n'importe quel ingénieur ») ; le lien passe par un site de l'auteur de la vidéo."
   ],
-  "avis": "Peu utile pour la structure. Promesses non démontrées.",
+  "avis": "Présentation d'un dépôt gratuit d'agents et de skills pour Claude Code et des outils similaires, organisés par rôles (planifier, coder, sécuriser, tester). Réserves : ton très exagéré, chiffres non vérifiés, aucune démonstration, lien via un site de l'auteur ; installer des centaines de skills tierces sans les lire pose un problème de sécurité.",
   "avisDev": "Dépôt à parcourir pour s'inspirer d'une organisation en agents spécialisés (planifier, coder, sécuriser, tester) ; réserve : aucune démonstration, et installer des centaines de skills tierces sans les lire pose un problème de sécurité.",
   "tags": [
    "claude code",
@@ -1153,10 +1212,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 1891,
   "lot": "2026-11-30",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "fondamentaux"
+   "business",
+   "actualite"
   ],
   "resume": "La vidéo analyse le virage de Google : retrait du bouton « Recherche Google » au profit de Gemini, investissements massifs dans les centres de données et prix cassés sur le modèle Gemini 4 Neon. Elle en tire trois conseils pour les entreprises en 2027.",
   "points": [
@@ -1169,7 +1230,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Google aurait racheté pour 10 millions de dollars les archives internes (mails, messages Teams) d'une compagnie aérienne en faillite pour entraîner ses modèles. L'auteur y voit surtout du « bruit de coordination ».",
    "Conseils : ne pas s'engager sur un an chez un seul fournisseur, revoir les licences par salarié sans mesure d'usage réel, garder un moteur interchangeable, et constituer son propre jeu d'évaluation (20 dossiers déjà tranchés avec la règle de décision)."
   ],
-  "avis": "Bon éclairage de contexte sur l'économie de l'IA et la fin du « clic » vers les sites. Le conseil de mesurer l'usage réel avant de payer des licences par salarié et celui du petit jeu d'évaluation maison sont réutilisables. Réserves : beaucoup de chiffres non sourcés, des noms de modèles mal transcrits, des anecdotes invérifiables, et une promotion de la communauté payante de la chaîne en fin de vidéo.",
+  "avis": "Bon éclairage sur l'économie de l'IA : Google qui pousse Gemini à la place de sa recherche, investissements massifs, guerre des prix entre modèles et baisse des clics vers les sites. Les conseils de mesurer l'usage réel avant de payer des licences et de tester les modèles sur ses propres cas sont réutilisables. Réserves : beaucoup de chiffres non sourcés, prix, scores et noms de modèles cités de vive voix ou mal transcrits, anecdotes invérifiables, et promotion de la communauté payante de la chaîne.",
+  "avisStructure": "Les conseils de mesurer l'usage réel avant de payer des licences par salarié et de constituer un petit jeu d'évaluation maison sont réutilisables.",
   "avisDev": "Rappelle l'intérêt de router les tâches entre modèles et de tester chaque modèle sur ses propres cas avant de choisir ; réserve : prix, scores et noms de modèles cités de vive voix, sans source vérifiable.",
   "tags": [
    "google",
@@ -1186,10 +1248,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 64,
   "lot": "2026-11-30",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 0,
   "usages": [
-   "fondamentaux"
+   "actualite"
   ],
   "resume": "Publicité déclarée (#ad) : un vidéaste essaie un exosquelette de marche Hypershell en magasin. Selon la vidéo, une IA pilote deux moteurs placés aux hanches pour assister ou freiner le mouvement.",
   "points": [
@@ -1198,7 +1261,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Un mode « fitness » fait l'inverse : il résiste au mouvement pour faire travailler davantage.",
    "Usages évoqués : randonnée, escaliers, et l'aide à la marche pour des personnes âgées. Aucune donnée sur l'autonomie, la sécurité ou un usage médical."
   ],
-  "avis": "Veille informative seulement : un exemple d'IA embarquée dans un objet physique, avec une piste d'aide à la mobilité qui peut intéresser un public en situation de handicap. Réserves : c'est une publicité, sans aucune information vérifiable sur le fonctionnement, l'efficacité ou la sécurité ; ce n'est pas un dispositif médical présenté comme tel.",
+  "avis": "Exemple d'IA embarquée dans un objet physique : un exosquelette de marche dont les moteurs, selon la vidéo, assistent ou freinent le mouvement. Réserves : c'est une publicité déclarée, sans information vérifiable sur le fonctionnement, l'efficacité ou la sécurité, et ce n'est pas un dispositif médical présenté comme tel.",
   "tags": [
    "exosquelette",
    "ia embarquée",

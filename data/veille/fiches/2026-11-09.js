@@ -7,6 +7,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 74,
   "lot": "2026-11-09",
   "categorie": "Actualité",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
@@ -21,15 +22,16 @@ window.VEILLE = (window.VEILLE || []).concat([
    "La vidéo affirme qu'une « certification officielle » a été obtenue et qu'un ingénieur refait un tel logiciel en trois semaines avec Claude. Ces deux points ne sont pas confirmés par la presse consultée.",
    "Limite reconnue dans la vidéo : ces outils ne remplacent pas encore des logiciels dotés d'une grosse infrastructure et d'un support."
   ],
-  "avis": "Bon support de discussion pour la séance sur l'IA et l'emploi. À vérifier : le collectif existe depuis octobre 2026, ses projets sont sous licence Apache-2.0, et le statut de licencié de ses membres est déclaratif. Aucun intérêt à remplacer un outil de la structure par ces projets à ce stade.",
+  "avis": "Selon la vidéo, un collectif d'ingénieurs licenciés recrée avec Claude des logiciels payants et les publie gratuitement en open source : un bon point de départ pour discuter de l'IA et de l'emploi. Le statut de licencié des membres est déclaratif, et la « certification officielle » comme le délai de trois semaines annoncés ne sont pas confirmés par la presse consultée. La vidéo reconnaît que ces outils ne remplacent pas encore des logiciels dotés d'une grosse infrastructure et d'un support.",
+  "avisStructure": "Bon support de discussion pour une séance sur l'IA et l'emploi ; aucun intérêt à remplacer un outil de la structure par ces projets à ce stade.",
+  "avisDev": "Montre, selon la vidéo, des logiciels payants refaits en open source avec Claude à partir de leur documentation publique ; les délais et la certification annoncés ne sont pas confirmés.",
   "tags": [
    "open source",
    "SaaS",
    "emploi",
    "Claude",
    "clonage"
-  ],
-  "avisDev": "Montre, selon la vidéo, des logiciels payants refaits en open source avec Claude à partir de leur documentation publique ; les délais et la certification annoncés ne sont pas confirmés."
+  ]
  },
  {
   "id": "2-YCW6cQMT8",
@@ -38,6 +40,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 84,
   "lot": "2026-11-09",
   "categorie": "Technique",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
@@ -49,7 +52,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "La machine présentée : Ryzen 9 9950X3D, 64 Go de RAM et une carte graphique haut de gamme. La vidéo dit RTX 4090, la description dit RTX 5090 32 Go : incohérence.",
    "Elle cite aussi des usages sans rapport avec l'IA générative (montage, rendu 3D, DLSS dans les jeux)."
   ],
-  "avis": "Contenu promotionnel. Les quatre arguments sont justes et reprennent ceux de la masterclass sur l'IA locale, mais la configuration vendue dépasse de loin les besoins d'un RAG documentaire. Utile seulement comme repère de prix et de gamme pour la séance 3.",
+  "avis": "Publicité d'un assembleur pour un PC haut de gamme « IA », dont les quatre arguments pour l'IA locale sont justes : confidentialité, contrôle, indépendance face aux quotas, économie pour un usage intensif. La configuration vendue dépasse de loin les besoins d'un RAG documentaire. La carte graphique annoncée diffère entre la vidéo et la description, et certains usages cités sont sans rapport avec l'IA générative.",
   "tags": [
    "IA locale",
    "matériel",
@@ -59,17 +62,18 @@ window.VEILLE = (window.VEILLE || []).concat([
  },
  {
   "id": "post-8-repos",
-  "url": "https://www.youtube.com/post/Ugkxj9QWk2HEAWdaH7Mf3aWMTWtVxuwiLIvx",
   "titre": "8 dépôts GitHub IA à tester (post)",
   "chaine": "IA Boss",
   "duree": 0,
   "lot": "2026-11-09",
+  "url": "https://www.youtube.com/post/Ugkxj9QWk2HEAWdaH7Mf3aWMTWtVxuwiLIvx",
   "categorie": "Ressource",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
    "dev",
-   "local"
+   "creation"
   ],
   "resume": "Carrousel d'images présentant 8 dépôts GitHub : vidéo, 3D, business, documents, analyse de données. Les liens ne sont envoyés qu'en échange d'un commentaire ; ils ont été retrouvés et vérifiés sur GitHub le 9 novembre 2026.",
   "points": [
@@ -82,15 +86,16 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Founder Skill : 11 skills Claude pour éprouver une idée de business (conseil d'administration simulé, panel de 100 clients). Publié en une seule fois le 7 octobre 2026.",
    "ArtCraft : outil de mise en scène 3D pour guider la génération d'images et de vidéos. Le même éditeur publie les clones GridCraft (tableur) et DeckCraft (présentations)."
   ],
-  "avis": "Sélection inégale. Un seul dépôt compte directement pour la structure : WeKnora, à comparer avec AnythingLLM pour le RAG local de la séance 3 (licence à vérifier). BambooAI peut servir à des démonstrations. Le reste relève de la création de contenu. Méthode de la chaîne : liens contre commentaire, pour collecter de l'engagement.",
+  "avis": "Carrousel de huit dépôts GitHub d'IA (vidéo, 3D, documents, analyse de données), retrouvés et vérifiés sur GitHub le 9 novembre 2026. Sélection inégale : WeKnora, pour interroger ses documents, et BambooAI, pour l'analyse de données, sortent du lot ; le reste relève de la création de contenu. La chaîne n'envoie les liens qu'en échange d'un commentaire, pour collecter de l'engagement.",
+  "avisStructure": "WeKnora est à comparer avec AnythingLLM pour un RAG local (licence à vérifier), et BambooAI peut servir à des démonstrations.",
+  "avisDev": "WeKnora est un RAG open source à comparer avec son propre projet local, et deux dépôts sont des skills pour Claude Code ; le reste relève de la création de contenu.",
   "tags": [
    "GitHub",
    "open source",
    "RAG",
    "vidéo",
    "skills"
-  ],
-  "avisDev": "WeKnora est un RAG open source à comparer avec son propre projet local, et deux dépôts sont des skills pour Claude Code ; le reste relève de la création de contenu."
+  ]
  },
  {
   "id": "MNFZoZUExSQ",
@@ -99,6 +104,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 6814,
   "lot": "2026-11-09",
   "categorie": "Technique",
+  "public": 2,
   "interet": 3,
   "dev": 3,
   "usages": [
@@ -120,7 +126,9 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Branchements montrés : OpenClaw, n8n, un agent de code et AnythingLLM (assistant documentaire avec RAG local et modèle d'embedding multilingue).",
    "Coût : le local n'est pas moins cher qu'un abonnement. Son argument est la confidentialité, notamment pour les professions soumises au secret."
   ],
-  "avis": "La ressource la plus utile du corpus pour un projet local avec Ollama. Le passage sur le contexte tronqué est à vérifier en priorité. La seconde moitié est orientée vente.",
+  "avis": "Masterclass complète et concrète pour faire tourner des modèles et des agents sur sa propre machine : matériel, réglages, mesures, sécurité. Elle rappelle que le local n'est pas moins cher qu'un abonnement et que son argument est la confidentialité. Le passage sur le contexte tronqué par défaut dans Ollama est à vérifier, et la seconde moitié est orientée vente.",
+  "avisStructure": "La ressource la plus utile du corpus pour un projet local avec Ollama, en vérifiant d'abord le passage sur le contexte tronqué.",
+  "avisDev": "Guide complet pour un projet Ollama : dimensionnement mémoire, contexte par défaut de 4 096 tokens à fixer dans un Modelfile, choix RAG ou lecture complète, sécurisation d'Ollama ; seconde moitié orientée vente.",
   "tags": [
    "Ollama",
    "LM Studio",
@@ -134,8 +142,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Mistral",
    "Gemma",
    "Qwen"
-  ],
-  "avisDev": "Guide complet pour un projet Ollama : dimensionnement mémoire, contexte par défaut de 4 096 tokens à fixer dans un Modelfile, choix RAG ou lecture complète, sécurisation d'Ollama ; seconde moitié orientée vente."
+  ]
  },
  {
   "id": "SeQXCpZhbjc",
@@ -144,11 +151,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 1991,
   "lot": "2026-11-09",
   "categorie": "Témoignage",
+  "public": 3,
   "interet": 3,
   "dev": 3,
   "usages": [
-   "dev",
-   "fondamentaux"
+   "quotidien",
+   "dev"
   ],
   "resume": "Le CTO d'une start-up raconte comment il a délégué une grande partie de sa vie professionnelle et personnelle à un agent IA, avec ses réussites et ses ratés.",
   "points": [
@@ -162,7 +170,9 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Conseil de départ : son éditeur habituel, un dossier de connaissances en Markdown et Claude Code, puis des MCP et des skills.",
    "Vidéo sponsorisée par Mammouth AI."
   ],
-  "avis": "Très bon support pour réfléchir aux usages réels d'un agent : bénéfice concret sur la charge mentale, mais aussi transparence, sécurité et limites techniques.",
+  "avis": "Long témoignage d'un dirigeant technique qui a délégué une grande partie de sa vie à un agent IA : briefing quotidien, réponses automatiques limitées, documents corrigés. Il montre le bénéfice sur la charge mentale mais aussi les ratés, comme un week-end organisé par l'agent sans prévenir sa compagne, et les règles ajoutées après chaque erreur. Coût annoncé de moins de 500 dollars par mois ; vidéo sponsorisée par Mammouth AI.",
+  "avisStructure": "Très bon support pour réfléchir aux usages réels d'un agent : bénéfice sur la charge mentale, mais aussi transparence, sécurité et limites techniques.",
+  "avisDev": "Retour d'expérience long sur un agent personnel bâti avec Claude Code, un dossier Markdown, des MCP et des skills, avec ses règles ajoutées après chaque erreur ; vidéo sponsorisée.",
   "tags": [
    "agent personnel",
    "charge mentale",
@@ -171,8 +181,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "IA locale",
    "Claude Code",
    "MCP"
-  ],
-  "avisDev": "Retour d'expérience long sur un agent personnel bâti avec Claude Code, un dossier Markdown, des MCP et des skills, avec ses règles ajoutées après chaque erreur ; vidéo sponsorisée."
+  ]
  },
  {
   "id": "dk4eorkkni8",
@@ -181,10 +190,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 77,
   "lot": "2026-11-09",
   "categorie": "Ressource",
+  "public": 3,
   "interet": 2,
   "dev": 1,
   "usages": [
-   "fondamentaux"
+   "quotidien"
   ],
   "resume": "Cinq réglages pour mieux exploiter Claude.",
   "points": [
@@ -194,7 +204,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Utiliser les Projets pour garder instructions et contexte.",
    "Créer des skills pour les tâches récurrentes."
   ],
-  "avis": "Bon mémo pour former des collègues à Claude. Les connecteurs sont à arbitrer avec l'infogérance.",
+  "avis": "Cinq réglages concrets pour mieux utiliser Claude : application de bureau, connecteurs, choix du modèle selon la tâche, Projets, skills. Mémo clair et directement applicable, mais limité à un seul assistant. Les connecteurs donnent à l'IA un accès à ses applications : à brancher en connaissance de cause.",
+  "avisStructure": "Bon mémo pour former des collègues à Claude ; les connecteurs sont à arbitrer avec l'infogérance.",
   "tags": [
    "Claude",
    "réglages",
@@ -211,6 +222,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 67,
   "lot": "2026-11-09",
   "categorie": "Outil",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
@@ -222,7 +234,9 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Internet n'est nécessaire qu'une fois, pour tout installer.",
    "Plus de 40 000 étoiles GitHub annoncées ; ton alarmiste sur le « blackout »."
   ],
-  "avis": "Bonne démonstration pédagogique d'une IA locale et d'un RAG sur Wikipédia, au-delà du discours sur la survie.",
+  "avis": "Présente un projet open source qui transforme un ordinateur en poste autonome hors ligne, avec Wikipédia, des guides et une IA locale qui répond à partir de ce contenu. Bonne illustration d'une IA locale qui s'appuie sur des documents. Ton alarmiste sur le « blackout », nombre d'étoiles GitHub annoncé, et aucun détail technique sur la mise en œuvre.",
+  "avisStructure": "Bonne démonstration pédagogique d'une IA locale et d'un RAG sur Wikipédia.",
+  "avisDev": "Exemple concret d'IA locale avec RAG sur un contenu hors ligne ; la fiche ne donne pas de détail technique sur la mise en œuvre.",
   "tags": [
    "hors ligne",
    "IA locale",
@@ -230,8 +244,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Kiwix",
    "open source",
    "RAG"
-  ],
-  "avisDev": "Exemple concret d'IA locale avec RAG sur un contenu hors ligne ; la fiche ne donne pas de détail technique sur la mise en œuvre."
+  ]
  },
  {
   "id": "5-J_m7PbooU",
@@ -240,10 +253,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 159,
   "lot": "2026-11-09",
   "categorie": "Actualité",
+  "public": 2,
   "interet": 2,
   "dev": 1,
   "usages": [
-   "fondamentaux"
+   "societe"
   ],
   "resume": "Analyse du vol d'environ 6,3 milliards de dollars chez Binance : au-delà de l'ordinateur piraté, c'est l'absence de limite sur ce qu'un seul accès pouvait faire qui pose question.",
   "points": [
@@ -252,7 +266,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Concept de James Reason : les « conditions latentes », ces choix faits bien avant l'incident qui permettent qu'il prenne de l'ampleur.",
    "Fixer un plafond est un arbitrage de direction, pas un réglage technique."
   ],
-  "avis": "Leçon transposable aux agents IA : limiter ce qu'un accès peut faire et prévoir une validation humaine pour les actions sensibles.",
+  "avis": "Analyse du vol d'environ 6,3 milliards de dollars chez Binance : le problème tient moins à l'ordinateur piraté qu'à l'absence de limite sur ce qu'un seul accès pouvait faire. Le sujet n'est pas l'IA, mais la leçon s'applique aux agents IA : limiter ce qu'un accès peut faire et garder une validation humaine pour les actions sensibles.",
+  "avisStructure": "Leçon transposable aux agents IA : limiter ce qu'un accès peut faire et prévoir une validation humaine pour les actions sensibles.",
   "tags": [
    "cybersécurité",
    "gouvernance",
@@ -267,25 +282,26 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 41,
   "lot": "2026-11-09",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 3,
   "usages": [
-   "local",
-   "dev"
+   "dev",
+   "local"
   ],
   "resume": "Un modèle open source qui n'écrit pas de texte : il choisit la bonne réponse dans une liste, pour trier, classer ou orienter des demandes.",
   "points": [
    "Environ 30 ms en local contre 250 ms pour l'outil cloud comparé (nommé « Jev », non identifié).",
    "Le modèle de base doit être entraîné sur un cas précis, ce qui peut se faire avec Claude Code."
   ],
-  "avis": "Idée intéressante pour orienter automatiquement des demandes sans envoyer de données, mais rien de directement exploitable.",
+  "avis": "Présente un modèle open source qui ne rédige pas mais choisit une réponse dans une liste, pour trier ou orienter des demandes en local, sans envoyer de données. Il doit d'abord être entraîné sur un cas précis. Le comparatif de vitesse porte sur un outil cloud non identifié.",
+  "avisDev": "Classifieur local rapide pour trier ou orienter des demandes sans envoyer de données, entraînable avec Claude Code ; le comparatif de vitesse porte sur un outil non identifié.",
   "tags": [
    "classification",
    "routage",
    "IA locale",
    "open source"
-  ],
-  "avisDev": "Classifieur local rapide pour trier ou orienter des demandes sans envoyer de données, entraînable avec Claude Code ; le comparatif de vitesse porte sur un outil non identifié."
+  ]
  },
  {
   "id": "FpC4SVVjlsw",
@@ -294,6 +310,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 37,
   "lot": "2026-11-09",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 2,
   "usages": [
@@ -304,14 +321,14 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Lit les issues GitHub, les fils Reddit et même des pages qui demandent d'être connecté.",
    "Présenté comme une alternative gratuite à plusieurs API payantes."
   ],
-  "avis": "Peu d'usage pour la structure. L'accès à des pages connectées pose des questions de conditions d'utilisation et de sécurité des comptes.",
+  "avis": "Présente un dépôt open source qui donne à un agent de code un accès en lecture à 14 plateformes, dont Reddit, GitHub ou LinkedIn. Réservé aux développeurs. L'accès à des pages qui demandent d'être connecté pose des questions de conditions d'utilisation et de sécurité des comptes.",
+  "avisDev": "Donne à un agent de code un accès en lecture à des issues GitHub et des forums ; l'accès à des pages connectées pose des questions de conditions d'utilisation et de sécurité des comptes.",
   "tags": [
    "agents",
    "réseaux sociaux",
    "Claude Code",
    "open source"
-  ],
-  "avisDev": "Donne à un agent de code un accès en lecture à des issues GitHub et des forums ; l'accès à des pages connectées pose des questions de conditions d'utilisation et de sécurité des comptes."
+  ]
  },
  {
   "id": "0FqWt98KD-4",
@@ -320,17 +337,18 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 65,
   "lot": "2026-11-09",
   "categorie": "Business",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "metiers"
+   "business"
   ],
   "resume": "Méthode pour trouver une idée d'application : lire les mauvais avis d'une app à succès, les faire analyser par Claude, puis générer l'app avec un outil nommé Blocks.",
   "points": [
    "Captures des avis négatifs, analyse des frustrations par Claude, prompt complet de l'application.",
    "Promesses fortes (« le meilleur business de 2026 ») et appel à commenter pour recevoir la méthode."
   ],
-  "avis": "Sans intérêt direct. L'idée de partir des irritants des utilisateurs reste une bonne pratique de conception.",
+  "avis": "Méthode pour trouver une idée d'application à partir des mauvais avis d'une app à succès, analysés par Claude, puis générer l'app avec un outil nommé Blocks. Promesses fortes et appel à commenter pour recevoir la méthode. Seule idée à retenir : partir des irritants des utilisateurs est une bonne pratique de conception.",
   "tags": [
    "business",
    "application mobile",

@@ -10,7 +10,7 @@ const path = require("path");
 const vm = require("vm");
 
 const ROOT = path.join(__dirname, "..");
-const USAGES = ["fondamentaux", "copilot", "local", "metiers", "dev"];
+const USAGES = ["comprendre", "actualite", "quotidien", "creation", "local", "dev", "metiers", "societe", "business", "autres"];
 const CATEGORIES = ["Actualité", "Analyse", "Business", "Outil", "Ressource", "Technique", "Témoignage"];
 const DONNEES = ["Local", "Variable", "En ligne"];
 
@@ -49,12 +49,15 @@ VEILLE.forEach((v, i) => {
   ids.add(v.id);
   for (const k of ["titre", "chaine", "lot", "categorie", "resume", "avis"]) if (!v[k]) err(`${at} : champ « ${k} » manquant`);
   if (!Number.isInteger(v.duree) || v.duree < 0) err(`${at} : duree doit être un nombre de secondes`);
+  if (![1, 2, 3].includes(v.public)) err(`${at} : public doit valoir 1, 2 ou 3`);
   if (![1, 2, 3].includes(v.interet)) err(`${at} : interet doit valoir 1, 2 ou 3`);
   if (![0, 1, 2, 3].includes(v.dev)) err(`${at} : dev doit valoir 0, 1, 2 ou 3`);
   if (!Array.isArray(v.usages) || !v.usages.length || v.usages.length > 2) err(`${at} : usages doit contenir 1 ou 2 valeurs`);
   else v.usages.forEach((u) => { if (!USAGES.includes(u)) err(`${at} : usage inconnu « ${u} »`); });
   if (v.dev >= 2 && !v.avisDev) err(`${at} : avisDev attendu quand dev vaut 2 ou 3`);
   if (v.dev < 2 && v.avisDev) warn(`${at} : avisDev présent alors que dev vaut ${v.dev}`);
+  if (v.interet >= 2 && !v.avisStructure) err(`${at} : avisStructure attendu quand interet vaut 2 ou 3`);
+  if (v.interet < 2 && v.avisStructure) warn(`${at} : avisStructure présent alors que interet vaut ${v.interet}`);
   if (v.categorie && !CATEGORIES.includes(v.categorie)) warn(`${at} : catégorie inhabituelle « ${v.categorie} »`);
   if (v.lot && !lotDe[v.lot]) warn(`${at} : lot ${v.lot} sans fichier data/veille/fiches/${v.lot}.js`);
   const np = (v.points || []).length, nt = (v.tags || []).length;
