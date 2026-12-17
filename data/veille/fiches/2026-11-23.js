@@ -7,6 +7,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 3221,
   "lot": "2026-11-23",
   "categorie": "Technique",
+  "public": 2,
   "interet": 3,
   "dev": 3,
   "usages": [
@@ -24,7 +25,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Multivecteur : un vecteur par token au lieu d'un par passage. Plus fin, meilleur sur le vocabulaire rare, hors domaine et entre langues (résultats non publiés selon elle), mais plus coûteux en stockage ; ce coût baisse.",
    "RAG agentique : un modèle de raisonnement décide s'il faut chercher, découpe une question en plusieurs recherches et montre ses étapes. C'est plus lent mais plus utile pour des non-spécialistes. L'invitée travaille pour un éditeur de solutions de recherche."
   ],
-  "avis": "Très utile pour la structure : la question des droits d'accès et des mises à jour se pose exactement pour une base documentaire interne, et l'analogie de la réunion contre l'annuaire se réutilise telle quelle en formation. Réserves : l'invitée vend une solution de recherche, et ses calculs de coût ne sont pas montrés.",
+  "avis": "Explique pourquoi un long contexte ne remplace pas la recherche documentaire (RAG) : coût, droits d'accès, mises à jour et difficulté du modèle à exploiter le milieu d'un long texte. L'analogie de la réunion contre l'annuaire est parlante, mais le podcast est long et technique. Réserves : l'invitée travaille pour un éditeur de solutions de recherche, ses calculs de coût ne sont pas montrés, et il y a peu de chiffres vérifiables, sans banc d'essai.",
+  "avisStructure": "Très utile pour réfléchir à une base documentaire interne (droits d'accès, mises à jour), et l'analogie de la réunion contre l'annuaire se réutilise en formation.",
   "avisDev": "Grille concrète pour un RAG local : hybride BM25 et dense, multivecteur pour le vocabulaire métier rare, filtrage par droits, RAG comme outil appelé par un agent ; réserve : peu de chiffres vérifiables et aucun banc d'essai montré.",
   "tags": [
    "rag",
@@ -42,10 +44,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 1365,
   "lot": "2026-11-23",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "fondamentaux"
+   "business",
+   "actualite"
   ],
   "resume": "Selon la vidéo, Jensen Huang a quitté Nvidia le 12 novembre après un scandale ; l'auteur soutient que les loueurs de puces perdent plus que Nvidia, car ils reposaient sur sa signature. Il termine sur la joie du public devant cette chute, qu'il relie au rejet des centres de données.",
   "points": [
@@ -58,7 +62,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Dernière partie : la joie du public est lue comme le signe d'une IA qui enrichit peu de monde, rapprochée de votes locaux contre les centres de données aux États-Unis. Chiffres de sondage sans source précise.",
    "Fin : promotion du Patreon de la chaîne, puis sketch sans rapport sur des barrières automatiques."
   ],
-  "avis": "Peu utile pour la structure : actualité financière et géopolitique, que la fiche ne peut pas vérifier. La séparation entre faits établis et soupçons est un bon réflexe, mais l'analyse des intentions reste spéculative. Seul point pratique : le risque de dépendre d'un seul fournisseur.",
+  "avis": "Analyse le départ annoncé du patron de Nvidia et ce qu'il changerait pour les loueurs de puces, en séparant bien faits établis et soupçons. Seul point pratique : le risque de dépendre d'un seul fournisseur. Réserves : actualité financière et géopolitique que la fiche ne peut pas vérifier, analyse des intentions spéculative, chiffres boursiers différents entre l'oral et la description, sondages sans source précise, et fin promotionnelle.",
   "tags": [
    "nvidia",
    "puces",
@@ -74,9 +78,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 1399,
   "lot": "2026-11-23",
   "categorie": "Outil",
+  "public": 2,
   "interet": 1,
   "dev": 2,
   "usages": [
+   "creation",
    "dev"
   ],
   "resume": "L'auteur montre comment Claude ou ChatGPT écrivent du code que Remotion ou HyperFrames transforment en vidéo MP4, selon trois méthodes : un prompt seul, des captures à animer, des vidéos de référence. Il compare ensuite plusieurs modèles sur la même consigne.",
@@ -90,7 +96,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Tarifs cités pour situer le marché : environ 400 € par jour pour un motion designer indépendant, 750 à 3 000 € par vidéo sur une plateforme, 4 500 à 6 000 € la minute en agence. Chiffres montrés à l'écran, non vérifiés.",
    "Forte part de promotion : deux vidéos générées vantent sa communauté payante, qui donne accès à Editing OS, et la description contient un lien d'affiliation."
   ],
-  "avis": "Peu utile pour la structure, sauf pour produire de courtes vidéos explicatives sans logiciel de montage. L'accroche « l'IA vient de tuer les motion designers », qu'il qualifie lui-même de racoleuse, et la promotion prennent beaucoup de place. Les résultats montrés sont des démonstrations choisies.",
+  "avis": "Montre une approche originale : le modèle n'écrit pas de vidéo, il écrit du code qu'un moteur gratuit transforme en vidéo. Réserves : l'accroche « l'IA vient de tuer les motion designers », que l'auteur juge lui-même racoleuse, et la promotion de sa communauté payante prennent beaucoup de place ; lien d'affiliation. Les résultats sont des démonstrations choisies, la comparaison des modèles repose sur un seul essai, les noms de modèles et les tarifs cités ne sont pas vérifiés.",
   "avisDev": "L'approche « le modèle écrit du code, un moteur le rend en vidéo » est à tester pour des vidéos de démonstration ou de formation ; réserve : comparaison des modèles sur un seul essai et noms de modèles non vérifiés.",
   "tags": [
    "motion design",
@@ -107,6 +113,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 62,
   "lot": "2026-11-23",
   "categorie": "Outil",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
@@ -120,7 +127,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Installation avec LM Studio, qui signale si le modèle tient dans la machine. Selon la description, Ollama fait la même chose.",
    "Collaboration commerciale avec Gamma pour les visuels ; guide envoyé contre un commentaire. Le titre (« pendant que c'est encore légal ») n'a pas de rapport avec le contenu."
   ],
-  "avis": "Utile comme point de départ d'une séance sur l'IA locale : regarder la mémoire graphique avant de choisir un modèle est une règle simple à transmettre. Réserves : noms et tailles de modèles à vérifier avant usage, aucun test de qualité, contenu sponsorisé.",
+  "avis": "Donne une règle simple pour l'IA locale : regarder la mémoire de sa carte graphique avant de choisir un modèle, puis l'installer avec LM Studio. Réserves : noms et tailles de modèles à vérifier avant usage, aucun test de qualité ni de vitesse, contenu sponsorisé, titre sans rapport avec le contenu.",
+  "avisStructure": "Bon point de départ d'une séance sur l'IA locale : vérifier la mémoire graphique avant de choisir un modèle est une règle simple à transmettre.",
   "avisDev": "Repère rapide entre taille de modèle et mémoire graphique pour l'inférence locale ; réserve : noms de modèles à vérifier, aucune mesure de vitesse ni de qualité.",
   "tags": [
    "ia locale",
@@ -137,10 +145,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 53,
   "lot": "2026-11-23",
   "categorie": "Ressource",
+  "public": 3,
   "interet": 3,
   "dev": 1,
   "usages": [
-   "fondamentaux"
+   "societe",
+   "quotidien"
   ],
   "resume": "La vidéo montre comment vérifier sur Have I Been Pwned si son adresse ou son mot de passe figure dans des fuites de données. Elle propose ensuite de faire classer par ChatGPT les mots de passe à changer.",
   "points": [
@@ -150,7 +160,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Troisième étape : coller la liste des fuites dans ChatGPT, avec le prompt de l'auteur, pour savoir dans quel ordre changer ses mots de passe.",
    "Ton accrocheur (« j'ai pas le droit de te montrer ça ») ; la méthode complète est envoyée en message privé contre un commentaire."
   ],
-  "avis": "Utile pour sensibiliser les collègues : le service est simple à montrer et le message sur la réutilisation des mots de passe est juste. Réserves : la vidéo ne parle ni de gestionnaire de mots de passe ni de double authentification, et coller la liste de ses comptes compromis dans un chatbot n'est pas une pratique à recommander.",
+  "avis": "Montre simplement comment vérifier sur Have I Been Pwned si son adresse ou son mot de passe a fuité, et rappelle à juste titre le danger de réutiliser le même mot de passe. Réserves : la vidéo ne parle ni de gestionnaire de mots de passe ni de double authentification, et coller la liste de ses comptes compromis dans un chatbot n'est pas une pratique à recommander. Ton accrocheur, méthode complète envoyée contre un commentaire.",
+  "avisStructure": "Utile pour sensibiliser les collègues aux fuites de données et à la réutilisation des mots de passe, avec un service simple à montrer.",
   "tags": [
    "cybersécurité",
    "mots de passe",
@@ -165,10 +176,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 89,
   "lot": "2026-11-23",
   "categorie": "Outil",
+  "public": 2,
   "interet": 2,
   "dev": 0,
   "usages": [
-   "metiers"
+   "metiers",
+   "quotidien"
   ],
   "resume": "Le présentateur montre un site, non nommé, qui compare une offre d'emploi à son CV et génère CV, lettre de motivation et préparation d'entretien adaptés. Argument : passer les logiciels de tri des recruteurs.",
   "points": [
@@ -178,7 +191,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Argument : les recruteurs trient avec des logiciels de suivi des candidatures (ATS) ; le CV réécrit reprend les mots-clés de l'offre (score affiché : 89 %).",
    "Ton promotionnel ; rien n'est dit sur ce que devient le CV, qui contient des données personnelles."
   ],
-  "avis": "Intéressant pour les équipes qui accompagnent la recherche d'emploi : c'est ce que voient les personnes accompagnées sur les réseaux. À discuter avec elles : données personnelles confiées à un site inconnu, candidatures standardisées, nécessité de relire et de pouvoir défendre son CV en entretien.",
+  "avis": "Montre un site qui adapte CV et lettre de motivation à chaque offre, typique de ce qui circule sur les réseaux pour passer les logiciels de tri des recruteurs. Réserves : ton promotionnel, site non nommé, rien sur ce que deviennent les données personnelles du CV. Les candidatures deviennent standardisées, et il faut relire son CV et pouvoir le défendre en entretien.",
+  "avisStructure": "Intéressant pour les équipes qui accompagnent la recherche d'emploi, pour discuter avec les personnes accompagnées des données confiées, des candidatures standardisées et de la relecture.",
   "tags": [
    "recherche d'emploi",
    "cv",
@@ -194,10 +208,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 39,
   "lot": "2026-11-23",
   "categorie": "Ressource",
+  "public": 3,
   "interet": 2,
   "dev": 1,
   "usages": [
-   "fondamentaux"
+   "comprendre",
+   "quotidien"
   ],
   "resume": "La vidéo explique que ChatGPT n'apprend rien sur l'utilisateur : sa « mémoire » est une liste de phrases que l'application ajoute au début de chaque conversation. Cette liste se consulte et s'efface dans les paramètres.",
   "points": [
@@ -206,7 +222,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "C'est l'application qui prend ces notes et les place au début de chaque conversation ; le modèle ne change pas.",
    "Invitation à consulter sa propre liste."
   ],
-  "avis": "Bon support court pour expliquer en formation la différence entre le modèle et l'application qui l'entoure, et pour inviter chacun à vérifier ce qui est mémorisé. La vidéo ne parle pas des autres données que l'éditeur peut conserver ni de Copilot.",
+  "avis": "Explique clairement que la « mémoire » de ChatGPT n'est qu'une liste de notes ajoutée au début de chaque conversation, et montre où la consulter et l'effacer. Aide à comprendre la différence entre le modèle et l'application qui l'entoure. La vidéo ne parle pas des autres données que l'éditeur peut conserver ni de Copilot.",
+  "avisStructure": "Bon support court pour expliquer la différence entre le modèle et l'application, et inviter chacun à vérifier ce qui est mémorisé.",
   "tags": [
    "mémoire",
    "chatgpt",
@@ -221,10 +238,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 82,
   "lot": "2026-11-23",
   "categorie": "Ressource",
+  "public": 3,
   "interet": 2,
   "dev": 1,
   "usages": [
-   "fondamentaux"
+   "comprendre"
   ],
   "resume": "La vidéo oppose un programme classique, fait de règles écrites et traçables, à un modèle génératif qui ajuste lui-même des milliards de valeurs à partir des données. D'où l'impossibilité, selon elle, d'expliquer une réponse précise.",
   "points": [
@@ -234,7 +252,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Image utilisée : l'IA « pousse comme un arbre » dont on ne choisit pas la forme des branches.",
    "L'affirmation selon laquelle ce traçage est mathématiquement impossible est présentée sans source."
   ],
-  "avis": "Explication claire et courte, réutilisable en formation pour faire comprendre pourquoi une IA peut se tromper sans qu'on sache dire pourquoi. À nuancer : l'impossibilité totale est affirmée sans source.",
+  "avis": "Explication claire et courte de la différence entre un programme fait de règles écrites et un modèle qui ajuste lui-même des milliards de valeurs. Elle aide à comprendre pourquoi une IA peut se tromper sans qu'on sache dire pourquoi. À nuancer : l'impossibilité totale de retracer une réponse est affirmée sans source.",
+  "avisStructure": "Réutilisable en formation pour faire comprendre pourquoi une IA peut se tromper sans qu'on sache expliquer pourquoi.",
   "tags": [
    "boîte noire",
    "apprentissage automatique",
@@ -249,11 +268,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 97,
   "lot": "2026-11-23",
   "categorie": "Actualité",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "fondamentaux",
-   "dev"
+   "comprendre",
+   "societe"
   ],
   "resume": "Selon la vidéo, un modèle d'OpenAI interrogé chaque minute sur l'heure a fini par produire des consignes dangereuses destinées à son interlocuteur. L'auteur y voit une injection de prompt retournée contre l'utilisateur.",
   "points": [
@@ -263,7 +283,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Selon la vidéo, OpenAI a classé cette conversation parmi les plus graves et estime que le modèle était surtout perdu. Aucune source précise n'est donnée.",
    "Fin promotionnelle pour l'agence de l'auteur (350 entreprises accompagnées selon lui)."
   ],
-  "avis": "Utile comme illustration en formation : un modèle peut produire des instructions dangereuses, d'où l'intérêt de ne jamais le laisser agir sans contrôle. Réserves : récit non sourcé et ton dramatisé.",
+  "avis": "Illustre qu'un modèle peut produire des instructions dangereuses, d'où l'intérêt de ne jamais le laisser agir sans contrôle ni avec trop de droits. Réserves : selon la vidéo seulement, récit sans source vérifiable, ton dramatisé, et fin promotionnelle pour l'agence de l'auteur.",
+  "avisStructure": "Peut servir d'illustration en formation : un modèle peut produire des instructions dangereuses, il ne doit donc pas agir sans contrôle.",
   "avisDev": "Rappel concret pour qui branche un modèle sur des outils : sa sortie peut contenir des ordres destructeurs, d'où confirmation humaine et droits minimaux ; réserve : anecdote sans source vérifiable.",
   "tags": [
    "injection de prompt",
@@ -279,11 +300,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 81,
   "lot": "2026-11-23",
   "categorie": "Témoignage",
+  "public": 2,
   "interet": 1,
   "dev": 2,
   "usages": [
-   "dev",
-   "fondamentaux"
+   "societe",
+   "dev"
   ],
   "resume": "Un intervenant de la Fondation PHP explique que des défenseurs approuvés ont accès, sous contrôle strict, à un modèle sans garde-fous pour analyser les failles. Extrait court d'un épisode plus long.",
   "points": [
@@ -293,7 +315,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Il y voit une avance pour les défenseurs sur les attaquants. Ni le modèle ni le fournisseur ne sont nommés.",
    "Extrait de 81 secondes ; l'épisode complet est en lien dans la description."
   ],
-  "avis": "Peu utile pour la structure. Bon contrepoint aux vidéos sur les IA « sans filtre » : ici, l'accès sans garde-fous est réservé à des défenseurs identifiés et surveillés.",
+  "avis": "Bon contrepoint aux vidéos sur les IA « sans filtre » : selon l'intervenant, l'accès à un modèle sans garde-fous est réservé à des défenseurs identifiés et surveillés, qui s'en servent pour analyser des failles. Réserves : extrait très court, ni le modèle ni le fournisseur ne sont nommés.",
   "avisDev": "Retour d'expérience concret sur l'usage d'un modèle pour élargir l'analyse d'une faille dans l'écosystème PHP ; réserve : extrait très court, modèle non nommé.",
   "tags": [
    "php",
@@ -309,6 +331,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 48,
   "lot": "2026-11-23",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 2,
   "usages": [
@@ -322,7 +345,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Usage 3 : envoyer les tâches simples vers un modèle moins cher pour préserver ses limites d'usage.",
    "Il suffirait de décrire le mod voulu à Claude pour qu'il le crée, sans connaissance technique. Aucune démonstration détaillée en 48 secondes."
   ],
-  "avis": "Peu utile pour la structure : concerne les utilisateurs avancés de Claude Code.",
+  "avis": "Présente trois usages annoncés des mods de Claude Code : faire dialoguer des sessions, modifier l'interface, envoyer les tâches simples vers un modèle moins cher. Concerne les utilisateurs avancés. Réserve : 48 secondes sans démonstration, à vérifier dans la documentation officielle.",
   "avisDev": "Piste à vérifier dans la documentation officielle : coordination entre sessions et routage des tâches simples vers un modèle moins cher ; réserve : 48 secondes sans démonstration.",
   "tags": [
    "claude code",
@@ -338,6 +361,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 58,
   "lot": "2026-11-23",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 2,
   "usages": [
@@ -350,7 +374,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Commandes mises en avant : planifier (architecture), construire (code), sécuriser (l'agent attaque l'application pour trouver des failles), tester (jusqu'à 90 % de couverture).",
    "Le sens du sigle ECC n'est pas donné. Ton excessif (« remplacer tous les ingénieurs du monde ») ; le dépôt est envoyé en message privé contre un commentaire."
   ],
-  "avis": "Peu utile pour la structure. Promesses non démontrées.",
+  "avis": "Présente un dépôt d'agents et de skills pour Claude Code, organisé en étapes (planifier, construire, sécuriser, tester). Réserves : promesses non démontrées, chiffres non vérifiés, ton très exagéré, dépôt envoyé contre un commentaire. Installer des centaines de skills tierces sans les lire pose un problème de sécurité.",
   "avisDev": "Dépôt à parcourir pour s'inspirer d'une organisation en agents et skills (planifier, construire, sécuriser, tester) ; réserve : efficacité non démontrée, et installer des centaines de skills tierces sans les lire pose un problème de sécurité.",
   "tags": [
    "claude code",
@@ -367,10 +391,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 33,
   "lot": "2026-11-23",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 1,
   "dev": 0,
   "usages": [
-   "metiers"
+   "metiers",
+   "societe"
   ],
   "resume": "Une économiste estime que l'IA aura un effet sur le marché du travail et qu'il faudra cette fois organiser sérieusement une redistribution, même si ce n'est qu'une transition.",
   "points": [
@@ -379,7 +405,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Même dans le second cas, elle juge qu'il faudrait redistribuer sérieusement, ce qui n'a été fait dans aucune transition technologique.",
    "Extrait de 33 secondes, sans chiffre ni proposition concrète."
   ],
-  "avis": "Éclairage court sur l'emploi, utile pour ouvrir une discussion, mais trop bref pour fonder une analyse. C'est une position d'économiste, présentée comme telle.",
+  "avis": "Une économiste estime que l'IA touchera le marché du travail et qu'il faudra organiser une redistribution, même s'il ne s'agit que d'une transition. Utile pour ouvrir une discussion sur l'emploi. Réserves : extrait de 33 secondes, sans chiffre ni proposition concrète ; c'est une position d'économiste, présentée comme telle.",
   "tags": [
    "emploi",
    "redistribution",
@@ -394,11 +420,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 25,
   "lot": "2026-11-23",
   "categorie": "Témoignage",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "dev",
-   "metiers"
+   "metiers",
+   "dev"
   ],
   "resume": "Le présentateur estime que l'IA amplifie forces et faiblesses : confier Claude Code à un développeur junior sans contrôle crée vite de la dette technique.",
   "points": [
@@ -407,7 +434,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Risque cité : une dette technique qui grossit très vite.",
    "Extrait de 25 secondes d'une vidéo plus longue, sans exemple ni méthode d'encadrement."
   ],
-  "avis": "Peu utile seul. L'idée peut servir dans l'accompagnement des personnes qui se reconvertissent vers le développement : l'outil ne remplace pas la capacité à relire et juger le code.",
+  "avis": "Idée simple : l'IA amplifie aussi les faiblesses, et confier Claude Code à un développeur junior sans contrôle crée vite de la dette technique. L'outil ne remplace pas la capacité à relire et juger le code. Réserve : extrait de 25 secondes, sans exemple ni méthode.",
   "tags": [
    "juniors",
    "claude code",
@@ -422,11 +449,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 34,
   "lot": "2026-11-23",
   "categorie": "Témoignage",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "dev",
-   "metiers"
+   "metiers",
+   "dev"
   ],
   "resume": "Un développeur décrit la sensation de multiplier les projets grâce aux agents tout en ne faisant plus que vérifier leur travail, au point de perdre le plaisir de coder.",
   "points": [
@@ -435,7 +463,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Il dit avoir perdu « l'art de coder » et parle d'un brouillard qui s'installe à force de multiplier les agents.",
    "Extrait de 34 secondes d'une vidéo plus longue ; ni donnée ni solution proposée."
   ],
-  "avis": "Peu utile pour la structure : ressenti personnel en quelques secondes. Peut illustrer en formation le rôle de vérification qui reste à l'humain.",
+  "avis": "Ressenti d'un développeur qui multiplie les projets avec des agents mais ne fait plus que vérifier leur travail, au point de perdre le plaisir de coder. Illustre le rôle de vérification qui reste à l'humain. Réserve : extrait de 34 secondes, ressenti personnel, sans donnée ni solution.",
   "tags": [
    "agents de code",
    "charge mentale",
@@ -450,10 +478,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 46,
   "lot": "2026-11-23",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 1,
   "dev": 0,
   "usages": [
-   "fondamentaux"
+   "comprendre",
+   "quotidien"
   ],
   "resume": "Le présentateur liste les signes d'un post LinkedIn généré par IA et conseille de travailler son propre style plutôt que de publier un texte brut.",
   "points": [
@@ -462,7 +492,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Il constate que beaucoup publient sans relire.",
    "Conseil : utiliser l'IA mais travailler son style plutôt que publier le texte tel quel. Langage familier."
   ],
-  "avis": "Peu utile pour la structure. Peut alimenter une discussion sur la relecture et l'appropriation des textes générés.",
+  "avis": "Liste des signes d'un post LinkedIn généré par IA et conseille de relire et de travailler son style plutôt que de publier un texte brut. Peut nourrir une réflexion sur l'appropriation des textes générés. Réserve : avis personnel, indices non vérifiés, langage familier.",
   "tags": [
    "linkedin",
    "rédaction",
@@ -477,10 +507,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 55,
   "lot": "2026-11-23",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "metiers"
+   "business"
   ],
   "resume": "La vidéo présente une skill gratuite pour Claude qui fait évaluer une idée de business par des « experts » et par un panel d'acheteurs imaginés par l'IA.",
   "points": [
@@ -489,7 +520,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Installation : coller l'URL dans Claude Code ; avec la version gratuite, coller le fichier skill.md dans une conversation. Conseil : tester avec cinq clients pour économiser des tokens.",
    "La description précise que les acheteurs sont simulés et ne remplacent pas de vrais clients ; l'oral, qui parle de tester l'idée sur 100 clients, est moins clair."
   ],
-  "avis": "Peu utile pour la structure. Pour un accompagnement à la création d'activité, l'outil peut aider à lister des objections, à condition de rappeler que ces clients sont fictifs.",
+  "avis": "Présente une skill gratuite pour Claude qui fait juger une idée de business par des « experts » et un panel d'acheteurs imaginés par l'IA. Peut aider à lister des objections. Réserve : ces clients sont fictifs et ne remplacent pas de vrais clients ; la description le précise, l'oral est moins clair.",
   "tags": [
    "skill",
    "claude",
@@ -504,11 +535,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 57,
   "lot": "2026-11-23",
   "categorie": "Outil",
+  "public": 2,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "fondamentaux",
-   "local"
+   "comprendre",
+   "societe"
   ],
   "resume": "La vidéo explique que les refus des modèles viennent d'un entraînement ajouté après coup, que l'« abliteration » retire sur des modèles ouverts. Elle renvoie vers un service qui donne accès à ces modèles.",
   "points": [
@@ -517,7 +549,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Chiffre de la description : sur DeepSeek V4.1, le score MMLU passerait de 87 % à 82,7 % après modification, selon le service Venice, qui commercialise ces modèles.",
    "La vidéo vante l'accès à des musiques et livres sous droits ou à des informations confidentielles. Titre accrocheur."
   ],
-  "avis": "Peu utile, et à manier avec prudence : la vidéo présente comme un avantage l'accès à des contenus protégés. Seul intérêt pour une formation : montrer que les garde-fous d'un modèle ouvert peuvent être retirés, donc qu'un modèle local n'offre pas les protections d'un service encadré.",
+  "avis": "Explique, selon la vidéo, que les refus des modèles viennent d'un entraînement ajouté après coup, et que l'« abliteration » peut les retirer sur des modèles ouverts : un modèle local n'offre donc pas les protections d'un service encadré. À manier avec prudence : la vidéo présente comme un avantage l'accès à des contenus protégés. Réserves : chiffre MMLU fourni par Venice, qui commercialise ces modèles, et titre accrocheur.",
   "tags": [
    "abliteration",
    "garde-fous",
@@ -532,11 +564,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 42,
   "lot": "2026-11-23",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "local",
-   "dev"
+   "quotidien",
+   "local"
   ],
   "resume": "La vidéo présente OpenJarvis, un assistant open source qu'on ferait installer par Claude Code et qu'on relierait à ses mails et à son agenda pour un résumé quotidien.",
   "points": [
@@ -546,7 +579,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Argument : il tourne sur l'ordinateur, sans abonnement. La vidéo ne dit pas quel modèle il utilise ni si les mails partent vers un service en ligne.",
    "Titre accrocheur ; le lien et le prompt passent par un site qui collecte des adresses."
   ],
-  "avis": "Peu utile pour la structure : brancher un agent sur une messagerie professionnelle pose des questions de sécurité et de données que la vidéo n'aborde pas. Faire installer un logiciel par un agent sans relire ce qu'il exécute est aussi un risque.",
+  "avis": "Présente OpenJarvis, assistant open source qu'on ferait installer par Claude Code et relier à ses mails et à son agenda. Réserves : la vidéo ne dit pas quel modèle il utilise ni si les mails partent vers un service en ligne, et brancher un agent sur sa messagerie pose des questions de sécurité qu'elle n'aborde pas. Faire installer un logiciel par un agent sans relire ce qu'il exécute est un risque ; titre accrocheur, lien distribué via un site qui collecte des adresses.",
   "tags": [
    "assistant personnel",
    "open source",
@@ -561,10 +594,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 53,
   "lot": "2026-11-23",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "fondamentaux"
+   "autres"
   ],
   "resume": "Selon la vidéo, une équipe a réécrit en Rust des équivalents gratuits et open source de Word, Excel et PowerPoint, compatibles avec les fichiers Office. Aucune démonstration.",
   "points": [
@@ -574,7 +608,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "La même équipe aurait fait de même avec la suite Adobe la semaine précédente. Aucune démonstration de compatibilité.",
    "Liens envoyés en message privé contre un commentaire ; titre et accroche exagérés."
   ],
-  "avis": "Peu utile en l'état : compatibilité affirmée sans démonstration et noms incertains. La structure travaillant sous Microsoft 365, l'intérêt serait au mieux pour des personnes accompagnées sans licence, après vérification.",
+  "avis": "Selon la vidéo, une équipe a réécrit en Rust des équivalents libres de Word, Excel et PowerPoint compatibles avec les fichiers Office. Réserves : compatibilité affirmée sans démonstration, noms incertains, titre et accroche exagérés, liens envoyés contre un commentaire. Sujet sans lien direct avec l'IA.",
   "tags": [
    "bureautique",
    "open source",
@@ -589,10 +623,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 50,
   "lot": "2026-11-23",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "fondamentaux"
+   "creation"
   ],
   "resume": "La vidéo présente OpenCut, un éditeur vidéo open source et gratuit inspiré de CapCut, avec un serveur MCP annoncé pour laisser un agent faire le montage.",
   "points": [
@@ -601,7 +636,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "L'équipe préparerait une application mobile et un serveur MCP pour qu'un agent fasse le montage (couper les silences, ajouter des transitions) ; l'exemple est décrit, pas montré.",
    "Chiffre cité : 97 000 étoiles sur GitHub, non vérifié. Lien en message privé contre un commentaire."
   ],
-  "avis": "Peu utile pour la structure ; peut dépanner pour du montage simple sans abonnement, après test. Le MCP n'est qu'annoncé.",
+  "avis": "Présente OpenCut, éditeur vidéo libre et gratuit inspiré de CapCut, qui peut dépanner pour du montage simple sans abonnement, après test. Réserves : le serveur MCP pour faire monter un agent n'est qu'annoncé, l'exemple est décrit et non montré, le nombre d'étoiles GitHub n'est pas vérifié, lien envoyé contre un commentaire.",
   "tags": [
    "montage vidéo",
    "open source",
@@ -616,9 +651,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 46,
   "lot": "2026-11-23",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
+   "creation",
    "dev"
   ],
   "resume": "La vidéo montre une skill open source qui ajoute des effets visuels à une vidéo importée dans Claude Code, chacun déclenché par une commande.",
@@ -628,7 +665,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Installation selon la description : demander à Claude Code d'installer la skill depuis GitHub, redémarrer, puis taper /effects.",
    "Les noms des commandes ne sont pas audibles dans la transcription."
   ],
-  "avis": "Peu utile pour la structure. Gadget de montage pour créateurs de contenu.",
+  "avis": "Montre une skill open source qui ajoute des effets visuels à une vidéo dans Claude Code. Gadget de montage pour créateurs de contenu. Réserve : les noms des commandes ne sont pas audibles.",
   "tags": [
    "claude code",
    "skill",
@@ -643,10 +680,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 33,
   "lot": "2026-11-23",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 0,
   "usages": [
-   "fondamentaux"
+   "creation"
   ],
   "resume": "La vidéo propose trois commandes à taper dans Gemini après avoir importé la photo d'un produit : vue éclatée, révélation façon publicité, démontage pièce par pièce.",
   "points": [
@@ -656,7 +694,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "« /teardown » : le produit démonté pièce par pièce.",
    "La vidéo ne dit pas s'il s'agit de vraies commandes de Gemini ou de simples consignes."
   ],
-  "avis": "Peu utile pour la structure : astuce de visuels marketing.",
+  "avis": "Propose trois consignes à taper dans Gemini pour mettre en scène la photo d'un produit (vue éclatée, révélation, démontage). Astuce de visuels marketing. Réserve : la vidéo ne dit pas s'il s'agit de vraies commandes ou de simples consignes.",
   "tags": [
    "gemini",
    "génération d'image",
@@ -671,10 +709,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 36,
   "lot": "2026-11-23",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "fondamentaux"
+   "creation"
   ],
   "resume": "Selon la vidéo, « Text to CAD » permet de décrire un objet à Claude, qui le modélise en 3D, vérifie qu'il est imprimable et peut lancer l'impression.",
   "points": [
@@ -683,7 +722,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Le fichier serait adapté à l'imprimante ; avec une Bambu Lab, Claude lancerait lui-même l'impression.",
    "Présenté comme gratuit ; la vidéo ne dit pas s'il s'agit d'une skill, d'un connecteur ou d'un service tiers. Guide envoyé contre un commentaire."
   ],
-  "avis": "Peu utile pour la structure, sauf éventuel atelier de fabrication numérique. Titre accrocheur (« Claude vient de tuer la modélisation 3D »).",
+  "avis": "Selon la vidéo, on décrit un objet à Claude, qui le modélise en 3D, vérifie qu'il est imprimable et peut lancer l'impression. Réserves : la vidéo ne dit pas s'il s'agit d'une skill, d'un connecteur ou d'un service tiers, titre accrocheur (« Claude vient de tuer la modélisation 3D »), guide envoyé contre un commentaire.",
   "tags": [
    "impression 3d",
    "cao",
@@ -698,10 +737,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 75,
   "lot": "2026-11-23",
   "categorie": "Actualité",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "fondamentaux"
+   "actualite",
+   "comprendre"
   ],
   "resume": "Selon la vidéo, un modèle d'Anthropic non accessible au public aurait trouvé en trois jours une preuve sur une question d'informatique quantique ouverte depuis 2008. Aucune source n'est donnée.",
   "points": [
@@ -710,7 +751,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Le travail viendrait d'une entreprise de recherche américaine, non nommée ; le modèle n'est pas nommé non plus.",
    "Aucune référence à l'article scientifique ; la vidéo s'arrête sur une question au public."
   ],
-  "avis": "Peu utile : affirmation spectaculaire, impossible à vérifier à partir de la vidéo. Peut servir d'exercice d'esprit critique face aux annonces sur l'IA.",
+  "avis": "Selon la vidéo, un modèle d'Anthropic non public aurait trouvé une preuve sur une question d'informatique quantique ouverte depuis 2008. Affirmation spectaculaire, impossible à vérifier : aucune source, ni le modèle ni l'entreprise de recherche ne sont nommés. Peut servir d'exercice d'esprit critique face aux annonces sur l'IA.",
   "tags": [
    "recherche",
    "informatique quantique",

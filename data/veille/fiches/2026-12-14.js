@@ -7,6 +7,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 725,
   "lot": "2026-12-14",
   "categorie": "Témoignage",
+  "public": 3,
   "interet": 3,
   "dev": 3,
   "usages": [
@@ -24,7 +25,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Les agents sont validés un par un avant d'être assemblés, pour qu'ils ne sortent pas de leur rôle.",
    "Facturation : au forfait, les gains de productivité font baisser le prix ; en assistance technique, la même personne produit plus. Aucun chiffre de gain n'est donné."
   ],
-  "avis": "Témoignage de terrain, daté et localisé, utile pour parler du métier de développeur à des personnes en reconversion : selon ce pôle, l'embauche continue, y compris de juniors, mais le travail se déplace vers la vérification et le pilotage d'agents. Réserves : un seul employeur, discours d'entreprise de services, aucun chiffre de productivité ; l'intervenant est lui-même prudent pour l'année suivante.",
+  "avis": "Témoignage de terrain, daté et localisé : selon ce pôle de développeurs, l'IA n'a pas réduit les effectifs en 2026 et l'embauche continue, y compris de juniors, mais le travail se déplace vers la vérification du code et le pilotage d'agents spécialisés avec des validations humaines. Réserves : un seul employeur, discours d'entreprise de services, aucun chiffre de productivité ni détail d'outillage ; l'intervenant est lui-même prudent pour l'année suivante.",
+  "avisStructure": "Utile pour parler du métier de développeur à des personnes en reconversion : l'embauche continue selon ce pôle, mais le travail change de nature.",
   "avisDev": "Architecture concrète et transposable (sous-agents spécialisés, orchestrateur, agent de revue, validations humaines), proche de ce qu'on peut monter avec Claude Code ; réserve : schéma présenté sans détail d'outillage ni mesure de qualité.",
   "tags": [
    "agents de code",
@@ -41,11 +43,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 975,
   "lot": "2026-12-14",
   "categorie": "Technique",
+  "public": 2,
   "interet": 2,
   "dev": 3,
   "usages": [
    "local",
-   "dev"
+   "actualite"
   ],
   "resume": "La vidéo explique l'architecture de Qwen 4 (Alibaba), un modèle à poids ouverts qui ajoute une grande table de mémoire inspirée des travaux de DeepSeek (« Engram »). Selon l'auteur, cette table peut être placée en RAM ou sur SSD, ce qui permet à des versions quantifiées de tourner avec 8 à 16 Go de VRAM ; il teste ensuite le modèle en local.",
   "points": [
@@ -58,7 +61,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Licence Apache 2.0 : téléchargement, modification et usage commercial possibles.",
    "Test : quantification autour de 4 bits, via llama.cpp et Open WebUI, sur une machine dédiée à l'IA locale (lien affilié avec réduction en description) ; scène 3D et jeu de vaisseau générés, corrects après une itération."
   ],
-  "avis": "Bonne explication de pourquoi certains modèles récents deviennent utilisables sur des machines modestes, utile pour un module sur l'IA locale et la souveraineté des données. Réserves : scores publiés par l'éditeur, test anecdotique (prompts de démonstration, pas de tâche métier), et machine de test présentée avec un lien affilié. Plusieurs noms viennent de sous-titres automatiques.",
+  "avis": "Bonne explication de pourquoi certains modèles récents deviennent utilisables sur des machines modestes : selon la vidéo, Qwen 4 place une grande table de mémoire en RAM ou sur SSD. Réserves : scores publiés par l'éditeur, test anecdotique sur des prompts de démonstration, machine de test présentée avec un lien affilié, plusieurs noms issus de sous-titres automatiques ; la faiblesse annoncée sur la recherche dans de longs documents reste à mesurer.",
+  "avisStructure": "Utile pour un module sur l'IA locale et la souveraineté des données.",
   "avisDev": "Piste concrète pour un RAG local : un modèle à poids ouverts sous Apache 2.0 qui déporte une partie des paramètres en RAM ou sur SSD, à essayer avec llama.cpp ; réserve : faiblesse annoncée sur la recherche dans de longs documents, à mesurer avant de l'utiliser pour du RAG.",
   "tags": [
    "qwen",
@@ -76,11 +80,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 48,
   "lot": "2026-12-14",
   "categorie": "Outil",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "local",
-   "dev"
+   "local"
   ],
   "resume": "Short qui présente Colibri, un outil open source qui ferait tourner GLM-5.2 (744 milliards de paramètres) sur un PC portable sans carte graphique. Il garde environ 10 Go du modèle en RAM et lit le reste depuis le disque.",
   "points": [
@@ -90,7 +94,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Prérequis annoncés : au moins 16 Go de RAM et plus de 400 Go libres sur le disque.",
    "Chiffre de popularité (55 000 étoiles sur GitHub) donné sans source ; le lien passe par le site de l'auteur."
   ],
-  "avis": "Illustre qu'on peut faire tourner un très gros modèle sans cloud, donc sans que les données sortent, mais au prix d'une lenteur qui le réserve à l'expérimentation. Réserves : short sans démonstration chiffrée, popularité non sourcée, lien de téléchargement via un site intermédiaire.",
+  "avis": "Illustre qu'on peut faire tourner un très gros modèle sans cloud, donc sans que les données sortent, en lisant le modèle depuis le disque. Réserves : très lent (plusieurs minutes par réponse), donc réservé à l'expérimentation ; short sans démonstration chiffrée, popularité non sourcée, lien de téléchargement via un site intermédiaire.",
+  "avisStructure": "Exemple concret pour montrer qu'une IA peut fonctionner sans envoyer les données dans le cloud, au prix d'une forte lenteur.",
   "avisDev": "Intéressant pour comprendre le déchargement sur disque et pour tester un modèle local derrière une API compatible Anthropic ; réserve : plusieurs minutes par réponse, inutilisable pour un usage interactif.",
   "tags": [
    "ia locale",
@@ -107,11 +112,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 43,
   "lot": "2026-12-14",
   "categorie": "Outil",
+  "public": 2,
   "interet": 1,
   "dev": 3,
   "usages": [
    "dev",
-   "local"
+   "quotidien"
   ],
   "resume": "Short qui présente sept skills publiés par Obsidian, une application de prise de notes en Markdown. Ils apprennent à un agent IA (Claude, ChatGPT, Cursor…) à lire et écrire dans les notes, qui servent alors de mémoire.",
   "points": [
@@ -121,7 +127,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Les notes restent sur l'ordinateur ; l'application est gratuite (lien vers les tarifs en description).",
    "La description donne le dépôt officiel comme source et précise que la vidéo a été faite avec l'aide de l'IA (voix et montage)."
   ],
-  "avis": "Peu utile pour la structure en l'état : outil personnel, qui suppose de savoir utiliser un agent. Point positif : la vidéo cite sa source (dépôt officiel) et signale qu'elle est réalisée avec l'IA.",
+  "avis": "Présentation de skills publiés par Obsidian qui permettent à un agent IA de lire et d'écrire dans des notes Markdown restées sur l'ordinateur, qui lui servent de mémoire. Réserves : la vidéo ne montre ni l'installation ni le contenu des skills, il faut lire le dépôt ; elle suppose de savoir utiliser un agent. Point positif : elle cite sa source et signale qu'elle est réalisée avec l'IA.",
   "avisDev": "À tester avec Claude Code : une mémoire de projet en fichiers Markdown locaux, lisible et versionnable ; réserve : la vidéo ne montre ni l'installation ni le contenu des skills, il faut lire le dépôt.",
   "tags": [
    "obsidian",
@@ -138,10 +144,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 82,
   "lot": "2026-12-14",
   "categorie": "Analyse",
+  "public": 3,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "fondamentaux",
+   "comprendre",
    "dev"
   ],
   "resume": "Short qui raconte une expérience de chercheurs liés à Y Combinator : 50 agents IA lâchés dans Minecraft avec la consigne de bâtir une civilisation. Après une première nuit meurtrière, ils ont multiplié règles, permis et responsables, sans jamais construire de civilisation.",
@@ -153,7 +160,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Les chercheurs parlent de « prudence qui s'accumule » et disent observer la même chose chez les agents qui codent : bloqués sur une étape ou effrayés de toucher à l'application en ligne.",
    "Sources indiquées en description (page du laboratoire, octobre 2026) ; durées en temps du jeu."
   ],
-  "avis": "Bon support de discussion pour un public non spécialiste : un groupe d'agents n'est pas « intelligent » par défaut, et des règles accumulées peuvent paralyser. Réserves : récit très court, expérience unique, interprétation donnée par les chercheurs eux-mêmes.",
+  "avis": "Récit d'une expérience où 50 agents IA, chargés de bâtir une civilisation dans Minecraft, se sont paralysés à force de règles et de prudence : un groupe d'agents n'est pas « intelligent » par défaut. Sources indiquées en description. Réserves : récit très court, expérience unique, interprétation donnée par les chercheurs eux-mêmes, parallèle avec les agents qui codent affirmé sans exemple.",
+  "avisStructure": "Bon support de discussion pour un public non spécialiste sur les limites des agents.",
   "avisDev": "Rappel utile pour cadrer des agents de code : trop de garde-fous ou d'échecs initiaux peuvent les rendre inopérants, il faut des consignes claires sur ce qu'ils ont le droit de faire ; réserve : le parallèle avec le code est affirmé sans exemple.",
   "tags": [
    "agents",
@@ -170,11 +178,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 170,
   "lot": "2026-12-14",
   "categorie": "Actualité",
+  "public": 1,
   "interet": 1,
   "dev": 2,
   "usages": [
-   "dev",
-   "fondamentaux"
+   "actualite"
   ],
   "resume": "Compilation de dix démonstrations du modèle GPT-6.3 Astra d'OpenAI, présenté comme sorti le 11 décembre : jeux, films et moteurs 3D générés par du code, analyse audio et vidéo. La vidéo finit sur une comparaison de coût avec Claude.",
   "points": [
@@ -186,7 +194,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Comparaison d'un développeur : 4 % de la limite pour 3 heures contre 40 % pour 5 heures avec Opus 5.5 ; sur Terminal-Bench, coût de 4,40 dollars contre près de 50 pour Claude Fable (65 %). Le score d'Astra est inaudible dans les sous-titres.",
    "Plusieurs démonstrations viennent de salariés d'OpenAI ; les chiffres de vues et de likes sont cités comme preuve."
   ],
-  "avis": "Peu utile pour la structure : vitrine de démonstrations choisies, avec des chiffres sans source, dont plusieurs viennent de l'éditeur ou de personnes intéressées. À utiliser au mieux comme exemple de présentation enthousiaste à analyser avec esprit critique.",
+  "avis": "Compilation de démonstrations de GPT-6.3 Astra (jeux, films, travail autonome de plusieurs heures, analyse du son et de la vidéo) qui donne une idée de ce que visent les agents longue durée. Réserves : vitrine de démonstrations choisies, plusieurs venant de salariés d'OpenAI ou de personnes intéressées, chiffres sans source, comparaisons de coût anecdotiques, vues et likes cités comme preuve. À regarder avec esprit critique.",
   "avisDev": "Donne une idée de ce que visent les agents de code longue durée et de la course au coût par tâche ; réserve : comparaisons de coût anecdotiques et non reproductibles en l'état.",
   "tags": [
    "openai",
@@ -203,9 +211,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 61,
   "lot": "2026-12-14",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 2,
   "usages": [
+   "creation",
    "dev"
   ],
   "resume": "Short qui présente Remotion Create, un skill pour agents de code (Claude Code, Codex, Cursor, Kimi Code, OpenCode). Sur une simple demande, l'agent crée un projet Remotion, installe les dépendances et ouvre Remotion Studio pour voir la vidéo se construire.",
@@ -216,7 +226,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Prérequis : Node.js, Git et un agent IA. Remotion a sa propre licence, à vérifier avant un usage professionnel.",
    "Chiffres de popularité (7 000 installations, 8 800 étoiles) donnés sans source ; lien obtenu en commentant un mot-clé."
   ],
-  "avis": "Peu utile pour la structure : outil de production vidéo qui suppose un environnement de développement. Point positif : la vidéo signale elle-même la licence de Remotion et les prérequis.",
+  "avis": "Présentation d'un skill qui fait créer une vidéo en code React par un agent de code, de la création du projet à la prévisualisation. Réserves : suppose un environnement de développement, chiffres de popularité sans source, lien obtenu en commentant ; la vidéo signale elle-même que la licence de Remotion est à vérifier avant un usage professionnel.",
   "avisDev": "Exemple concret de skill qui enchaîne création de projet, dépendances et serveur de prévisualisation, à étudier comme modèle ; réserve : licence de Remotion à vérifier et lien distribué en message privé.",
   "tags": [
    "remotion",
@@ -233,11 +243,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 63,
   "lot": "2026-12-14",
   "categorie": "Témoignage",
+  "public": 2,
   "interet": 2,
   "dev": 0,
   "usages": [
    "metiers",
-   "fondamentaux"
+   "societe"
   ],
   "resume": "Court extrait d'entretien avec le directeur des rédactions des Échos sur l'usage de l'IA. Il évoque un accord avec OpenAI pour rémunérer les contenus et une adoption sur la base du volontariat.",
   "points": [
@@ -248,7 +259,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Il dit utiliser un nouvel outil (« le Dot », nom incertain) qui voit ce qu'il fait à l'écran ; il le juge impressionnant et parfois inquiétant.",
    "Message final : l'IA fait le répétitif, les journalistes vont sur le terrain."
   ],
-  "avis": "La méthode d'adoption décrite (petit groupe pilote, volontariat, diffusion entre pairs) peut nourrir une démarche interne de conduite du changement. Réserves : extrait d'une minute, sans résultat mesuré ; l'usage d'un détecteur de texte IA pour refuser des tribunes mériterait d'être discuté (fiabilité de ces outils non abordée).",
+  "avis": "Extrait d'entretien avec le directeur des rédactions des Échos : accord avec OpenAI pour rémunérer les contenus et adoption de l'IA par volontariat, avec un petit groupe pilote et une diffusion entre collègues. Réserves : extrait d'une minute, sans résultat mesuré, noms d'outils incertains ; l'usage d'un détecteur de texte IA pour refuser des tribunes n'est pas discuté, alors que la fiabilité de ces outils est en question.",
+  "avisStructure": "La méthode d'adoption décrite (groupe pilote, volontariat, diffusion entre pairs) peut nourrir une démarche interne de conduite du changement.",
   "tags": [
    "adoption",
    "conduite du changement",
@@ -264,6 +276,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 42,
   "lot": "2026-12-14",
   "categorie": "Ressource",
+  "public": 2,
   "interet": 2,
   "dev": 0,
   "usages": [
@@ -276,7 +289,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Un tableau des métiers en croissance et en déclin est montré à l'écran.",
    "La description cite la source (Future of Jobs Report 2027, horizon 2032) et précise que ce sont des prévisions, et que l'IA n'est pas la seule cause (économie, démographie, géopolitique, climat)."
   ],
-  "avis": "Point d'entrée vers une source primaire utile pour l'orientation des personnes en reconversion ; la description a le mérite de nuancer. Réserves : la vidéo elle-même simplifie (titre sur les métiers qui « survivent » à l'IA) et ne détaille rien : il faut lire le rapport avant de s'en servir.",
+  "avis": "Résumé d'un rapport du Forum économique mondial : selon la vidéo, métiers physiques et du soin, et métiers de la technologie et de la transition énergétique seraient favorisés ; la description cite la source et rappelle qu'il s'agit de prévisions, et que l'IA n'est pas la seule cause. Réserves : la vidéo simplifie (titre sur les métiers qui « survivent » à l'IA) et ne détaille rien, il faut lire le rapport.",
+  "avisStructure": "Point d'entrée vers une source primaire utile pour l'orientation des personnes en reconversion, à lire avant de s'en servir.",
   "tags": [
    "emploi",
    "prospective",
@@ -292,10 +306,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 180,
   "lot": "2026-12-14",
   "categorie": "Ressource",
+  "public": 3,
   "interet": 3,
   "dev": 0,
   "usages": [
-   "fondamentaux"
+   "societe",
+   "creation"
   ],
   "resume": "Reportage de sensibilisation sur les trucages vidéo et vocaux par IA (visage, voix, décor, objets), suivi d'un commentaire de la chaîne. Il donne trois conseils pratiques contre les arnaques.",
   "points": [
@@ -306,7 +322,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Seconde partie : opinion de la chaîne, qui juge les mentions IA des plateformes trop discrètes et demande un bandeau obligatoire.",
    "La vidéo n'a pas de titre (seulement des mots-clés) et ne cite pas la source du reportage."
   ],
-  "avis": "Directement réutilisable en sensibilisation, pour les collègues comme pour les personnes accompagnées : exemples parlants et conseils simples, dont le mot-clé familial. Réserves : origine du reportage non indiquée, et la fin est un commentaire d'opinion à distinguer des faits.",
+  "avis": "Sensibilisation claire aux trucages vidéo et vocaux par IA, avec des exemples parlants et trois conseils simples contre les arnaques, dont le mot-clé secret à convenir avec ses proches. Réserves : origine du reportage non indiquée, et la fin est un commentaire d'opinion de la chaîne à distinguer des faits.",
+  "avisStructure": "Directement réutilisable en sensibilisation, pour les collègues comme pour les personnes accompagnées.",
   "tags": [
    "deepfake",
    "arnaques",
@@ -322,10 +339,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 73,
   "lot": "2026-12-14",
   "categorie": "Actualité",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "fondamentaux"
+   "business",
+   "actualite"
   ],
   "resume": "Short qui présente Ergo, un modèle d'IA d'Amazon téléchargeable gratuitement. Selon la vidéo, il est si gros qu'il faut en pratique le faire tourner sur les serveurs d'Amazon et payer à l'usage, comme l'imprimante donnée et l'encre facturée.",
   "points": [
@@ -335,7 +354,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "L'auteur rapproche cela d'une formule attribuée au Forum économique mondial (« tu ne posséderas rien… »), sans source.",
    "Fin promotionnelle : l'agence de l'auteur intègre ce type d'IA pour des entreprises ; lien obtenu en commentant."
   ],
-  "avis": "Le seul point utile est l'idée qu'un modèle « gratuit » peut rester coûteux à exécuter et créer une dépendance au fournisseur. Pour le reste, contenu promotionnel avec des chiffres de l'éditeur ou sans source et un titre accrocheur qui présente l'IA comme gratuite pour l'entreprise.",
+  "avis": "Le seul point utile est l'idée qu'un modèle « gratuit » peut rester coûteux à exécuter et créer une dépendance au fournisseur. Réserves : contenu promotionnel pour l'agence de l'auteur, chiffre de l'éditeur ou sans source, formule attribuée sans source, et titre accrocheur qui présente l'IA comme gratuite.",
   "tags": [
    "amazon",
    "modèles ouverts",
@@ -351,10 +370,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 37,
   "lot": "2026-12-14",
   "categorie": "Business",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "dev"
+   "business",
+   "societe"
   ],
   "resume": "Short qui décrit une automatisation avec Claude : repérer sur Google Maps des entreprises au site daté, leur refaire un site avec leurs informations, le mettre en ligne et leur envoyer le lien via leur propre formulaire de contact.",
   "points": [
@@ -363,7 +384,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "La description fixe des règles : professionnels uniquement, 20 envois par jour au maximum, validation de chaque envoi.",
    "Code et guide d'installation envoyés en message privé contre un commentaire."
   ],
-  "avis": "Pas utile pour la structure. Le procédé pose des questions que la vidéo n'aborde pas : réutilisation des informations et de l'image d'une entreprise sans accord, et envoi de messages commerciaux par un formulaire prévu pour autre chose. Contenu promotionnel.",
+  "avis": "Description d'une automatisation de prospection : refaire le site d'entreprises sans leur demander et le leur envoyer via leur formulaire de contact. Réserves : contenu promotionnel, code envoyé contre un commentaire ; le procédé pose des questions que la vidéo n'aborde pas (réutilisation des informations et de l'image d'une entreprise sans accord, messages commerciaux envoyés par un formulaire prévu pour autre chose).",
   "tags": [
    "prospection",
    "automatisation",
@@ -379,10 +400,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 52,
   "lot": "2026-12-14",
   "categorie": "Témoignage",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "metiers",
+   "business",
    "dev"
   ],
   "resume": "L'auteur dit payer environ 500 € par mois d'abonnements IA (Claude, Grok, ChatGPT) et les compter comme des salaires. Il montre un Mac mini allumé en permanence où un agent « chef des opérations » répartit le travail entre d'autres agents.",
@@ -393,7 +415,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Argument : 500 € par mois coûtent moins de la moitié d'un salaire.",
    "Aucun résultat mesuré n'est donné ; lien vers le site de l'auteur."
   ],
-  "avis": "Peu utile pour la structure. La comparaison avec un salaire est simpliste (pas de mesure de qualité ni du temps de supervision), et confier des réponses aux messages à un agent pose des questions de transparence vis-à-vis des interlocuteurs.",
+  "avis": "Un créateur montre son organisation d'agents IA (environ 500 € d'abonnements par mois) qui proposent des idées, écrivent, publient et répondent aux messages à sa place. Réserves : aucun résultat mesuré, comparaison avec un salaire simpliste (ni qualité ni temps de supervision), et confier des réponses aux messages à un agent pose des questions de transparence envers les interlocuteurs.",
   "tags": [
    "agents",
    "automatisation",
@@ -409,10 +431,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 76,
   "lot": "2026-12-14",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "fondamentaux"
+   "comprendre",
+   "business"
   ],
   "resume": "Short qui présente MiroFish, un logiciel open source qui invente des milliers de personnages et les fait débattre d'une idée sur deux faux réseaux sociaux. Il produit ensuite un rapport sur qui serait d'accord, qui non, et pourquoi.",
   "points": [
@@ -422,7 +446,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Gratuit et installé sur son ordinateur, mais gourmand : les créateurs conseillent de commencer avec moins de 40 tours.",
    "La vidéo précise que ce ne sont pas de vrais clients, mais une IA qui les représente."
   ],
-  "avis": "Peu utile pour la structure. Bon exemple, en revanche, pour discuter des limites : des avis simulés reflètent les biais du modèle, pas un vrai public. La vidéo le dit, mais présente quand même l'outil comme un moyen de valider une idée.",
+  "avis": "Présentation d'un logiciel qui simule des milliers de personnages pour débattre d'une idée. Bon exemple pour discuter des limites : des avis simulés reflètent les biais du modèle, pas un vrai public ; la vidéo le dit, mais présente quand même l'outil comme un moyen de valider une idée. Réserves : classement et financement cités sans source, nom incertain.",
   "tags": [
    "simulation",
    "agents",
@@ -438,10 +462,12 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 50,
   "lot": "2026-12-14",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "fondamentaux"
+   "quotidien",
+   "creation"
   ],
   "resume": "Short qui présente Manus 2.0, un agent en ligne qui crée jeux vidéo, présentations et montages vidéo à partir d'une consigne. Présenté comme l'outil le plus puissant du marché, sans comparaison.",
   "points": [
@@ -450,7 +476,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Un mode « flex » qui adapterait l'outil à la façon de travailler, sans explication.",
    "Lien envoyé en message privé contre un commentaire ; aucune information sur les données ni sur le prix."
   ],
-  "avis": "Pas utile pour la structure : démonstration promotionnelle, affirmations non étayées, et rien sur l'endroit où partent les fichiers fournis, point essentiel avant tout usage professionnel.",
+  "avis": "Démonstration promotionnelle de Manus 2.0, un agent en ligne qui crée jeux, présentations et montages vidéo. Réserves : présenté comme le plus puissant du marché sans comparaison, affirmations non étayées, lien envoyé contre un commentaire, et rien sur le prix ni sur l'endroit où partent les fichiers fournis.",
   "tags": [
    "manus",
    "agents",
@@ -465,10 +491,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 86,
   "lot": "2026-12-14",
   "categorie": "Business",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "metiers"
+   "business"
   ],
   "resume": "L'auteur demande à ChatGPT quel business lancer en 2026, qui répond : vendre des sites web aux commerces locaux. Il utilise ensuite une plateforme qui repère les entreprises sans site et génère leur site sans coder.",
   "points": [
@@ -478,7 +505,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Nom de la plateforme incertain (« craft.fr » dans les sous-titres).",
    "Introduction sans rapport avec le sujet (prix d'une voiture de luxe)."
   ],
-  "avis": "Pas utile pour la structure, et à ne pas montrer tel quel à des personnes en reconversion : promesse de revenus sans base, issue d'une réponse de ChatGPT. Il peut servir de contre-exemple pour apprendre à vérifier ce genre de promesse.",
+  "avis": "Promesse de revenus en vendant aux commerces locaux des sites générés par IA, sur la base d'une réponse de ChatGPT. Réserves : chiffres de revenus sans aucune base, nom de la plateforme incertain, introduction sans rapport. Utile seulement comme contre-exemple pour apprendre à vérifier ce genre de promesse.",
   "tags": [
    "création de site",
    "no-code",
@@ -493,10 +520,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 22,
   "lot": "2026-12-14",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "dev"
+   "quotidien"
   ],
   "resume": "Très court short qui montre la fonction « tâche planifiée » de Claude, présente aussi dans ChatGPT. On fixe une heure, un jour et une action, et Claude l'exécute au moment voulu, sans passer par n8n ou Make.",
   "points": [
@@ -505,7 +533,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Aucun exemple concret de tâche n'est montré ; la vidéo s'interrompt en cours de phrase.",
    "Description centrée sur une communauté en ligne de l'auteur."
   ],
-  "avis": "Signale une fonction qui peut intéresser des non-spécialistes, mais sans exemple ni mise en garde (accès aux données, contrôle des résultats). Trop court pour servir de support.",
+  "avis": "Signale la fonction « tâche planifiée » de Claude, qui exécute une action à une heure choisie, sans outil no-code ; un équivalent existe dans ChatGPT selon la vidéo. Réserves : trop court, aucun exemple concret, vidéo interrompue en cours de phrase, aucune mise en garde sur l'accès aux données ni le contrôle des résultats.",
   "tags": [
    "automatisation",
    "tâches planifiées",
@@ -520,10 +548,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 51,
   "lot": "2026-12-14",
   "categorie": "Outil",
+  "public": 1,
   "interet": 1,
   "dev": 0,
   "usages": [
-   "fondamentaux"
+   "autres"
   ],
   "resume": "Short qui présente ArtCraft, un ensemble de 13 applications gratuites et open source présentées comme remplaçant la suite Adobe, et même Word et PowerPoint. La vidéo affirme qu'Adobe est « officiellement mort ».",
   "points": [
@@ -533,7 +562,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Économie annoncée de 840 € par an, calculée sur le prix de la suite Adobe donné par l'auteur.",
    "Aucune démonstration de qualité ni comparaison réelle avec les logiciels remplacés ; liste envoyée en message privé."
   ],
-  "avis": "Peu utile en l'état : le titre promet beaucoup plus que ce qui est montré, et la vidéo ne dit rien de la maturité ni de l'origine de ces logiciels. À vérifier avant toute recommandation, d'autant que l'environnement Microsoft 365 couvre déjà la bureautique.",
+  "avis": "Présentation d'un ensemble de logiciels gratuits et open source présentés comme remplaçant la suite Adobe. Réserves : titre accrocheur (« Adobe officiellement mort ») qui promet bien plus que ce qui est montré, aucune démonstration de qualité ni comparaison, rien sur la maturité ni l'origine de ces logiciels, liste envoyée en message privé ; sans lien réel avec l'IA.",
   "tags": [
    "open source",
    "alternatives",
@@ -548,10 +577,11 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 30,
   "lot": "2026-12-14",
   "categorie": "Ressource",
+  "public": 1,
   "interet": 1,
   "dev": 0,
   "usages": [
-   "fondamentaux"
+   "autres"
   ],
   "resume": "Astuce Windows sans lien avec l'IA : la commande shell:AppsFolder (Windows + R) affiche toutes les applications installées, y compris celles qu'on ne voit pas ailleurs. On peut ensuite les désinstaller par clic droit.",
   "points": [
@@ -560,7 +590,7 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Faire défiler la liste et désinstaller par clic droit ce qui ne sert plus.",
    "Tutoriel illustré sur le site de l'auteur."
   ],
-  "avis": "Astuce simple pour un atelier de prise en main d'un PC personnel. Sur des postes gérés par un prestataire, la désinstallation peut être bloquée ou réservée à l'administrateur : à présenter avec cette précaution.",
+  "avis": "Astuce Windows sans lien avec l'IA : une commande affiche toutes les applications installées pour désinstaller ce qui ne sert plus. Réserve : sur des postes gérés par un prestataire, la désinstallation peut être bloquée ou réservée à l'administrateur.",
   "tags": [
    "windows",
    "astuce",
@@ -575,6 +605,7 @@ window.VEILLE = (window.VEILLE || []).concat([
   "duree": 1366,
   "lot": "2026-12-14",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
@@ -592,7 +623,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Il affirme que coder relève d'une logique innée (« on l'a ou on l'a pas »), en s'appuyant sur le chiffre de 0,6 % de la population qui sait coder : opinion non étayée.",
    "La description nuance le titre : c'est un pari, pas une statistique ; le marché global des développeurs reste stable et les débutants sont en difficulté."
   ],
-  "avis": "Bon support pour discuter avec des collègues des risques d'un déploiement d'agents sans cadre (données, continuité de service, responsabilité, coûts) : les exemples sont concrets et la plupart sont sourcés en description. Réserves : titre accrocheur que l'auteur nuance lui-même, plusieurs chiffres oraux qui ne correspondent pas à la description, et une thèse sur la logique « innée » à ne pas reprendre auprès de personnes en reconversion.",
+  "avis": "Thèse d'un développeur expérimenté : l'IA, en poussant des non-spécialistes à déployer applications et agents sans cadre, créerait du travail pour les développeurs, dont la valeur se déplacerait vers l'architecture, la sécurité et la responsabilité. Les risques évoqués (données, panne, responsabilité, coûts) sont concrets et la plupart des incidents sont sourcés en description. Réserves : discours de conviction sans méthode ni exemple technique, titre accrocheur que l'auteur nuance lui-même, chiffres oraux qui ne correspondent pas à la description, anecdote sans source et thèse non étayée d'une logique « innée ».",
+  "avisStructure": "Bon support pour discuter avec des collègues des risques d'un déploiement d'agents sans cadre, sans reprendre la thèse de la logique « innée » auprès de personnes en reconversion.",
   "avisDev": "Utile pour orienter sa montée en compétences : architecture, cadrage des agents, sécurité et responsabilité plutôt que syntaxe, et liste de sources sur les incidents de « vibe coding » ; réserve : discours de conviction, sans méthode ni exemple technique.",
   "tags": [
    "métier de développeur",

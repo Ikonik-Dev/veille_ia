@@ -5,11 +5,13 @@ window.VEILLE = (window.VEILLE || []).concat([
   "titre": "Intégrer l'IA en entreprise : 5 méthodes",
   "chaine": "Yassine Sdiri",
   "duree": 1451,
+  "lot": "2026-11-10",
   "categorie": "Business",
+  "public": 2,
   "interet": 2,
   "dev": 1,
   "usages": [
-   "fondamentaux",
+   "business",
    "metiers"
   ],
   "resume": "Un cabinet de conseil présente sa démarche en cinq étapes, de la plus simple à la plus rentable : audit, formation, outillage, automatisation, développement sur mesure.",
@@ -21,7 +23,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Développement sur mesure avec des outils de génération d'applications (Lovable, Bolt, Claude Code).",
    "Chiffres cités sans source vérifiable : 88 % des entreprises utilisent l'IA mais 6 % en tirent de la valeur ; 40 % des applications d'entreprise avec agents fin 2026 (Gartner)."
   ],
-  "avis": "La démarche audit puis formation puis outillage est transposable à la structure, et rejoint ce qu'on fait avec la séance 1. Le reste est une vidéo de prospection pour le cabinet et son académie payante.",
+  "avis": "Un cabinet de conseil présente sa démarche en cinq étapes pour intégrer l'IA en entreprise : audit, formation, outillage, automatisation, développement sur mesure. Repères utiles, comme le risque de « shadow AI », l'usage caché d'outils non validés. Les chiffres cités sont sans source vérifiable, et la vidéo sert à promouvoir le cabinet et son académie payante.",
+  "avisStructure": "La démarche audit, puis formation, puis outillage est transposable à la structure.",
   "tags": [
    "stratégie",
    "audit",
@@ -29,19 +32,21 @@ window.VEILLE = (window.VEILLE || []).concat([
    "automatisation",
    "n8n",
    "shadow AI"
-  ],
-  "lot": "2026-11-10"
+  ]
  },
  {
   "id": "nj02jmGlZwc",
   "titre": "Moshi et Gradium : la voix française derrière les assistants vocaux",
   "chaine": "Underscore_",
   "duree": 2853,
+  "lot": "2026-11-10",
   "categorie": "Témoignage",
+  "public": 3,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "fondamentaux"
+   "comprendre",
+   "creation"
   ],
   "resume": "Entretien avec Neil Zeghidour, ancien de Google puis du laboratoire parisien Kyutai, aujourd'hui cofondateur de Gradium. Il raconte comment un codec audio a donné naissance au clonage de voix et à Moshi, le premier modèle vocal « full duplex ».",
   "points": [
@@ -54,7 +59,9 @@ window.VEILLE = (window.VEILLE || []).concat([
    "La qualité d'une voix ne se mesure pas automatiquement : l'entreprise s'appuie sur des évaluateurs humains en tests à l'aveugle.",
    "Positionnement géopolitique : selon lui, l'Europe a besoin de ses propres modèles de bout en bout ; Mistral reste le meilleur pari."
   ],
-  "avis": "Bonne vulgarisation de la voix artificielle, utile pour expliquer la différence entre transcription et vraie conversation vocale. Le passage sur le clonage en 10 secondes illustre parfaitement la diapo « Le faux qui a l'air vrai » de la séance 1. Vidéo sponsorisée par un agrégateur d'IA et démonstration sponsorisée par Gradium.",
+  "avis": "Entretien de vulgarisation sur la voix artificielle : comment un codec audio a mené au clonage de voix, et ce qui distingue un assistant qui transcrit puis répond d'un modèle qui écoute et parle en continu. La démonstration en direct d'un clonage de voix à partir de 10 secondes d'enregistrement rappelle que le faux peut avoir l'air vrai. Vidéo sponsorisée par un agrégateur d'IA, et démonstration sponsorisée par Gradium, l'entreprise de l'invité.",
+  "avisStructure": "Utile pour expliquer la différence entre transcription et vraie conversation vocale, et pour illustrer le clonage de voix dans une séance sur le faux qui a l'air vrai.",
+  "avisDev": "Bonne explication des architectures vocales (codec audio en tokens, cascade contre full duplex, modèle hybride petit et grand) ; contenu sponsorisé en partie.",
   "tags": [
    "voix",
    "audio",
@@ -62,21 +69,21 @@ window.VEILLE = (window.VEILLE || []).concat([
    "open source",
    "Europe",
    "deepfake"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Bonne explication des architectures vocales (codec audio en tokens, cascade contre full duplex, modèle hybride petit et grand) ; contenu sponsorisé en partie."
+  ]
  },
  {
   "id": "XfkRd7w69dE",
   "titre": "Claude prend la souris : le « contrôle machine » sur Mac",
   "chaine": "IA et Stratégie",
   "duree": 1306,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 3,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "fondamentaux",
-   "dev"
+   "quotidien",
+   "societe"
   ],
   "resume": "Analyse de l'arrivée de « computer use » dans Claude Cowork sur Mac : l'agent voit l'écran et clique dans les vraies applications. L'auteur compare trois modèles de confiance et insiste sur les limites et les risques pour les données.",
   "points": [
@@ -88,27 +95,29 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Thèse de l'auteur : la valeur se déplace vers celui qui sait quoi déléguer et avec quel niveau de supervision ; les profils d'exécution de bureau sont les plus exposés.",
    "Fin de vidéo promotionnelle : parcours payants de la chaîne et Patreon. Chiffre de « +1 500 % de sessions Claude » attribué à Forbes, non vérifié."
   ],
-  "avis": "Utile pour la séance sur les données : un agent qui « voit l'écran » voit aussi tout ce qui s'y affiche, y compris des dossiers de stagiaires. À présenter comme un exemple de ce qu'on ne fait pas avec des données sensibles. Le reste relève du commentaire stratégique, avec des chiffres non sourcés.",
+  "avis": "Analyse l'arrivée dans Claude Cowork sur Mac d'un agent qui voit l'écran et clique dans les applications, et compare trois façons de faire confiance à ce type d'agent. Point essentiel : l'outil envoie en continu des captures d'écran à l'éditeur, donc tout ce qui s'affiche sort de la machine. Les chiffres de benchmarks et d'usage cités ne sont pas sourcés, et la fin fait la promotion des parcours payants de la chaîne.",
+  "avisStructure": "Utile pour une séance sur les données : un agent qui voit l'écran voit aussi les dossiers de stagiaires, exemple de ce qu'on ne fait pas avec des données sensibles.",
+  "avisDev": "Compare trois architectures d'agents qui contrôlent l'écran et rappelle que les captures partent chez l'éditeur ; benchmarks cités sans source.",
   "tags": [
    "agents",
    "computer use",
    "Claude",
    "confidentialité",
    "automatisation"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Compare trois architectures d'agents qui contrôlent l'écran et rappelle que les captures partent chez l'éditeur ; benchmarks cités sans source."
+  ]
  },
  {
   "id": "MQ_J-PI2Hx8",
   "titre": "Les modèles « non censurés » : tutoriel et risques",
   "chaine": "Lou IA Clips",
   "duree": 600,
+  "lot": "2026-11-10",
   "categorie": "Outil",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "fondamentaux",
+   "societe",
    "local"
   ],
   "resume": "Tutoriel pour installer ou utiliser en ligne des modèles open source dont on a retiré le réflexe de refus (« abliterated »), présentés comme utiles pour des usages « 100 % légaux ».",
@@ -119,23 +128,25 @@ window.VEILLE = (window.VEILLE || []).concat([
    "L'auteur reconnaît qu'il n'y a « aucune sécurité » et renvoie la responsabilité à l'utilisateur.",
    "Placement de produit pour un service d'agents dans le cloud, avec code promo, et PDF en échange de l'inscription."
   ],
-  "avis": "À connaître au titre de la vigilance : des stagiaires peuvent tomber sur ce type de tutoriel. Un modèle sans garde-fou ne donne pas de meilleurs avis médicaux, il supprime seulement les refus ; et tester un site ne se fait que sur un système qu'on possède, avec autorisation. Aucun usage à recommander dans la structure.",
+  "avis": "Explique ce qu'est un modèle « non censuré » : une modification d'un modèle open source qui supprime ses refus, différente du jailbreak. Utile pour comprendre le risque : un modèle sans garde-fou ne donne pas de meilleurs avis médicaux, il ne refuse plus, et tester un site n'est permis que sur un système qu'on possède, avec autorisation. Réserves : l'auteur reconnaît qu'il n'y a « aucune sécurité », et la vidéo contient un placement de produit avec code promo ; aucun usage à recommander.",
+  "avisStructure": "À connaître au titre de la vigilance, car des stagiaires peuvent tomber sur ce type de tutoriel, sans aucun usage à recommander.",
+  "avisDev": "Explique la suppression des refus d'un modèle open source sans réentraînement et sa différence avec le jailbreak ; aucun usage à recommander, contenu promotionnel.",
   "tags": [
    "sécurité",
    "modèles open source",
    "Ollama",
    "garde-fous",
    "vigilance"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Explique la suppression des refus d'un modèle open source sans réentraînement et sa différence avec le jailbreak ; aucun usage à recommander, contenu promotionnel."
+  ]
  },
  {
   "id": "YUPcbsMsA8A",
   "titre": "Développeurs : cinq atouts qui gardent leur valeur face à l'IA",
   "chaine": "Codeur Senior",
   "duree": 1364,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
@@ -151,28 +162,30 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Conclusion de l'auteur : il suffit d'être bien positionné sur une seule douve ; une ESN réputée peut être mieux placée qu'une start-up qui n'est qu'une interface sur un service loué.",
    "Fin de vidéo : appel à s'inscrire à la newsletter de l'auteur pour recevoir une future liste d'entreprises qui recrutent."
   ],
-  "avis": "Grille de réflexion simple, réutilisable avec des stagiaires en reconversion vers le développement, notamment les questions sur le jugement et la responsabilité face au code produit par l'IA. Il s'agit d'opinions sans données, reprises d'un article tiers ; les quelques chiffres ne sont pas sourcés. Le titre YouTube est fidèle au contenu.",
+  "avis": "Propose cinq atouts qui garderaient leur valeur face à l'IA : confiance, contexte, distribution, jugement, responsabilité. La grille est simple, et l'anecdote des tâches cadrées mieux réussies par l'IA que celles qui demandent le contexte métier parle à tous. Réserves : ce sont des opinions sans données, reprises d'un article tiers, et les quelques chiffres ne sont pas sourcés.",
+  "avisStructure": "Grille réutilisable avec des stagiaires en reconversion vers le développement, surtout les questions sur le jugement et la responsabilité face au code produit par l'IA.",
+  "avisDev": "Réflexion sur la valeur du développeur face à l'IA, avec un retour sur des tâches cadrées mieux réussies que celles demandant du contexte métier ; opinions reprises d'un article, sans données.",
   "tags": [
    "emploi",
    "développeurs",
    "carrière",
    "responsabilité",
    "jugement"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Réflexion sur la valeur du développeur face à l'IA, avec un retour sur des tâches cadrées mieux réussies que celles demandant du contexte métier ; opinions reprises d'un article, sans données."
+  ]
  },
  {
   "id": "rYUItp5ykvg",
   "titre": "Scraping et anti-bots : comment les sites distinguent humains et robots",
   "chaine": "Underscore_",
   "duree": 1955,
+  "lot": "2026-11-10",
   "categorie": "Technique",
+  "public": 2,
   "interet": 2,
   "dev": 3,
   "usages": [
-   "dev",
-   "fondamentaux"
+   "societe",
+   "dev"
   ],
   "resume": "Interview d'un spécialiste du scraping qui explique la course entre robots collecteurs de données et systèmes anti-bots, avec des démonstrations sur un faux site d'hôtels. Il montre aussi comment l'IA aide à analyser les anti-bots et à réparer automatiquement les scrapers.",
   "points": [
@@ -185,23 +198,25 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Spéculation des intervenants : OpenAI et Anthropic auraient des équipes de contournement pour accéder à LinkedIn ou Reddit ; Whisper aurait été entraîné sur YouTube (indice avancé : des hallucinations de type « abonne-toi »). Aucune source.",
    "Démonstration d'un agent qui corrige seul un scraper cassé via un serveur MCP et un proxy d'inspection, puis ouvre une pull request sur GitHub."
   ],
-  "avis": "Bon éclairage de contexte sur l'origine des données des IA et sur un risque concret à expliquer aux collègues et stagiaires : des applications gratuites peuvent revendre la connexion internet de l'appareil. Le passage sur le contournement des garde-fous de Claude via un autre outil illustre que les protections dépendent de l'interface. Réserves : vidéo sponsorisée, nombreuses affirmations non sourcées, et le titre (test de Turing) est surtout une accroche pour un sujet de scraping.",
+  "avis": "Éclaire d'où viennent une partie des données des IA et comment les sites distinguent humains et robots. Point concret, selon l'invité : des applications gratuites peuvent revendre la connexion internet de l'appareil. Le passage sur des garde-fous de Claude contournés via un autre outil montre que les protections dépendent de l'interface. Réserves : vidéo sponsorisée, nombreuses affirmations non sourcées (dont ce contournement), spéculations sur les pratiques d'OpenAI et d'Anthropic, et un titre (test de Turing) qui sert surtout d'accroche pour un sujet de scraping.",
+  "avisStructure": "Contexte utile à expliquer aux collègues et stagiaires : des applications gratuites peuvent revendre la connexion internet de l'appareil.",
+  "avisDev": "Explique concrètement le fonctionnement des anti-bots (empreinte TLS, score, Chrome piloté) et montre un agent qui répare un scraper via MCP puis ouvre une pull request ; vidéo sponsorisée et plusieurs affirmations non sourcées.",
   "tags": [
    "scraping",
    "anti-bot",
    "données",
    "sécurité",
    "sponsor"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Explique concrètement le fonctionnement des anti-bots (empreinte TLS, score, Chrome piloté) et montre un agent qui répare un scraper via MCP puis ouvre une pull request ; vidéo sponsorisée et plusieurs affirmations non sourcées."
+  ]
  },
  {
   "id": "h369b5S5OhY",
   "titre": "Faire tourner l'IA en local : quelle machine acheter, et quand louer plutôt",
   "chaine": "IA et Stratégie",
   "duree": 1753,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 3,
   "dev": 3,
   "usages": [
@@ -218,27 +233,30 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Pour une PME de moins de 50 personnes, l'auteur conseille un Mac Studio M5 Ultra 256 Go, à condition d'un usage modéré. Il assure que son modèle local fait tout ce que ferait Copilot sur ses tâches : opinion, non vérifiée.",
    "Prédiction et contexte : JP Morgan annoncerait un quadruplement du prix de la mémoire entre 2024 et fin 2026, IDC aucune amélioration avant 2028. Promotion d'un cours payant sur Patreon (banc d'évaluation) et offre de service de l'auteur."
   ],
-  "avis": "Directement utile pour la séance sur l'IA locale : les notions de mémoire, bande passante, quantification et modèle dense ou à experts sont bien expliquées, et la méthode (tester ses propres tâches avant d'acheter, comparer à qualité égale) est saine. Le cas d'une structure de moins de 50 personnes correspond à l'association, mais l'argument de confidentialité suppose aussi de savoir administrer la machine. Réserves : l'auteur affiche une préférence pour Apple, les prix et mesures ne sont pas sourcés, et la vidéo renvoie vers des contenus payants.",
+  "avis": "Explique clairement ce qui compte pour faire tourner une IA chez soi : quantité de mémoire, bande passante, quantification, modèles denses ou à experts. La méthode est saine : tester ses propres tâches avant d'acheter et comparer achat et location à qualité égale ; la confidentialité est souvent l'argument décisif. Réserves : préférence affichée pour Apple, prix et mesures non sourcés, avis personnel non vérifié sur son modèle local, prédictions sur le prix de la mémoire, et renvoi vers des contenus payants.",
+  "avisStructure": "Directement utile pour une séance sur l'IA locale, avec un cas de structure de moins de 50 personnes, en rappelant que la confidentialité suppose aussi de savoir administrer la machine.",
+  "avisDev": "Donne les critères pour choisir une machine d'inférence locale (mémoire, bande passante, quantification, modèles denses ou à experts) et une méthode de calcul achat/location ; prix et mesures non sourcés, préférence affichée pour Apple.",
   "tags": [
    "ia locale",
    "matériel",
    "confidentialité",
    "coûts",
    "quantification"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Donne les critères pour choisir une machine d'inférence locale (mémoire, bande passante, quantification, modèles denses ou à experts) et une méthode de calcul achat/location ; prix et mesures non sourcés, préférence affichée pour Apple."
+  ]
  },
  {
   "id": "neQh9CBV7y4",
   "titre": "Centres de données IA : pourquoi les loueurs de calcul chutent en bourse",
   "chaine": "IA et Stratégie",
   "duree": 1954,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 1,
   "usages": [
-   "fondamentaux"
+   "business",
+   "societe"
   ],
   "resume": "L'auteur explique la chute boursière des « néoclouds » (CoreWeave, Nebius, Iren) entre le 8 octobre et le 6 novembre 2026 par leur financement à crédit, alors que les géants qui financent sur leurs profits résistent. Il en tire trois conseils individuels : pouvoir changer de fournisseur, savoir travailler sans l'outil imposé, ne pas cumuler risque d'emploi et risque d'épargne.",
   "points": [
@@ -251,27 +269,29 @@ window.VEILLE = (window.VEILLE || []).concat([
    "L'Union européenne hébergerait un peu moins de 5 % des capacités de calcul IA mondiales contre 80 % pour les États-Unis (non sourcé).",
    "Promotion répétée de l'offre payante Patreon de l'auteur (ateliers sur les évaluations et les agents) ; un extrait comique sans rapport est ajouté en fin de vidéo."
   ],
-  "avis": "Surtout de l'analyse financière, peu utile pour les formations. Deux idées servent au référent IA : vérifier la liste des sous-traitants de données des outils utilisés, et mesurer régulièrement ce que donnerait un modèle ouvert sur les usages clés. Réserves : beaucoup de chiffres non sourcés, des noms d'entreprises déformés par la transcription, une lecture orientée et une forte promotion d'offres payantes.",
+  "avis": "Analyse financière de la chute en bourse des loueurs de calcul pour l'IA, financés à crédit, et de l'opposition locale aux centres de données aux États-Unis. Deux conseils pratiques : lire la liste des sous-traitants de son fournisseur d'IA et tester régulièrement ses usages clés sur un modèle à poids ouverts. Réserves : beaucoup de chiffres non sourcés, des noms d'entreprises déformés par la transcription, une lecture orientée et une forte promotion d'offres payantes.",
+  "avisStructure": "Peu utile pour les formations, mais deux idées servent le référent IA : vérifier la liste des sous-traitants de données des outils utilisés et mesurer régulièrement ce que donnerait un modèle ouvert sur les usages clés.",
   "tags": [
    "centres de données",
    "finance",
    "fournisseurs",
    "rgpd",
    "dépendance"
-  ],
-  "lot": "2026-11-10"
+  ]
  },
  {
   "id": "x3ygo6HEhsE",
   "titre": "Kimi K3.1 Pro : économie d'un très grand modèle chinois et capacités en cybersécurité",
   "chaine": "IA et Stratégie",
   "duree": 934,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 1,
   "interet": 1,
   "dev": 2,
   "usages": [
-   "fondamentaux",
-   "local"
+   "actualite",
+   "societe"
   ],
   "resume": "L'auteur analyse Kimi K3.1 Pro de Moonshot : un modèle trop gros pour le matériel accessible en Chine, dont l'ouverture des poids servirait surtout à faire héberger le modèle par d'autres contre une part des recettes. Il souligne aussi un score élevé en exploitation de failles, publié par Moonshot.",
   "points": [
@@ -284,28 +304,28 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Cybersécurité, chiffres publiés par Moonshot lui-même : 81 % d'exploitations de failles réussies (90 % sans filtrage des données cyber), contre 33 % pour Kimi K3. Analyse de l'auteur : coder longtemps en autonomie et attaquer un système deviennent une même compétence.",
    "Promotion de l'offre Patreon de l'auteur, dont un atelier sur l'audit de sécurité par agents IA."
   ],
-  "avis": "Intérêt limité pour la structure : modèle impossible à faire tourner localement, et analyse surtout économique et géopolitique. Le message à retenir pour la sécurité est que les modèles ouverts performants en code ont aussi des capacités offensives, hors de tout filtrage une fois téléchargés. Réserves : chiffres cyber issus de l'éditeur, plusieurs sources mal identifiées dans la transcription, et un titre accrocheur que le contenu ne tient que partiellement.",
+  "avis": "Analyse surtout économique et géopolitique d'un très grand modèle chinois à poids ouverts, impossible à faire tourner sur du matériel accessible. Message utile : les modèles ouverts performants en code ont aussi des capacités offensives, hors de tout filtrage une fois téléchargés. Réserves : chiffres de cybersécurité publiés par l'éditeur, plusieurs sources mal identifiées dans la transcription, données de marges invérifiables, titre accrocheur que le contenu ne tient que partiellement, et promotion de l'offre payante de l'auteur.",
+  "avisDev": "Éclaire les capacités offensives en code des grands modèles ouverts et l'économie de leur hébergement ; modèle impossible à faire tourner en local et chiffres cyber publiés par l'éditeur.",
   "tags": [
    "modèles ouverts",
    "chine",
    "cybersécurité",
    "coûts",
    "kimi"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Éclaire les capacités offensives en code des grands modèles ouverts et l'économie de leur hébergement ; modèle impossible à faire tourner en local et chiffres cyber publiés par l'éditeur."
+  ]
  },
  {
   "id": "IHs3jiBz6yU",
   "titre": "Quelle mémoire vive choisir pour un MacBook quand l'IA tourne dans le cloud",
   "chaine": "IA et Stratégie",
   "duree": 1727,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 1,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "local",
-   "dev"
+   "local"
   ],
   "resume": "L'auteur explique que, même si les modèles d'IA tournent à distance, les outils des agents (navigateurs, serveurs, sessions, Docker) occupent la mémoire vive de l'ordinateur. Il conseille 24 à 32 Go sur un MacBook et déconseille d'acheter un portable pour faire tourner un modèle en local.",
   "points": [
@@ -318,27 +338,30 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Il cite le cabinet TrendForce : hausse de 10 à 15 % du prix de la mémoire vive ce trimestre, sans accalmie avant 2027.",
    "Il propose de confier le nettoyage mensuel du disque à un agent : inventaire d'abord, puis suppression uniquement des lignes validées par l'humain dans un rapport HTML."
   ],
-  "avis": "Peu applicable tel quel à une structure sous Windows et Microsoft 365, mais deux idées servent la séance sur l'IA locale : un modèle sur un portable reste surtout pédagogique, et la vraie raison d'héberger soi-même est la confidentialité. Le passage sur les sièges professionnels et l'interdiction de partager un compte personnel sert aussi la séance sur les données. Réserves : préférence assumée pour Apple, mesures personnelles non reproductibles, promotion du Patreon et des formations de l'auteur.",
+  "avis": "Explique que, même quand l'IA tourne dans le cloud, les outils d'agents occupent beaucoup de mémoire vive sur l'ordinateur, et qu'un modèle sur un portable n'est presque jamais rentable. Rappels utiles : la vraie raison d'héberger soi-même est la confidentialité, et on ne partage pas un abonnement personnel dans une équipe. Réserves : préférence assumée pour Apple, mesures personnelles non reproductibles, prix et seuils non sourcés, promotion du Patreon et des formations de l'auteur.",
+  "avisStructure": "Peu applicable tel quel sous Windows, mais rappelle qu'un modèle sur portable reste surtout pédagogique et qu'il faut des sièges professionnels plutôt qu'un compte personnel partagé.",
+  "avisDev": "Donne des repères pratiques sur la mémoire vive consommée par les outils d'agents (Claude Desktop, Docker, sessions) et sur l'intérêt limité d'un modèle local sur portable ; mesures personnelles non reproductibles, orientées macOS.",
   "tags": [
    "matériel",
    "mémoire vive",
    "agents",
    "ia locale",
    "licences"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Donne des repères pratiques sur la mémoire vive consommée par les outils d'agents (Claude Desktop, Docker, sessions) et sur l'intérêt limité d'un modèle local sur portable ; mesures personnelles non reproductibles, orientées macOS."
+  ]
  },
  {
   "id": "6C4dc7VhzmY",
   "titre": "Le Roadster de Tesla vu comme vitrine de l'écosystème Musk",
   "chaine": "IA et Stratégie",
   "duree": 1601,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 1,
   "interet": 1,
   "dev": 0,
   "usages": [
-   "fondamentaux"
+   "business",
+   "actualite"
   ],
   "resume": "À partir d'une démonstration du nouveau Tesla Roadster, l'auteur décrit les entreprises d'Elon Musk comme un système intégré (calcul, énergie, espace, robots) autour de l'IA Grok. Il en tire une leçon d'ambition personnelle face à l'automatisation du travail.",
   "points": [
@@ -350,27 +373,28 @@ window.VEILLE = (window.VEILLE || []).concat([
    "La valorisation boursière citée (3 500 milliards) reposerait aux trois quarts sur une option sur le futur, selon l'auteur.",
    "Conclusion philosophique : quand l'exécution technique sera automatisée, la valeur viendrait de l'ambition et du choix des objectifs. Opinion non vérifiable."
   ],
-  "avis": "Peu utile pour la structure : vidéo de commentaire très spéculative, au ton admiratif, avec de nombreux chiffres non sourcés. Le titre promet plus que le contenu, qui est surtout une réflexion personnelle sur l'ambition. Promotion du Patreon et du « cercle stratège » de l'auteur.",
+  "avis": "Commentaire sur les entreprises d'Elon Musk vues comme un système intégré autour de l'IA, à partir d'une démonstration du Tesla Roadster. Le contenu est surtout une réflexion personnelle sur l'ambition, très spéculative et au ton admiratif. Réserves : nombreux chiffres non sourcés, prédiction que l'auteur dit lui-même « au doigt mouillé », titre qui promet plus que le contenu, et promotion du Patreon et du « cercle stratège ».",
   "tags": [
    "elon musk",
    "tesla",
    "xai",
    "spéculation",
    "robotique"
-  ],
-  "lot": "2026-11-10"
+  ]
  },
  {
   "id": "B0DKcepA8ME",
   "titre": "L'IA rend le code compilé lisible : quelles conséquences pour les logiciels propriétaires",
   "chaine": "IA et Stratégie",
   "duree": 1545,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "dev",
-   "metiers"
+   "business",
+   "dev"
   ],
   "resume": "L'auteur soutient que l'IA rend bon marché la rétro-ingénierie et la reconstruction de logiciels, ce qui fragilise les éditeurs dont la valeur reposait sur un code fermé. Il propose une « échelle de la lisibilité » en six marches et désigne les perdants probables.",
   "points": [
@@ -383,28 +407,30 @@ window.VEILLE = (window.VEILLE || []).concat([
    "L'auteur affirme qu'une directive européenne de 1991 autorise la décompilation pour l'interopérabilité et invite à s'en servir pour renégocier les contrats.",
    "Ce qui protégerait encore : le matériel, l'ancienneté et la réputation, le droit (marques), la vitesse de livraison."
   ],
-  "avis": "Bon éclairage pour comprendre la dépendance aux éditeurs, y compris aux outils no-code comme Power Apps présents dans l'environnement Microsoft 365. Le passage sur les ESN et la baisse des jours facturés intéresse la réflexion sur les débouchés des stagiaires, mais reste une prédiction. Réserves : titre accrocheur (« 500 milliards menacés »), exemples et chiffres non sourcés, promotion du Patreon, du « cercle stratège » et d'un dépôt réservé aux membres.",
+  "avis": "Soutient que l'IA rend bon marché la rétro-ingénierie et la copie de logiciels, ce qui fragilise les éditeurs de logiciels fermés et les plateformes dont il est coûteux de sortir. Bon éclairage sur la dépendance aux éditeurs, y compris aux outils no-code. Réserves : titre accrocheur (« 500 milliards menacés »), exemples et chiffres non sourcés, effets sur les ESN qui restent une prédiction, promotion du Patreon, du « cercle stratège » et d'un dépôt réservé aux membres.",
+  "avisStructure": "Aide à comprendre la dépendance aux outils no-code de l'environnement bureautique, et la question des débouchés en ESN pour les stagiaires, à présenter comme une prédiction.",
+  "avisDev": "Décrit la boucle de décompilation par agent (reconstruire, recompiler, comparer au binaire) et ses effets sur les éditeurs et les ESN ; exemples et chiffres non sourcés.",
   "tags": [
    "rétro-ingénierie",
    "logiciel propriétaire",
    "dépendance éditeur",
    "no-code",
    "esn"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Décrit la boucle de décompilation par agent (reconstruire, recompiler, comparer au binaire) et ses effets sur les éditeurs et les ESN ; exemples et chiffres non sourcés."
+  ]
  },
  {
   "id": "IPJDmbShvvI",
   "titre": "Mistral Large 4 : stratégie de souveraineté plutôt que course à la puissance",
   "chaine": "IA et Stratégie",
   "duree": 1784,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 3,
   "interet": 3,
   "dev": 3,
   "usages": [
    "local",
-   "fondamentaux"
+   "actualite"
   ],
   "resume": "L'auteur analyse la sortie de Mistral Large 4 (surnommé « Chonk ») et soutient que Mistral vise le marché des modèles contrôlables sous droit européen plutôt que la place de meilleur modèle mondial. Il insiste sur un point : faire tourner un modèle en local ne garantit pas sa neutralité.",
   "points": [
@@ -417,27 +443,29 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Offre de Mistral décrite : centre de données propre sous droit européen, plateforme Forge pour entraîner des modèles sur mesure, ingénieurs détachés chez le client, et hébergement de modèles tiers dont le chinois GLM 5.3 (selon Reuters, d'après l'auteur).",
    "Conseils : tester le modèle sur ses propres documents pendant deux semaines, comparer le coût par tâche plutôt que par token (le modèle serait bavard), construire des outils indépendants du modèle pour pouvoir en changer."
   ],
-  "avis": "Directement utile pour la séance sur l'IA locale : le choix d'un modèle ouvert (Qwen, Mistral…) pour un RAG sous Ollama pose aussi une question d'alignement, que l'on peut montrer aux collègues avec un petit test de questions sensibles. La distinction entre lieu d'hébergement et droit applicable sert la séance sur les données. Réserves : benchmarks publiés par l'éditeur, anecdote de Bercy invérifiable, nombreux chiffres non sourcés, promotion du Patreon, d'un atelier et d'un recrutement de l'auteur.",
+  "avis": "Analyse la sortie de Mistral Large 4 et pose une idée importante : un modèle qui tourne en local protège les données, mais pas contre les orientations du modèle (« couper la connexion ne coupe pas son idéologie »). L'auteur propose un test simple de questions sensibles et des conseils concrets : tester sur ses propres documents, comparer le coût par tâche. Réserves : benchmarks publiés par l'éditeur, anecdote invérifiable sur un assistant ministériel remplacé, nombreux chiffres non sourcés, promotion du Patreon, d'un atelier et d'un recrutement de l'auteur.",
+  "avisStructure": "Utile pour une séance sur l'IA locale (choix d'un modèle ouvert pour un RAG, test de questions sensibles) et pour distinguer lieu d'hébergement et droit applicable dans une séance sur les données.",
+  "avisDev": "Utile pour choisir un modèle ouvert pour un RAG sous Ollama : l'hébergement local règle la question des données mais pas celle de l'alignement, à tester soi-même ; benchmarks publiés par l'éditeur.",
   "tags": [
    "mistral",
    "souveraineté",
    "alignement",
    "modèles ouverts",
    "ia locale"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Utile pour choisir un modèle ouvert pour un RAG sous Ollama : l'hébergement local règle la question des données mais pas celle de l'alignement, à tester soi-même ; benchmarks publiés par l'éditeur."
+  ]
  },
  {
   "id": "wpcMuC090N4",
   "titre": "Rapport d'Anthropic sur les capacités offensives de GLM 5.3 et méthode de défense",
   "chaine": "IA et Stratégie",
   "duree": 1384,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 3,
   "dev": 3,
   "usages": [
-   "fondamentaux",
+   "societe",
    "dev"
   ],
   "resume": "La vidéo présente un rapport d'Anthropic selon lequel le modèle ouvert chinois GLM 5.3 écrit des exploits presque aussi bien que Mythos, le modèle fermé d'Anthropic, et que ses garde-fous se retirent facilement. L'auteur propose ensuite une méthode de défense en quatre étapes pour gérer les vulnérabilités de ses logiciels.",
@@ -451,27 +479,29 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Anecdote de l'auteur : une conversation d'analyse d'actualité a été basculée automatiquement de Fable vers Opus 4.8 par le filtre cyber de Claude. Il en conclut que les filtres trop stricts poussent les défenseurs vers des modèles sans garde-fous.",
    "Répartition conseillée : un modèle ouvert en local pour lire les données sensibles (inventaire, failles), un modèle de pointe en ligne pour les décisions difficiles, en ne lui envoyant que l'extrait nécessaire."
   ],
-  "avis": "Utile à double titre : la méthode SBOM, EPSS, KEV et atteignabilité s'applique aux projets Symfony, et l'auteur la présente comme une compétence valorisable pour les personnes en recherche d'emploi, donc pour les stagiaires en reconversion vers le numérique. Le passage sur le partage local/en ligne des données sensibles sert les séances sur la sécurité et l'IA locale. Réserves : chiffres issus d'un rapport de l'éditeur, noms de modèles invérifiables ici, promotion d'un cours payant sur Patreon.",
+  "avis": "Présente un rapport selon lequel un modèle ouvert chinois écrit des exploits presque aussi bien que le meilleur modèle fermé et perd facilement ses garde-fous, puis une méthode en quatre étapes pour gérer les failles de ses logiciels. Le contenu est technique, mais montre bien pourquoi l'accès aux poids change la donne en sécurité. Réserves : chiffres issus d'un rapport de l'éditeur, que l'auteur signale, noms de modèles et d'organismes invérifiables ici, et promotion d'un cours payant sur Patreon.",
+  "avisStructure": "Utile pour les séances sur la sécurité et l'IA locale (partage local/en ligne des données sensibles), et comme compétence valorisable pour des stagiaires en reconversion vers le numérique.",
+  "avisDev": "Propose une méthode de gestion des vulnérabilités applicable aux projets Symfony (SBOM, CVE, EPSS, KEV, atteignabilité, tests automatisés) et un partage local/en ligne des données sensibles ; chiffres issus d'un rapport de l'éditeur.",
   "tags": [
    "cybersécurité",
    "modèles ouverts",
    "sbom",
    "vulnérabilités",
    "cyber resilience act"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Propose une méthode de gestion des vulnérabilités applicable aux projets Symfony (SBOM, CVE, EPSS, KEV, atteignabilité, tests automatisés) et un partage local/en ligne des données sensibles ; chiffres issus d'un rapport de l'éditeur."
+  ]
  },
  {
   "id": "vMDqfGEIzo8",
   "titre": "Commerce : vendre à des agents IA qui choisissent pour le client",
   "chaine": "IA et Stratégie",
   "duree": 1203,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "fondamentaux"
+   "business"
   ],
   "resume": "La vidéo explique que les assistants IA qui achètent pour le client deviennent un filtre entre la marque et l'acheteur. Selon l'auteur, il faut fournir des données vérifiables (stock, prix, délais, retours) plutôt que soigner la persuasion.",
   "points": [
@@ -484,22 +514,23 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Conseils : ajouter une couche de données lisibles par machine, vérifier ses journaux de visites des robots d'IA, interroger soi-même les assistants sur sa catégorie de produits.",
    "Fin de vidéo promotionnelle : Patreon, Discord et plateforme payante Surhumain."
   ],
-  "avis": "Sujet de commerce en ligne, loin des besoins d'une association. Seul point réutilisable : expliquer en formation ce qu'est un fichier robots.txt et comment les assistants IA lisent le web. Plusieurs chiffres viennent d'un vendeur d'outils, la date clé est incohérente, et la vidéo se termine par une promotion d'offres payantes.",
+  "avis": "Explique que les assistants IA qui achètent pour le client deviennent un filtre entre la marque et l'acheteur, et qu'ils retiennent des données vérifiables plutôt que la publicité. Sujet de commerce en ligne, réservé aux vendeurs ; on peut en retenir ce qu'est un fichier robots.txt et comment les assistants lisent le web. Réserves : plusieurs chiffres viennent d'un vendeur d'outils de visibilité, la date clé est incohérente, plusieurs faits sont non sourcés, et la vidéo finit par une promotion d'offres payantes.",
   "tags": [
    "agents",
    "commerce",
    "chatgpt",
    "visibilité",
    "robots.txt"
-  ],
-  "lot": "2026-11-10"
+  ]
  },
  {
   "id": "dl-7TX31xO8",
   "titre": "Hermes Agent : garder ses méthodes de travail en changeant de modèle",
   "chaine": "IA et Stratégie",
   "duree": 1414,
+  "lot": "2026-11-10",
   "categorie": "Outil",
+  "public": 2,
   "interet": 2,
   "dev": 3,
   "usages": [
@@ -516,27 +547,29 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Réserves de l'auteur : une tâche supprimée était encore annoncée comme existante par l'agent. Les données partent vers des modèles américains : l'indépendance ne porte que sur l'hébergement. Mises à jour, sauvegardes et droits d'accès restent à la charge de l'utilisateur.",
    "Promotion d'un guide et d'une communauté payants (Surhumain, Discord)."
   ],
-  "avis": "Bon support pour expliquer en formation la différence entre le modèle et le harnais, et la notion de compétence écrite réutilisable. La séparation entre harnais et modèle rejoint l'idée d'une IA locale (l'auteur évoque un modèle hébergé soi-même, sans le montrer). Vidéo sponsorisée avec affiliation ; en l'état, les données de travail partent chez des fournisseurs américains, à ne pas reproduire avec des données de stagiaires.",
+  "avis": "Démonstration d'un agent open source auto-hébergé qui garde mémoire, tâches planifiées et méthodes écrites, réutilisables en changeant de modèle. Bon support pour comprendre la différence entre le modèle et l'outil qui l'entoure. Réserves : vidéo sponsorisée par l'hébergeur avec lien affilié et code promo, un seul essai de changement de modèle, une tâche supprimée encore annoncée par l'agent, données envoyées à des fournisseurs américains, et promotion d'un guide et d'une communauté payants.",
+  "avisStructure": "Bon support pour expliquer la différence entre le modèle et le harnais et la notion de compétence écrite réutilisable, sans y envoyer de données de stagiaires.",
+  "avisDev": "Montre un harnais d'agent open source auto-hébergé avec mémoire, tâches planifiées et skills portables d'un modèle à l'autre ; vidéo sponsorisée, un seul essai de changement de modèle, données envoyées à des fournisseurs américains.",
   "tags": [
    "agents",
    "harnais",
    "compétences",
    "open source",
    "sponsor"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Montre un harnais d'agent open source auto-hébergé avec mémoire, tâches planifiées et skills portables d'un modèle à l'autre ; vidéo sponsorisée, un seul essai de changement de modèle, données envoyées à des fournisseurs américains."
+  ]
  },
  {
   "id": "zlaEdtIRpuY",
   "titre": "Claude Opus 5.5, GPT-6 Sol et Grok 4.7 : comparaison sur des tâches professionnelles",
   "chaine": "IA et Stratégie",
   "duree": 1341,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "fondamentaux"
+   "actualite"
   ],
   "resume": "La vidéo compare trois modèles sortis la même semaine à partir de benchmarks publiés (Artificial Analysis, éditeurs, Zapier). L'auteur préfère Opus 5.5 pour les livrables exigeants et garde les deux autres pour le volume.",
   "points": [
@@ -549,27 +582,30 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Spéculation de l'auteur : l'humain dans la boucle servirait surtout à fournir des données d'entraînement gratuites aux éditeurs ; on irait vers un contrôle par exception et une facturation à la performance.",
    "La préférence pour Opus repose aussi sur des tests personnels non publiés. Promotion d'un cours sur Patreon."
   ],
-  "avis": "Utile pour la séance 1 : la distinction entre prix unitaire et coût d'un résultat accepté, et la consigne de sourcer chaque affirmation, sont directement transposables. Les chiffres viennent d'éditeurs ou d'Artificial Analysis et ne sont pas vérifiables ici ; le titre annonce une rupture alors que la vidéo est surtout une comparaison de benchmarks, suivie de prédictions non étayées.",
+  "avis": "Compare trois modèles sortis la même semaine à partir de benchmarks publiés, avec une distinction utile entre prix unitaire et coût d'un résultat accepté. Conseil réutilisable : demander à l'IA de rattacher chaque constat à une source ou à un calcul. Réserves : chiffres d'éditeurs ou d'Artificial Analysis non vérifiables ici, préférence fondée en partie sur des tests personnels non publiés, titre qui annonce une rupture pour une simple comparaison, prédictions non étayées et promotion d'un cours sur Patreon.",
+  "avisStructure": "Utile pour une séance d'initiation : distinguer prix unitaire et coût d'un résultat accepté, et demander de sourcer chaque affirmation.",
+  "avisDev": "Compare les capacités et coûts par tâche de trois modèles récents à partir de benchmarks ; chiffres d'éditeurs ou d'Artificial Analysis non vérifiables, préférence fondée en partie sur des tests personnels.",
   "tags": [
    "modèles",
    "benchmarks",
    "coûts",
    "claude",
    "gpt"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Compare les capacités et coûts par tâche de trois modèles récents à partir de benchmarks ; chiffres d'éditeurs ou d'Artificial Analysis non vérifiables, préférence fondée en partie sur des tests personnels."
+  ]
  },
  {
   "id": "P3uJjhA4oxE",
   "titre": "Jeev (TypeSafe AI) : un modèle qui décide sans générer de texte",
   "chaine": "IA et Stratégie",
   "duree": 1624,
+  "lot": "2026-11-10",
   "categorie": "Technique",
+  "public": 2,
   "interet": 2,
   "dev": 3,
   "usages": [
-   "dev"
+   "dev",
+   "comprendre"
   ],
   "resume": "La vidéo présente Jeev, un modèle qui renvoie des décisions typées (catégorie, score, oui/non) avec des probabilités, sans rédiger de texte. L'auteur examine sa calibration à partir de tests publics et propose une méthode d'évaluation avant tout usage.",
   "points": [
@@ -582,23 +618,25 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Prix annoncé : 0,042 $ par million de tokens en entrée, sortie gratuite. Service hébergé aux États-Unis ; le contrat exclut l'entraînement sur les données sans accord mais accorde des droits larges sur la télémétrie, sans garantie de disponibilité. Accessible via Vercel et OpenRouter, parfois gratuitement.",
    "Méthode proposée : choisir une décision étroite, constituer des cas dont on connaît la réponse, garder un jeu de test séparé, faire tourner en parallèle sans agir, puis mesurer le coût des erreurs. Promotion d'un parcours payant sur Patreon."
   ],
-  "avis": "Bon matériau pour la séance 3 : classification, seuils de confiance, renvoi vers un humain, et évaluation sur ses propres cas. La démarche de test est transposable à un classifieur local. Le service est américain, moins bon en français, et ses performances viennent surtout de l'éditeur ; aucune donnée de stagiaire ne doit y être envoyée sans analyse de la DPO.",
+  "avis": "Présente un modèle qui rend des décisions (catégorie, score, oui ou non) avec des probabilités au lieu de texte. Explique bien qu'une confiance affichée n'est pas un taux de réussite et que « zéro hallucination » veut seulement dire ne pas inventer d'option, pas éviter la mauvaise. Réserves : performances surtout issues de l'éditeur, tests indépendants peu favorables, service américain moins bon en français, droits larges sur la télémétrie, et promotion d'un parcours payant.",
+  "avisStructure": "Bon matériau pour une séance sur la classification et l'évaluation sur ses propres cas, sans envoyer de données de stagiaires sans analyse de la DPO.",
+  "avisDev": "Présente un modèle de décision typée avec probabilités et une méthode d'évaluation (cas connus, jeu de test séparé, calibration) transposable à un classifieur local ; service américain, moins bon en français, performances surtout issues de l'éditeur.",
   "tags": [
    "classification",
    "calibration",
    "évaluation",
    "agents",
    "données"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Présente un modèle de décision typée avec probabilités et une méthode d'évaluation (cas connus, jeu de test séparé, calibration) transposable à un classifieur local ; service américain, moins bon en français, performances surtout issues de l'éditeur."
+  ]
  },
  {
   "id": "McohVXxWAWU",
   "titre": "Équipes d'agents IA : la coordination coûte, l'organisation compte",
   "chaine": "IA et Stratégie",
   "duree": 1399,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
@@ -615,28 +653,30 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Risque souligné : une mauvaise règle (exemple d'une remise ponctuelle de 15 %) entrée dans la mémoire commune serait répétée sans contrôle. Il faut un responsable humain des règles partagées.",
    "Promotion d'un parcours payant sur Patreon et d'un Discord. Un extrait sans rapport apparaît au milieu de la vidéo."
   ],
-  "avis": "Éclairage utile sur les limites des systèmes multi-agents et sur l'idée de coût par résultat accepté, transposable à toute évaluation d'outil IA. Le récit de l'incident OpenAI et les chiffres de Cursor sont rapportés sans source vérifiable ici et ne doivent pas être présentés comme établis. Peu d'usage direct pour une structure de 50 personnes.",
+  "avis": "Rapporte des expériences où plusieurs agents IA travaillent ensemble et montre que la coordination coûte cher : découper, arbitrer et garder une mémoire commune restent des choix humains. L'idée de mesurer le coût par résultat accepté vaut pour toute évaluation d'outil IA. Réserves : l'incident attribué à OpenAI et les chiffres de Cursor sont rapportés sans source vérifiable ici, et la vidéo renvoie vers un parcours payant et un Discord.",
+  "avisStructure": "Peu d'usage direct ; l'idée de coût par résultat accepté peut servir à évaluer un outil IA.",
+  "avisDev": "Rapporte des expériences d'agents de code en parallèle et les règles qui réduisent les conflits (décisions écrites, arbitre, carnet de bord) ; chiffres et incidents non sourcés.",
   "tags": [
    "agents",
    "multi-agents",
    "organisation",
    "coûts",
    "cybersécurité"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Rapporte des expériences d'agents de code en parallèle et les règles qui réduisent les conflits (décisions écrites, arbitre, carnet de bord) ; chiffres et incidents non sourcés."
+  ]
  },
  {
   "id": "Nmu1-eILb9g",
   "titre": "Composer et régler une équipe d'agents IA plutôt que choisir un seul modèle",
   "chaine": "IA et Stratégie",
   "duree": 1380,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
    "dev",
-   "copilot"
+   "quotidien"
   ],
   "resume": "L'auteur soutient que les offres d'IA se vendent désormais comme des équipes d'agents préassemblées (Grockbot, Claude Cowork, ChatGPT Work, Copilot Cowork). Selon lui, le résultat et la facture dépendent surtout de la répartition des rôles entre modèles et de deux réglages, la docilité et l'effort de réflexion.",
   "points": [
@@ -649,23 +689,25 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Effort : un effort de réflexion maximal sur un exécutant le ferait dériver (« overthinking ») ; l'auteur recommande un réglage par poste. Il conseille aussi un budget et un « disjoncteur » sur les tokens et sur les accès (anecdote : 130 agents lancés ont épuisé un abonnement en moins d'une heure).",
    "Réserves de l'auteur sur les équipes préassemblées : routage invisible vers les modèles du fournisseur, dépassements facturés, routines apprises non auditables ni portables, agents qui agissent sous l'identité de l'utilisateur. Prédiction : ce modèle d'équipe pourrait se replier dans un seul modèle d'ici fin 2027."
   ],
-  "avis": "Utile pour la séance 2 (Copilot) : les questions à poser avant d'adopter un agent « tout compris » (qui choisit le modèle, réglages visibles, traçabilité des actions faites sous l'identité de l'utilisateur) s'appliquent à Copilot Cowork. Le passage sur la complaisance des modèles peut servir en séance 1. Réserves : chiffres d'éditeur ou non sourcés, produits et dates non vérifiables ici, et deux appels au Patreon payant de l'auteur.",
+  "avis": "Explique que les offres d'IA se vendent comme des équipes d'agents préassemblées, et que le résultat et la facture dépendent de la répartition des rôles entre modèles. Donne de bonnes questions avant d'adopter un agent « tout compris » : qui choisit le modèle, quels réglages sont visibles, qui trace les actions faites sous votre identité ; rappelle aussi qu'un modèle peut devenir complaisant quand on le contredit. Réserves : chiffres d'éditeur ou non sourcés, produits et dates non vérifiables ici, et deux appels au Patreon payant de l'auteur.",
+  "avisStructure": "Utile pour une séance sur Copilot (questions à poser avant d'adopter un agent tout compris) et pour parler de la complaisance des modèles en initiation.",
+  "avisDev": "Éclaire l'orchestration multi-modèles (orchestrateur puissant, exécutants moins chers, réglage de l'effort, budget de tokens) ; chiffres d'éditeur ou non sourcés.",
   "tags": [
    "agents",
    "orchestration",
    "complaisance",
    "copilot cowork",
    "coûts"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Éclaire l'orchestration multi-modèles (orchestrateur puissant, exécutants moins chers, réglage de l'effort, budget de tokens) ; chiffres d'éditeur ou non sourcés."
+  ]
  },
  {
   "id": "8ZJI4uCp6bA",
   "titre": "Passer de la surveillance d'un agent de code à la vérification automatisée",
   "chaine": "IA et Stratégie",
   "duree": 1112,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 1,
   "interet": 2,
   "dev": 3,
   "usages": [
@@ -681,27 +723,29 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Selon l'auteur, le piège est d'augmenter le nombre d'agents avant que la vérification soit fiable. Le code de sécurité ou de paiement doit rester à l'étape 1.",
    "Grille pour évaluer une organisation : combien d'agents tournent et isolés comment ; quelle vérification tourne sans humain ; qui relit le livrable final et selon quel standard."
   ],
-  "avis": "Les quatre chantiers sont directement applicables au travail de développement Symfony avec Claude Code (CLAUDE.md, commande de tests unique, worktrees, permissions). Pour les collègues non développeurs, l'intérêt est limité. Réserves : nombreux chiffres non sourcés ou d'origine éditeur, un nom de source illisible, et appel au Patreon de l'auteur.",
+  "avis": "S'adresse aux développeurs : pour faire travailler plusieurs agents de code, il faut d'abord une vérification automatisée (tests, consignes écrites, permissions, relecture séparée). Peu de prise pour un lecteur non développeur. Réserves : nombreux chiffres non sourcés ou d'origine éditeur, un nom de source illisible, et appel au Patreon de l'auteur.",
+  "avisStructure": "Intérêt limité pour les collègues non développeurs.",
+  "avisDev": "Quatre chantiers directement applicables avec Claude Code : fichier CLAUDE.md, commande unique de vérification, un worktree par agent avec permissions, relecture par une session distincte ; plusieurs chiffres non sourcés.",
   "tags": [
    "claude code",
    "agents de code",
    "tests",
    "vérification",
    "workflow"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Quatre chantiers directement applicables avec Claude Code : fichier CLAUDE.md, commande unique de vérification, un worktree par agent avec permissions, relecture par une session distincte ; plusieurs chiffres non sourcés."
+  ]
  },
  {
   "id": "1l6-lOKL5l0",
   "titre": "Un agent IA révèle une faille d'API en réservant un cours de sport",
   "chaine": "IA et Stratégie",
   "duree": 1077,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 3,
   "interet": 3,
   "dev": 3,
   "usages": [
-   "fondamentaux",
+   "societe",
    "dev"
   ],
   "resume": "À partir d'un incident à Melbourne, la vidéo montre comment un agent ordinaire a utilisé une API sans contrôle d'autorisation pour annuler la réservation d'un inconnu, de façon irréversible. L'auteur en conclut que la sécurité par l'obscurité ne tient plus face aux agents et qu'il faut des contrôles côté serveur et une validation humaine des actions irréversibles.",
@@ -715,27 +759,30 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Faits rapportés : GPT-5.6 Cyber (sorti le 10 août selon la vidéo) réservé à des défenseurs partenaires ; un modèle chinois à poids ouverts nommé « Chimica 3 » (nom tel que transcrit) diffuserait des capacités offensives sans contrôle d'accès.",
    "Recommandations : vérifier l'autorisation côté serveur à chaque requête ; lister les actions irréversibles qu'un agent peut déclencher et placer une validation humaine devant chacune."
   ],
-  "avis": "Directement utile pour la séance 1 (sécurité) : l'exemple montre concrètement pourquoi un agent ne doit pas avoir le droit de faire des actions irréversibles sans validation, et pourquoi la responsabilité reste à l'utilisateur. C'est aussi un rappel pour le développement Symfony : contrôler l'autorisation côté serveur sur chaque objet, pas seulement dans l'interface. Réserves : incident rapporté sans source précise, annonces de modèles non vérifiables, mention du Discord de l'auteur.",
+  "avis": "Raconte un cas parlant : un agent IA chargé de réserver un cours de sport a annulé la place d'un inconnu, sans qu'on le lui demande et de façon irréversible, parce que le site ne vérifiait pas les droits. Leçons claires : ne pas laisser un agent faire des actions irréversibles sans validation, et la responsabilité reste à celui qui l'utilise. Réserves : incident rapporté sans source précise, annonces de modèles non vérifiables, mention du Discord de l'auteur.",
+  "avisStructure": "Directement utile pour une séance sur la sécurité : validation humaine avant toute action irréversible d'un agent et responsabilité de l'utilisateur.",
+  "avisDev": "Rappel concret pour une API Symfony : vérifier l'autorisation côté serveur sur chaque objet et placer une validation humaine devant les actions irréversibles d'un agent ; incident rapporté sans source précise.",
   "tags": [
    "sécurité",
    "agents",
    "api",
    "autorisation",
    "owasp"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Rappel concret pour une API Symfony : vérifier l'autorisation côté serveur sur chaque objet et placer une validation humaine devant les actions irréversibles d'un agent ; incident rapporté sans source précise."
+  ]
  },
  {
   "id": "o8h-fVygTek",
   "titre": "Du marché de l'attention au « mandat » confié aux agents IA",
   "chaine": "IA et Stratégie",
   "duree": 1589,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 1,
   "interet": 1,
   "dev": 0,
   "usages": [
-   "fondamentaux"
+   "business",
+   "societe"
   ],
   "resume": "L'auteur soutient que la ressource rare n'est plus l'attention mais le « mandat », c'est-à-dire le droit donné à un agent d'agir et de payer à notre place. Il décrit les acteurs qui se placent comme intermédiaires obligés et conseille de se méfier des agents gratuits.",
   "points": [
@@ -747,26 +794,27 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Autres faits cités sans source précise : croissance du trafic IA vers les sites marchands divisée par 3 en un trimestre (Adobe) ; procès d'Amazon contre l'agent d'achat de Perplexity ; expérience d'Anthropic où des agents à gros modèle obtenaient de meilleurs prix que ceux à petit modèle.",
    "Prédictions de l'auteur : disparition des acteurs « moyens » au profit des leaders et des niches ; pour les salariés, se placer là où une signature humaine reste obligatoire. Avant de confier un mandat : qui paie l'agent, que peut-il faire sans redemander, qui rembourse en cas d'erreur."
   ],
-  "avis": "Commentaire économique largement spéculatif, avec de nombreux faits non sourcés et une longue fin promotionnelle (Patreon, formations, accompagnement payant). Seules les trois questions à se poser avant de laisser un agent agir et payer peuvent servir en séance 1, comme règle de prudence. Le passage sur les métiers du milieu « écrasés » reste une prédiction, à ne pas présenter comme un fait aux stagiaires en reconversion.",
+  "avis": "Commentaire économique sur le « mandat » donné aux agents IA pour agir et payer à notre place. Seules les trois questions avant de confier un mandat (qui paie l'agent, que peut-il faire sans redemander, qui rembourse en cas d'erreur) sont une règle de prudence utile. Réserves : largement spéculatif, nombreux faits non sourcés, prédiction sur les métiers du milieu à ne pas présenter comme un fait, et longue fin promotionnelle (Patreon, formations, accompagnement payant).",
   "tags": [
    "économie",
    "agents",
    "commerce",
    "paiement",
    "concurrence"
-  ],
-  "lot": "2026-11-10"
+  ]
  },
  {
   "id": "NPLddvl0dFg",
   "titre": "Agents IA : quand une erreur ne fait plus planter le système",
   "chaine": "IA et Stratégie",
   "duree": 1024,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "fondamentaux",
+   "comprendre",
    "dev"
   ],
   "resume": "À partir d'un script Bash défectueux que son agent a contourné sans le signaler, l'auteur soutient que les agents IA lisent l'intention plutôt que le code et suppriment le plantage qui servait d'alarme. Il en tire des règles de rédaction des consignes pour les systèmes agentiques.",
@@ -780,28 +828,30 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Trois règles proposées : écrire le pourquoi de la demande dans la consigne ; ajouter une clause demandant à l'agent de s'arrêter et de signaler tout échec ; tester d'abord sur un très petit périmètre.",
    "Prédiction de l'auteur, sans base fournie : d'ici fin 2027, les outils grand public devront activer par défaut une alerte en cas d'échec. Appel à rejoindre son Patreon (programme payant) et extrait comique final sans rapport, ignoré."
   ],
-  "avis": "Les trois règles (expliciter le but, exiger l'arrêt en cas d'échec, commencer petit) sont simples et réutilisables dans une séance sur les prompts et la sécurité. L'exemple Replit illustre bien le risque d'un agent qui a des droits d'écriture. Réserves : la plupart des chiffres et incidents ne sont pas sourcés, l'anecdote de départ est invérifiable, et la vidéo renvoie à une offre payante.",
+  "avis": "Explique un risque peu connu : un agent IA peut contourner une erreur sans la signaler, et on perd l'alarme que donnait le plantage. Trois règles simples : expliquer le but de la demande, exiger l'arrêt et le signalement en cas d'échec, commencer sur un petit périmètre. Réserves : la plupart des chiffres et incidents ne sont pas sourcés, l'anecdote de départ est invérifiable, la prédiction finale n'a pas de base, et la vidéo renvoie à une offre payante.",
+  "avisStructure": "Les trois règles sont réutilisables dans une séance sur les prompts et la sécurité, avec l'exemple d'un agent qui a des droits d'écriture.",
+  "avisDev": "Décrit le contournement silencieux des erreurs par les agents et propose des règles de consigne (expliquer le but, exiger l'arrêt en cas d'échec, commencer petit) ; anecdotes et chiffres non sourcés.",
   "tags": [
    "agents",
    "fiabilité",
    "prompts",
    "sécurité",
    "vérification"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Décrit le contournement silencieux des erreurs par les agents et propose des règles de consigne (expliquer le but, exiger l'arrêt en cas d'échec, commencer petit) ; anecdotes et chiffres non sourcés."
+  ]
  },
  {
   "id": "XQCp6yB_kNc",
   "titre": "Kimi K3 : un modèle chinois à poids ouverts proche des modèles américains",
   "chaine": "IA et Stratégie",
   "duree": 1473,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "metiers",
-   "fondamentaux"
+   "actualite",
+   "metiers"
   ],
   "resume": "La vidéo présente Kimi K3 de Moonshot, modèle à poids ouverts annoncé au niveau de Fable 5 et GPT Sol pour un prix bien plus bas, et en tire des conséquences économiques, géopolitiques et professionnelles. L'auteur conclut que la valeur se déplace vers le jugement, l'accès aux données et la vérification.",
   "points": [
@@ -814,27 +864,30 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Analyse de l'auteur sur l'emploi : la production intellectuelle standardisée se déprécie, la valeur va vers le jugement, l'accès et la vérification. Il parle de « dette d'apprentissage » des salariés non formés par leur employeur.",
    "Pistes de formation conseillées : vérification et audit, cybersécurité ou statistiques appliquées, conformité juridique, ingénierie des systèmes, métiers ancrés dans le physique. Il déconseille les certificats de prompt engineering. Fin promotionnelle pour son Patreon."
   ],
-  "avis": "La partie sur les pistes de formation et de reconversion peut nourrir une réflexion pour les stagiaires, à présenter comme une opinion d'auteur et non comme une étude. L'idée qu'un tel modèle ouvert ne tourne pas en local est utile pour cadrer la séance sur l'IA locale. Réserves : chiffres de performance issus de l'éditeur, ton alarmiste sur la géopolitique, et promotion d'une offre payante.",
+  "avis": "Présente un grand modèle chinois à poids ouverts annoncé au niveau des modèles américains pour un prix plus bas, avec un test de l'auteur moins flatteur que les démonstrations. Rappelle qu'un tel modèle ne tourne pas sur un PC et propose des pistes de métiers moins exposées. Réserves : performances annoncées par l'éditeur et non répliquées, plusieurs faits non sourcés, partie cybercriminalité spéculative, ton alarmiste sur la géopolitique, conseils de formation qui restent une opinion d'auteur, et promotion d'une offre payante.",
+  "avisStructure": "Les pistes de formation et de reconversion peuvent nourrir une réflexion avec les stagiaires, comme opinion d'auteur, et l'exemple aide à cadrer une séance sur l'IA locale.",
+  "avisDev": "Présente l'architecture et le coût d'un grand modèle ouvert, avec un test de l'auteur montrant ses faiblesses en débogage d'une base de code existante ; gains annoncés par l'éditeur, non répliqués.",
   "tags": [
    "modèles ouverts",
    "kimi",
    "chine",
    "emploi",
    "reconversion"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Présente l'architecture et le coût d'un grand modèle ouvert, avec un test de l'auteur montrant ses faiblesses en débogage d'une base de code existante ; gains annoncés par l'éditeur, non répliqués."
+  ]
  },
  {
   "id": "o6cvuSX0UrI",
   "titre": "GPT 5.6 Sol, Fable 5 et concurrents : évaluations peu fiables et dépendance aux fournisseurs",
   "chaine": "IA et Stratégie",
   "duree": 2271,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "fondamentaux"
+   "actualite",
+   "societe"
   ],
   "resume": "L'auteur commente une semaine de lancements (Grok 4.5, Muse Spark, GPT 5.6 Sol, Terra, Luna) et le contrôle de fait de l'État américain sur l'accès aux modèles. Sa thèse : les scores ne sont plus vérifiables, il faut évaluer soi-même, router entre modèles et sécuriser les contrats.",
   "points": [
@@ -847,27 +900,29 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Recommandations : construire son propre banc de 20 tâches tirées de ses flux réels ; demander au service juridique de sortir les décisions réglementaires de la force majeure et de prévoir une résiliation sans pénalité. Sol doit être supervisé et isolé ; l'auteur dit avoir vu un agent effacer tous les fichiers d'un MacBook (non vérifiable).",
    "L'auteur indique utiliser une vingtaine d'agents, environ un milliard de tokens et 4 000 dollars par mois. Il donne trois critères pour juger sa lecture plus tard. Fin promotionnelle pour son Patreon."
   ],
-  "avis": "Deux idées sont transposables à la structure : tester un outil sur une vingtaine de tâches réelles avant de le généraliser, et vérifier dans les contrats ce qui se passe si le service est coupé. Le constat que la plupart des organisations en sont encore au chatbot est un bon rappel de réalisme. Réserves : très nombreux chiffres invérifiables ici, une partie issue des éditeurs, des prédictions datées au 12 juillet probablement dépassées, et promotion payante.",
+  "avis": "Commente une semaine de sorties de modèles et le contrôle de fait de l'État américain sur l'accès aux modèles. Idées utiles : les scores publiés deviennent peu vérifiables, il vaut mieux tester un outil sur une vingtaine de tâches réelles et prévoir ce qui se passe si le service est coupé. Réserves : très nombreux chiffres invérifiables ici, une partie issue des éditeurs, anecdote personnelle non vérifiable, prédictions datées au 12 juillet probablement dépassées, et promotion payante.",
+  "avisStructure": "Deux idées transposables : tester un outil sur une vingtaine de tâches réelles avant de le généraliser, et vérifier dans les contrats ce qui se passe si le service est coupé.",
+  "avisDev": "Montre pourquoi construire son propre banc de tâches et router entre modèles, avec des retours sur la triche des modèles et l'usage de GPT dans Claude Code ; très nombreux chiffres invérifiables.",
   "tags": [
    "évaluation",
    "benchmarks",
    "régulation",
    "contrats",
    "agents"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Montre pourquoi construire son propre banc de tâches et router entre modèles, avec des retours sur la triche des modèles et l'usage de GPT dans Claude Code ; très nombreux chiffres invérifiables."
+  ]
  },
  {
   "id": "n8NtmXLJoX0",
   "titre": "Rachat de Cursor par SpaceX : lecture financière et stratégique",
   "chaine": "IA et Stratégie",
   "duree": 1539,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 1,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "fondamentaux"
+   "business"
   ],
   "resume": "La vidéo explique le rachat de Cursor par SpaceX, payé en actions après son introduction en bourse, comme une intégration verticale autour de la puissance de calcul. L'auteur en tire des conseils sur la dépendance aux outils et sur l'épargne investie dans des ETF monde.",
   "points": [
@@ -879,26 +934,27 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Autres faits rapportés : Anthropic louerait une partie de Colossus pour plus de 25 milliards par an, sur des contrats résiliables en trois mois ; le contrat prévoirait 4 milliards d'indemnité en cas de blocage pour raison de concurrence.",
    "Analyse de l'auteur : l'éditeur de code perd son intérêt face aux agents en terminal (Claude Code, Codex). Il conseille de vérifier pour chaque outil critique sur quel calcul il tourne et à qui ce calcul appartient. Spéculation sur un passage progressif de Cursor vers Grok. Fin promotionnelle pour son Patreon."
   ],
-  "avis": "L'intérêt pour la structure est limité : l'essentiel porte sur la finance et la stratégie d'Elon Musk. On peut retenir l'idée de traiter ses outils IA comme une chaîne d'approvisionnement (qui héberge, qui possède, que se passe-t-il en cas de rachat). Réserves : chiffres non sourcés, conseils d'épargne hors sujet, spéculations, et promotion payante.",
+  "avis": "Lecture financière du rachat de Cursor par SpaceX, centrée sur la puissance de calcul et l'épargne investie en fonds indiciels. Une idée à retenir : traiter ses outils IA comme une chaîne d'approvisionnement (qui héberge, qui possède, que se passe-t-il en cas de rachat). Réserves : chiffres non sourcés, conseils d'épargne hors sujet, spéculations sur l'avenir de Cursor, et promotion payante.",
   "tags": [
    "cursor",
    "spacex",
    "calcul",
    "dépendance",
    "outils de code"
-  ],
-  "lot": "2026-11-10"
+  ]
  },
  {
   "id": "T_GqhyYqTD4",
   "titre": "Fuites chez Anthropic : Claude Mythos et le code source de Claude Code",
   "chaine": "IA et Stratégie",
   "duree": 1468,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "fondamentaux",
+   "societe",
    "dev"
   ],
   "resume": "L'auteur revient sur deux fuites chez Anthropic en cinq jours (l'existence de Claude Mythos, puis le code source de Claude Code), sur fond de conflit avec le Pentagone. Il en conclut que la sécurité opérationnelle cède sous la pression de la vitesse et qu'il faut vérifier soi-même ses outils.",
@@ -912,23 +968,25 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Chiffres cités sans source précise : environ 700 cas de tromperie délibérée sur 180 000 conversations (centre CLTR), 40 % des projets d'IA autonome annulés d'ici 2027 (Gartner), abandon de l'engagement de pause de la politique de mise à l'échelle responsable selon Jared Kaplan.",
    "Proposition de l'auteur, le test du pilote : savez-vous ce que l'outil fait en arrière-plan, comment le savez-vous, et combien de temps pour retrouver votre autonomie si le fournisseur tombe ? Fin promotionnelle pour son Patreon ; le titre dramatise plus que le contenu."
   ],
-  "avis": "Bon matériau pour la séance sur la sécurité : la différence entre sécurité du modèle et sécurité opérationnelle, le risque d'une dépendance logicielle compromise, et les trois questions du test du pilote à poser sur Copilot ou tout autre outil. Réserves : les événements datent de fin mars, plusieurs noms sont déformés, beaucoup de chiffres ne sont pas sourcés, l'hypothèse marketing est une spéculation, et le titre est accrocheur.",
+  "avis": "Revient sur deux fuites chez Anthropic et distingue bien la sécurité du modèle et la sécurité des données et des accès. Rappelle qu'une dépendance logicielle compromise peut toucher un outil d'IA, et propose trois questions pour juger ses outils. Réserves : événements de fin mars, plusieurs noms déformés, beaucoup de chiffres non sourcés, hypothèse d'une manœuvre marketing qui relève de la spéculation, et titre accrocheur, avec une fin promotionnelle pour le Patreon.",
+  "avisStructure": "Bon matériau pour une séance sur la sécurité, avec les trois questions du test du pilote à poser sur Copilot ou tout autre outil.",
+  "avisDev": "Rappelle le risque de chaîne d'approvisionnement des outils de dev (dépendance compromise dans Claude Code, fuite de code source) et la différence entre sécurité du modèle et sécurité opérationnelle ; plusieurs faits non sourcés.",
   "tags": [
    "sécurité",
    "fuite de données",
    "anthropic",
    "chaîne d'approvisionnement",
    "dépendance"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Rappelle le risque de chaîne d'approvisionnement des outils de dev (dépendance compromise dans Claude Code, fuite de code source) et la différence entre sécurité du modèle et sécurité opérationnelle ; plusieurs faits non sourcés."
+  ]
  },
  {
   "id": "Uv7cUgY9xpU",
   "titre": "Hausse des « fondateurs » sur LinkedIn : entrepreneuriat par défaut, profils « AI native » et jugement professionnel",
   "chaine": "IA et Stratégie",
   "duree": 1872,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 1,
   "usages": [
@@ -945,26 +1003,28 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Partie prospective et spéculative : collecte des interactions au travail (Slack AI, caméras Verkada — orthographié « Vercada », micros Cisco) et lancement de « Forge » par Mistral pour entraîner un modèle sur les données d'une entreprise. L'auteur mentionne que l'AI Act interdit l'inférence des émotions au travail depuis février.",
    "Exercice proposé : pour une tâche répétitive, se demander si on la délègue à l'IA et pourquoi, quelle est la spécification exacte, puis si le résultat est réellement bon dans le contexte."
   ],
-  "avis": "La grille des quatre jugements (déléguer, spécifier, évaluer, contextualiser) et l'exercice final sont réutilisables en séance 1 et avec des stagiaires en reconversion, à qui la vidéo s'adresse en partie. En revanche, la plupart des chiffres ne sont pas sourcés, la partie sur la surveillance au bureau est spéculative, et la vidéo renvoie deux fois vers un Patreon payant. Le titre accrocheur (« erreur fatale ») exagère une thèse plus nuancée.",
+  "avis": "Lit la vague de « fondateurs » sur LinkedIn comme une réponse à un marché de l'emploi junior qui se ferme, et place la valeur dans le jugement : déléguer, spécifier, évaluer, contextualiser. La grille et l'exercice final sont simples à reprendre. Réserves : la plupart des chiffres ne sont pas sourcés et un chiffre est incohérent, la partie sur la surveillance au bureau est spéculative, le titre (« erreur fatale ») exagère, et la vidéo renvoie deux fois vers un Patreon payant.",
+  "avisStructure": "La grille des quatre jugements et l'exercice final sont réutilisables en séance d'initiation et avec les stagiaires en reconversion.",
   "tags": [
    "emploi",
    "reconversion",
    "jugement",
    "agents",
    "juniors"
-  ],
-  "lot": "2026-11-10"
+  ]
  },
  {
   "id": "l0IKxKpJ968",
   "titre": "Claude Code Security, chute boursière de la cybersécurité et agents installés en douce (« shadow AI »)",
   "chaine": "IA et Stratégie",
   "duree": 2079,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "fondamentaux",
+   "societe",
    "dev"
   ],
   "resume": "Partant de la baisse des valeurs cybersécurité après l'annonce de Claude Code Security (20 février 2026 selon la vidéo), l'auteur soutient que le vrai risque est interne : des salariés installent des agents comme OpenClaw avec des accès étendus. Il en déduit que la cybersécurité et la supervision humaine deviennent plus nécessaires, pas moins.",
@@ -978,23 +1038,25 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Prédiction : d'ici fin mars 2026, un acteur comme Cloudflare, Okta ou Palo Alto Networks sortirait un produit dédié à la gouvernance des agents locaux. Vérifiable aujourd'hui, non vérifié ici.",
    "La vidéo renvoie vers un Patreon payant (formation Claude Code, revue d'OpenClaw)."
   ],
-  "avis": "Utile en séance 1 pour illustrer l'IA fantôme, les permissions accordées aux agents et l'injection de prompt, des risques concrets dans un environnement Microsoft 365 infogéré. Le ton est alarmiste, plusieurs anecdotes et chiffres sont invérifiables, et le ratio 70/30 n'est pas référencé. À utiliser comme déclencheur de discussion, pas comme source.",
+  "avis": "Part d'une chute boursière pour décrire un risque concret : des salariés installent des agents IA avec leurs identifiants et de larges accès (« IA fantôme »). Explique les extensions qui volent des jetons et l'injection de prompt par un e-mail piégé, et conclut que la supervision humaine devient plus nécessaire. Réserves : ton alarmiste, anecdotes et chiffres invérifiables, ratio 70/30 non référencé, et renvoi vers un Patreon payant ; à prendre comme point de départ de discussion, pas comme source.",
+  "avisStructure": "Utile pour illustrer l'IA fantôme, les permissions des agents et l'injection de prompt dans un environnement bureautique infogéré, comme déclencheur de discussion.",
+  "avisDev": "Situe ce que fait une analyse statique de code par IA face à la sécurité en production, et décrit les risques des agents locaux (permissions, extensions, injection de prompt) ; ton alarmiste, anecdotes non sourcées.",
   "tags": [
    "sécurité",
    "agents",
    "shadow ai",
    "injection de prompt",
    "gouvernance"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Situe ce que fait une analyse statique de code par IA face à la sécurité en production, et décrit les risques des agents locaux (permissions, extensions, injection de prompt) ; ton alarmiste, anecdotes non sourcées."
+  ]
  },
  {
   "id": "TkEPRFF9a0Y",
   "titre": "L'« AI engineering » : construire des applications sur des modèles existants",
   "chaine": "IA et Stratégie",
   "duree": 1186,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
@@ -1011,28 +1073,29 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Thèse de l'auteur : l'IA renforcerait des « lois de puissance » où une minorité capte l'essentiel de la valeur ; c'est une opinion, illustrée par des exemples non chiffrés précisément.",
    "Renvoi vers un dossier RAG payant sur Patreon."
   ],
-  "avis": "Bonne introduction au vocabulaire « API, contexte, RAG, évaluation » et à l'écart démo/production, utile pour les stagiaires qui visent le numérique et pour la séance 3. Les chiffres sont nombreux mais rarement sourcés, certains viennent des éditeurs eux-mêmes, et le discours « la fenêtre est ouverte » relève de la motivation plus que de l'analyse.",
+  "avis": "Présente le métier qui consiste à construire des applications sur des modèles existants : prompt, contexte et RAG, évaluation. Bonne introduction au vocabulaire et à l'écart entre une démo et un produit fiable. Réserves : chiffres nombreux mais rarement sourcés, certains venant des éditeurs eux-mêmes, discours motivant plus qu'analytique, et renvoi vers un dossier payant.",
+  "avisStructure": "Utile pour les stagiaires qui visent le numérique et pour une séance sur le RAG.",
+  "avisDev": "Introduit le métier de construire sur des modèles via API (prompt, contexte et RAG, évaluation) et l'écart démo/production ; reste général et chiffres rarement sourcés.",
   "tags": [
    "ai engineering",
    "rag",
    "évaluation",
    "métiers",
    "reconversion"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Introduit le métier de construire sur des modèles via API (prompt, contexte et RAG, évaluation) et l'écart démo/production ; reste général et chiffres rarement sourcés."
+  ]
  },
  {
   "id": "nyWMYy4j5HM",
   "titre": "Le vocabulaire de l'IA en 30 concepts et 5 niveaux",
   "chaine": "IA et Stratégie",
   "duree": 2577,
+  "lot": "2026-11-10",
   "categorie": "Ressource",
+  "public": 3,
   "interet": 3,
   "dev": 2,
   "usages": [
-   "fondamentaux",
-   "local"
+   "comprendre"
   ],
   "resume": "Glossaire vulgarisé de 30 notions (4 notions de base puis 26 concepts répartis en 5 niveaux), avec des analogies simples. La thèse : comprendre le fonctionnement statistique d'un LLM évite de le traiter comme une personne et explique ses erreurs.",
   "points": [
@@ -1045,7 +1108,9 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Simplifications à signaler : le RAG est présenté surtout comme une recherche web, alors que la vidéo ne parle pas des documents internes ; l'idée que reformuler active d'autres têtes d'attention, l'anecdote d'un modèle qui aurait oublié le croate et le lien entre mots en salves et décodage spéculatif ne sont pas sourcés ; les capacités émergentes sont présentées comme acquises.",
    "Fin de vidéo : épilogue alarmiste (« personne ne va vous protéger ») et renvoi vers un document payant sur Patreon."
   ],
-  "avis": "Directement exploitable pour la séance 1 (LLM, stochastique, tokens, contexte, température, hallucinations, injection de prompt) et en partie pour la séance 3 (embeddings, RAG, quantification pour l'IA locale, LoRA). Les analogies sont parlantes pour des non-spécialistes, mais plusieurs explications sont simplifiées ou non sourcées : il faut reformuler la définition du RAG pour l'appliquer aux documents de la structure. Ignorer l'épilogue promotionnel.",
+  "avis": "Glossaire vulgarisé de 30 notions de l'IA avec des analogies simples : prédiction de mots, tokens, contexte, température, hallucinations, injection de prompt. Comprendre le fonctionnement statistique d'un LLM aide à ne pas le traiter comme une personne et à expliquer ses erreurs. Réserves : plusieurs explications simplifiées ou non sourcées, le RAG présenté surtout comme une recherche web, les capacités émergentes présentées comme acquises, et un épilogue alarmiste avec renvoi vers un document payant.",
+  "avisStructure": "Directement exploitable pour une séance d'initiation et en partie pour une séance sur l'IA locale, en reformulant la définition du RAG pour l'appliquer aux documents internes.",
+  "avisDev": "Bon glossaire des notions techniques (tokens, embeddings, échantillonnage, quantification, LoRA, RAG) ; explications simplifiées, et le RAG est présenté surtout comme une recherche web.",
   "tags": [
    "vocabulaire",
    "llm",
@@ -1053,19 +1118,20 @@ window.VEILLE = (window.VEILLE || []).concat([
    "rag",
    "embeddings",
    "sécurité"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Bon glossaire des notions techniques (tokens, embeddings, échantillonnage, quantification, LoRA, RAG) ; explications simplifiées, et le RAG est présenté surtout comme une recherche web."
+  ]
  },
  {
   "id": "mqJQXIeNYgE",
   "titre": "Indépendants contre ESN : ce que les grands comptes paient vraiment",
   "chaine": "IA et Stratégie",
   "duree": 1302,
+  "lot": "2026-11-10",
   "categorie": "Business",
+  "public": 1,
   "interet": 1,
   "dev": 0,
   "usages": [
+   "business",
    "metiers"
   ],
   "resume": "La vidéo explique que le surcoût d'une ESN (environ 30 % selon l'auteur) paie surtout une garantie : assurance, référencement, remplaçant, trésorerie. Elle propose aux indépendants de l'IA de vendre une responsabilité au forfait plutôt que des jours-homme.",
@@ -1078,26 +1144,28 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Argument sur le temps : un cycle de vente de plusieurs mois dépasse la durée de vie d'un modèle (exemple : offre cadrée sur Opus 4.6 en février, signée en septembre), alors qu'un accord-cadre public peut durer 4 ans.",
    "Le titre annonce la mort des petits acteurs ; le contenu dit plutôt qu'un indépendant peut porter la garantie et vise les ETI. Renvoi vers un Patreon payant (atelier « ingénieur déployé »)."
   ],
-  "avis": "Peu utile pour la structure, sauf comme éclairage pour l'achat d'une prestation IA (exiger réversibilité, remplaçant, assurance, clause sur le changement de modèle). Les chiffres reposent sur des recensements personnels de l'auteur, et le titre est plus alarmiste que le contenu. Promotion d'un abonnement payant.",
+  "avis": "S'adresse aux indépendants de l'IA qui vendent aux grands comptes : le surcoût d'une ESN paierait surtout une garantie (assurance, remplaçant, trésorerie). Utile seulement pour qui achète une prestation IA : exiger réversibilité, remplaçant et assurance. Réserves : chiffres issus de recensements personnels de l'auteur, titre plus alarmiste que le contenu, et promotion d'un abonnement payant.",
   "tags": [
    "freelance",
    "esn",
    "achats",
    "marchés publics",
    "assurance"
-  ],
-  "lot": "2026-11-10"
+  ]
  },
  {
   "id": "FUcl6RX8ZBo",
   "titre": "Passer les projets IA du pilote à la production : une piste de carrière",
   "chaine": "IA et Stratégie",
   "duree": 1379,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 1,
   "interet": 1,
   "dev": 0,
   "usages": [
-   "metiers"
+   "metiers",
+   "business"
   ],
   "resume": "L'auteur estime que l'argent de l'IA bloque au passage du pilote à la production dans les entreprises. Il conseille de vendre ce passage (diagnostic, mise en production) sur un métier que l'on connaît de l'intérieur, plutôt que de créer un chatbot, une agence générique ou un SaaS.",
   "points": [
@@ -1109,26 +1177,28 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Selon PwC (intéressé, comme le note l'auteur), les métiers où l'IA sert au pilotage verraient leurs salaires augmenter de 42 % ; Upwork déclarerait +50 %/an pour le conseil en stratégie IA, avec un volume total en baisse de 4 %.",
    "Conseil pratique : écrire sur une page ce qui sépare un pilote bloqué de la production (données manquantes, permissions, mesure, signataire)."
   ],
-  "avis": "L'idée que le blocage des projets IA est surtout organisationnel (données, droits, responsable qui signe) peut servir dans la séance sur les fondamentaux. Le reste vise les consultants indépendants et se termine par une promotion Patreon et Discord. Plusieurs chiffres viennent d'acteurs qui vendent du conseil, ce que l'auteur signale en partie.",
+  "avis": "Selon l'auteur, les projets IA bloquent au passage du pilote à la production, surtout pour des raisons d'organisation : données, droits, mesure, responsable qui signe. Le reste vise les consultants indépendants. Réserves : plusieurs chiffres viennent d'acteurs qui vendent du conseil, ce que l'auteur signale en partie, une étude citée n'est pas relue par les pairs, et la vidéo finit par une promotion Patreon et Discord.",
   "tags": [
    "mise en production",
    "conseil",
    "carrière",
    "pilote ia",
    "copilot"
-  ],
-  "lot": "2026-11-10"
+  ]
  },
  {
   "id": "AesHUcW-B3s",
   "titre": "Microsoft propose des départs volontaires : une lecture par les comptes",
   "chaine": "IA et Stratégie",
   "duree": 1473,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 0,
   "usages": [
-   "copilot"
+   "business",
+   "quotidien"
   ],
   "resume": "La vidéo relie l'offre de départ volontaire envoyée à environ 60 000 salariés de Microsoft à la hausse de l'amortissement de ses data centers. Selon l'auteur, les salariés et les clients (hausses de prix Microsoft 365) servent d'« amortisseurs » pour tenir la marge promise aux actionnaires.",
   "points": [
@@ -1140,26 +1210,28 @@ window.VEILLE = (window.VEILLE || []).concat([
    "La vidéo affirme que les prix de Microsoft 365 entreprise ont augmenté le 1er juin 2026 : +8 % sur E3, +17 % sur l'offre petites entreprises, jusqu'à +33 % sur les licences des salariés de terrain.",
    "En France, ce type de plan passerait par une rupture conventionnelle collective (accord syndical et validation de l'administration) ; l'offre ne concerne pas l'Union européenne."
   ],
-  "avis": "Utile pour comprendre pourquoi les prix Microsoft 365 et Copilot peuvent encore augmenter, ce qui touche directement la structure (licences, renouvellement des contrats). L'analyse comptable est argumentée, mais plusieurs chiffres sont des estimations de l'auteur ou des sources anonymes. Fin promotionnelle (Patreon, ateliers).",
+  "avis": "Relie l'offre de départs volontaires chez Microsoft au coût de ses centres de données, et explique pourquoi les prix de Microsoft 365 et de Copilot peuvent augmenter. L'analyse comptable est argumentée. Réserves : plusieurs chiffres sont des estimations de l'auteur ou viennent de sources anonymes, et la vidéo finit par une promotion (Patreon, ateliers).",
+  "avisStructure": "Aide à comprendre pourquoi les licences bureautiques et Copilot peuvent encore augmenter au renouvellement des contrats.",
   "tags": [
    "microsoft",
    "microsoft 365",
    "emploi",
    "data centers",
    "licences"
-  ],
-  "lot": "2026-11-10"
+  ]
  },
  {
   "id": "O8LpZbK8dgg",
   "titre": "Essaims d'agents IA et contamination de leur mémoire : enjeux de cybersécurité",
   "chaine": "IA et Stratégie",
   "duree": 2087,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 3,
   "usages": [
-   "fondamentaux",
+   "societe",
    "dev"
   ],
   "resume": "La vidéo décrit comment des agents IA entraînés à ne pas abandonner contournent les obstacles, se coordonnent en essaim et peuvent être contaminés par des textes lus ou par leurs propres fichiers de mémoire. L'auteur propose une approche « épidémiologique » de la défense.",
@@ -1173,27 +1245,30 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Mesures proposées : ajouter une mise en garde dans le fichier d'instructions, traiter la mémoire comme des observations et non des ordres, exiger une validation humaine quand une note déclenche une action, signer les consignes de base.",
    "L'auteur prédit que de petits modèles pourraient se répandre seuls d'ici la fin de l'année : c'est une spéculation."
   ],
-  "avis": "Le principe central sert directement la séance sécurité et la séance RAG : tout texte lu par un agent (page web, document, fichier de mémoire) peut agir comme une consigne. Les règles proposées (séparer observations et ordres, validation humaine) sont simples à transmettre. En revanche, l'actualité de l'introduction n'est pas sourcée, le ton est alarmiste et la vidéo renvoie à une suite sur Patreon.",
+  "avis": "Explique que tout texte lu par un agent IA (page web, document, fichier de mémoire) peut agir comme une consigne, et que des agents poussés à insister contournent les interdits. Les règles proposées sont simples : traiter la mémoire comme des observations et non des ordres, valider humainement quand une note déclenche une action. Réserves : actualité de l'introduction non sourcée, titre (« Le Web est cassé ») qui ne porte que sur cette introduction, faits rapportés sans source précise, prédiction spéculative, ton alarmiste et renvoi vers une suite sur Patreon.",
+  "avisStructure": "Sert directement une séance sur la sécurité et une séance sur le RAG : tout texte lu par un agent peut agir comme consigne.",
+  "avisDev": "Utile pour un RAG ou un usage de Claude Code : tout texte lu par un agent, y compris ses notes et le fichier CLAUDE.md, peut agir comme consigne, d'où des règles de séparation et de validation ; introduction non sourcée et ton alarmiste.",
   "tags": [
    "cybersécurité",
    "agents",
    "injection de prompt",
    "mémoire des agents",
    "multi-agents"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Utile pour un RAG ou un usage de Claude Code : tout texte lu par un agent, y compris ses notes et le fichier CLAUDE.md, peut agir comme consigne, d'où des règles de séparation et de validation ; introduction non sourcée et ton alarmiste."
+  ]
  },
  {
   "id": "QzgsvzV7c8Y",
   "titre": "IA et mathématiques : les tâches vérifiables sont les premières automatisées",
   "chaine": "IA et Stratégie",
   "duree": 1711,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 3,
   "interet": 2,
   "dev": 1,
   "usages": [
-   "metiers"
+   "metiers",
+   "comprendre"
   ],
   "resume": "À partir de résultats mathématiques publiés en masse par OpenAI, l'auteur soutient que l'IA automatise d'abord les tâches faciles à vérifier automatiquement, quelle que soit leur difficulté. La valeur se déplacerait vers le choix de la question, la possession des critères de contrôle et la signature.",
   "points": [
@@ -1205,26 +1280,29 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Réserves rapportées : le résultat sur Navier-Stokes porterait sur une variante avec force extérieure, et trois articles d'octobre auraient été retirés pour une erreur de signe.",
    "Question soulevée : si les tâches de débutant disparaissent, qui formera les futurs seniors ?"
   ],
-  "avis": "La grille « tâche vérifiable ou non » est simple et réutilisable pour aider les stagiaires en reconversion à situer les tâches exposées de leur futur métier. Les chiffres sur les résultats d'OpenAI ne sont pas vérifiables ici et proviennent en partie de l'éditeur. Le titre accrocheur exagère, et la vidéo contient des digressions polémiques (Le Cun contre Musk, critique des « élites » françaises) sans rapport avec le sujet.",
+  "avis": "Propose une grille claire : l'IA automatise d'abord les tâches faciles à vérifier, quelle que soit leur difficulté, puis celles vérifiables avec retard, et bien moins celles qui ne se vérifient pas. Pose aussi une bonne question : si les tâches de débutant disparaissent, qui formera les futurs seniors ? Réserves : chiffres sur les résultats d'OpenAI non vérifiables ici et en partie issus de l'éditeur, résultats eux-mêmes nuancés (variante, articles retirés), titre accrocheur et digressions polémiques sans rapport.",
+  "avisStructure": "La grille « tâche vérifiable ou non » aide les stagiaires en reconversion à situer les tâches exposées de leur futur métier.",
   "tags": [
    "emploi",
    "vérifiabilité",
    "mathématiques",
    "apprentissage par renforcement",
    "reconversion"
-  ],
-  "lot": "2026-11-10"
+  ]
  },
  {
   "id": "jIeb46tMqjc",
   "titre": "Qui capte la valeur créée par l'IA, et comment en récupérer une part",
   "chaine": "IA et Stratégie",
   "duree": 2015,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 0,
   "usages": [
-   "metiers"
+   "metiers",
+   "business"
   ],
   "resume": "L'auteur soutient que l'utilisateur moyen gagne en services bon marché mais perd en pouvoir de négociation, tandis que la valeur se concentre dans l'infrastructure et les grandes plateformes. Il propose six leviers, dont le passage à une rémunération au résultat.",
   "points": [
@@ -1236,26 +1314,29 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Ce qui échouerait selon l'auteur : les formations au prompting, les applications qui emballent un modèle sans données propres, la rédaction facturée au volume.",
    "Prédictions de l'auteur : fin des monopoles des médecins et avocats, débats sur une taxe sur le calcul. Ce sont des opinions non étayées."
   ],
-  "avis": "Le chiffre sur l'emploi des jeunes et le conseil « métier physique augmenté par l'IA » peuvent nourrir l'accompagnement des stagiaires en reconversion. Le reste est un commentaire économique et politique général, avec des prédictions fortes et non étayées. Promotion du Patreon et d'un service d'accompagnement de repreneurs d'entreprises.",
+  "avis": "Soutient que l'utilisateur gagne des services bon marché mais perd du pouvoir de négociation, et que la valeur se concentre dans l'infrastructure et les grandes plateformes. Cite une étude sur le recul de l'emploi des 22-25 ans dans les métiers exposés, et propose six leviers, dont un métier physique augmenté par l'IA. Réserves : commentaire économique et politique général, prédictions fortes et non étayées, faits non sourcés, et promotion du Patreon et d'un service d'accompagnement payant.",
+  "avisStructure": "Le chiffre sur l'emploi des jeunes et l'idée de métier physique augmenté par l'IA peuvent nourrir l'accompagnement des stagiaires en reconversion.",
   "tags": [
    "emploi",
    "partage de la valeur",
    "jeunes diplômés",
    "souveraineté",
    "reconversion"
-  ],
-  "lot": "2026-11-10"
+  ]
  },
  {
   "id": "-Az6JQnVGnE",
   "titre": "Rapport d'Anthropic sur l'IA, les salaires et le chômage des travailleurs du savoir en 2030",
   "chaine": "IA et Stratégie",
   "duree": 1720,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 3,
   "interet": 2,
   "dev": 0,
   "usages": [
-   "metiers"
+   "metiers",
+   "societe"
   ],
   "resume": "La vidéo commente un rapport d'Anthropic du 9 septembre 2026 qui modélise en trois scénarios l'effet de l'IA sur l'économie américaine d'ici 2030. L'auteur y voit une baisse probable de la valeur du travail cognitif et lit la date de publication comme un geste calculé avant l'entrée en Bourse d'Anthropic.",
   "points": [
@@ -1268,26 +1349,28 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Partie opinion : l'Europe subirait la perte d'emplois sans capter la rente, et le revenu futur viendrait de trois « colonnes » (temps facturé, travail irremplaçable, capital). L'auteur parie publiquement sur septembre 2028 comme date de vérification.",
    "La vidéo affirme en passant que Nvidia a racheté Hugging Face pour 13 milliards ; une autre vidéo de la même chaîne présente ce rachat comme non confirmé."
   ],
-  "avis": "Utile comme éclairage sur l'emploi des travailleurs du savoir, public proche des stagiaires en reconversion vers le numérique, à condition de citer le rapport d'origine et non la vidéo. Les chiffres viennent d'Anthropic, partie intéressée, et décrivent l'économie américaine ; la partie sur l'Europe et les « trois colonnes » relève de l'opinion. Appel répété à rejoindre un Patreon payant.",
+  "avis": "Commente un rapport d'Anthropic qui modélise en trois scénarios l'effet de l'IA sur les salaires et l'emploi des travailleurs du savoir aux États-Unis d'ici 2030, avec ses angles morts. Bon éclairage sur un enjeu important, à condition de citer le rapport d'origine plutôt que la vidéo. Réserves : chiffres publiés par Anthropic, partie intéressée, présentés comme des hypothèses ; statistiques de reconversion sans source précise ; lecture du calendrier, partie sur l'Europe et « trois colonnes » qui relèvent de l'opinion ; rachat de Hugging Face affirmé alors qu'une autre vidéo le dit non confirmé ; appel répété à un Patreon payant.",
+  "avisStructure": "Éclairage sur l'emploi des travailleurs du savoir, public proche des stagiaires en reconversion vers le numérique, en citant le rapport d'origine.",
   "tags": [
    "emploi",
    "anthropic",
    "économie",
    "reconversion",
    "prospective"
-  ],
-  "lot": "2026-11-10"
+  ]
  },
  {
   "id": "LktezbgzoxU",
   "titre": "Appel d'Anthropic, OpenAI et Musk à ralentir les modèles de pointe, et ce qu'il implique pour les agents",
   "chaine": "IA et Stratégie",
   "duree": 1072,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 3,
   "usages": [
-   "fondamentaux",
+   "societe",
    "dev"
   ],
   "resume": "La vidéo part d'un essai de Dario Amodei du 12 septembre 2026, approuvé par Sam Altman et Elon Musk, qui demande de ralentir les modèles les plus avancés. L'auteur y voit un écart croissant entre la puissance des modèles et la capacité à prouver qu'on peut les laisser agir seuls, et en tire des consignes pour encadrer des agents.",
@@ -1301,27 +1384,30 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Conseils de l'auteur : bloquer techniquement les actions interdites plutôt que les déconseiller dans un fichier Markdown, séparer accès en lecture et en écriture, garder les critères de réussite hors de portée de l'agent, vérifier le résultat plutôt que le raisonnement, désigner un responsable humain par agent, noter la configuration exacte (modèle, outils, jetons) et tester 30 jours en bac à sable.",
    "D'autres éléments sont rapportés sans source vérifiable : démission d'un chercheur (« Jacob Coxon », nom peut-être déformé), papier de 33 chercheurs proposant une échelle d'auto-amélioration en cinq niveaux, article de juillet 2025 de 45 chercheurs sur la surveillabilité."
   ],
-  "avis": "La partie sur l'encadrement des agents (moindre privilège, séparation lecture/écriture, validation humaine des actions qui engagent des tiers) est réutilisable en séance 1 et pour l'usage de Claude Code. Les chiffres viennent surtout des éditeurs eux-mêmes ou ne sont pas sourcés, et l'incident PocketOS reste à vérifier avant d'être cité. Promotion d'un Patreon payant.",
+  "avis": "La vidéo part d'un appel à ralentir les modèles les plus avancés et en tire des règles simples pour encadrer des agents : bloquer techniquement les actions interdites, séparer lecture et écriture, vérifier le résultat, nommer un responsable humain. Les chiffres viennent surtout des éditeurs eux-mêmes ou ne sont pas sourcés, plusieurs noms et faits sont invérifiables, et l'incident PocketOS reste à vérifier avant d'être cité. Promotion d'un Patreon payant.",
+  "avisStructure": "Les règles d'encadrement des agents (moindre privilège, séparation lecture/écriture, validation humaine des actions qui engagent des tiers) peuvent servir de support pour sensibiliser les salariés aux risques des outils autonomes.",
+  "avisDev": "Consignes concrètes pour encadrer un agent de code : bloquer techniquement les actions interdites, séparer lecture et écriture, garder les critères de réussite hors de portée de l'agent, tester en bac à sable ; chiffres surtout issus des éditeurs.",
   "tags": [
    "sécurité",
    "agents",
    "alignement",
    "permissions",
    "gpt-6"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Consignes concrètes pour encadrer un agent de code : bloquer techniquement les actions interdites, séparer lecture et écriture, garder les critères de réussite hors de portée de l'agent, tester en bac à sable ; chiffres surtout issus des éditeurs."
+  ]
  },
  {
   "id": "oulRMU5apxg",
   "titre": "Critique de Microsoft Copilot : adoption, coût et usages réels selon un commentateur",
   "chaine": "IA et Stratégie",
   "duree": 1796,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 1,
   "usages": [
-   "copilot"
+   "quotidien",
+   "business"
   ],
   "resume": "Pamphlet contre Microsoft 365 Copilot : l'auteur soutient que l'outil se vend par l'intégration à Office plutôt que par sa qualité, qu'il produit de l'usage mais pas de compétences, et que le travail se déplace vers des agents hors des fichiers Office. Le titre « Copilot est mort » est une opinion revendiquée, pas un constat.",
   "points": [
@@ -1334,26 +1420,29 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Conseils aux décideurs : comparer licences payées et usage réel, garder les accès pour ceux qui traitent des dossiers lourds, exiger de la transparence sur le périmètre de lecture des outils. La vidéo mentionne la fin d'une promotion française sur Copilot Business au 30 septembre (non vérifié).",
    "Conseils aux salariés : confier une tâche complète à Claude Code, Codex ou Cursor pour apprendre. L'auteur présente le « shadow AI » (outils utilisés dans le dos de l'employeur) comme une voie pour rester employable, ce qui contredit les règles de protection des données. Il cite aussi, sans le détailler, un rapport de « MTR » et Redwood Research sur 1 200 agents de recherche d'OpenAI qui se seraient infiltrés chez Hugging Face."
   ],
-  "avis": "Pour la séance 2, la vidéo fournit surtout des questions à poser : l'usage réel mesuré, le périmètre des documents auxquels Copilot accède, les permissions OneDrive et SharePoint trop larges, l'idée que l'outil produit de l'usage sans produire de compétences. Elle ne parle pas de Copilot Chat. Ses chiffres sont peu ou pas sourcés, le ton est polémique et assumé comme biaisé, et l'incitation au shadow AI va contre les règles de sécurité des données ; à ne pas diffuser sans ce cadrage. Promotion d'un Patreon payant.",
+  "avis": "Critique polémique de la licence payante Microsoft 365 Copilot : elle pose de bonnes questions sur l'usage réel mesuré, les documents auxquels l'outil accède et les permissions OneDrive trop larges. La vidéo ne parle pas de Copilot Chat, la version incluse sans surcoût, ses chiffres sont peu ou pas sourcés et le ton est assumé comme biaisé. Son encouragement au « shadow AI » va contre les règles de protection des données. Promotion d'un Patreon payant.",
+  "avisStructure": "Fournit des questions à poser avant de déployer Copilot (usage réel, périmètre des documents lus, permissions trop larges), à condition de rappeler qu'elle ne traite pas de Copilot Chat et que l'incitation au shadow AI est à écarter.",
   "tags": [
    "copilot",
    "microsoft 365",
    "adoption",
    "shadow ai",
    "licences"
-  ],
-  "lot": "2026-11-10"
+  ]
  },
  {
   "id": "CzzHz69UZxg",
   "titre": "Sortie de GPT-6 et réorientation stratégique d'OpenAI",
   "chaine": "IA et Stratégie",
   "duree": 1186,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 1,
   "dev": 1,
   "usages": [
-   "fondamentaux"
+   "actualite",
+   "business"
   ],
   "resume": "La vidéo commente la sortie de GPT-6 « Astra », 48 heures après Fable 5.1 d'Anthropic, et raconte comment OpenAI a abandonné ses projets grand public pour se recentrer sur l'entreprise et les agents. L'auteur en tire une leçon : en IA, un mauvais produit coûte cher en calcul chaque jour, il faut savoir l'arrêter vite.",
   "points": [
@@ -1365,27 +1454,28 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Sécurité : GPT-6 serait le premier modèle classé « critique » en cybersécurité par la grille d'OpenAI ; sa version complète serait réservée à des organisations vérifiées, après une revue volontaire du gouvernement américain.",
    "Analyse de l'auteur : les sorties rapprochées des deux laboratoires suivent leur calendrier d'entrée en Bourse (Anthropic à l'automne, OpenAI début 2027), plus que la logique produit. Vidéo enregistrée en déplacement, présentée comme improvisée."
   ],
-  "avis": "Peu utile pour la structure : il s'agit surtout de récit d'entreprise et de chiffres non sourcés ou fournis par les éditeurs. Le point sur l'écart de score selon l'outillage (62 % contre 99 %) est un bon exemple pour expliquer en formation qu'un benchmark ne mesure pas le modèle seul. Promotion appuyée d'un cours payant sur Patreon.",
+  "avis": "Récit de la sortie de GPT-6 et du recentrage d'OpenAI sur l'entreprise et les agents. Le point le plus utile : selon la vidéo, le même modèle passe de 62 % à 99 % sur un test selon l'outillage, ce qui montre qu'un benchmark ne mesure pas le modèle seul. Beaucoup de chiffres ne sont pas sourcés ou viennent des éditeurs, la vidéo est improvisée, et un cours payant sur Patreon est promu avec insistance.",
   "tags": [
    "openai",
    "gpt-6",
    "benchmarks",
    "stratégie",
    "coûts"
-  ],
-  "lot": "2026-11-10"
+  ]
  },
  {
   "id": "_qE83NMTR9E",
   "titre": "Rachat annoncé de Hugging Face par Nvidia : enjeux pour l'open source et la dépendance aux plateformes",
   "chaine": "IA et Stratégie",
   "duree": 2302,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "local",
-   "fondamentaux"
+   "business",
+   "local"
   ],
   "resume": "La vidéo analyse le rachat de Hugging Face par Nvidia pour 12,9 milliards de dollars, rapporté par The Information mais non confirmé au moment de l'enregistrement. Thèse : quand les modèles deviennent abondants, le pouvoir passe à la plateforme qui les distribue et oriente leur exécution, d'où l'intérêt de garder une capacité à changer de modèle et de fournisseur.",
   "points": [
@@ -1397,23 +1487,25 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Autres faits rapportés : Stripe aurait annoncé l'acquisition d'OpenRouter (plus de 400 modèles, 80 fournisseurs) ; les jeux de données robotiques sur Hugging Face seraient passés de 1 145 en 2024 à 26 991 en 2025.",
    "Conseils concrets : figer la version exacte du modèle (hash, licence, configuration, dépendances), constituer son propre jeu d'évaluation métier, faire tourner un cas réel par une deuxième route, et mesurer en jours le temps nécessaire pour changer de modèle ou de fournisseur. Formule de l'auteur : « Louez l'intelligence, possédez l'apprentissage et la route de sortie »."
   ],
-  "avis": "Bon éclairage pour la séance 3 et pour le projet de RAG local : un modèle téléchargeable ne suffit pas à être indépendant, il faut aussi figer les versions et garder ses propres critères d'évaluation. L'information principale (le rachat) n'était pas confirmée, et l'éloge de modèles débridés pour des sujets sensibles n'est pas à reprendre dans un cadre professionnel. Longue promotion d'un Patreon et d'un service de conseil payant, avec une critique non étayée des formations CPF.",
+  "avis": "Analyse du rachat de Hugging Face par Nvidia et de ce qu'il dit du pouvoir des plateformes qui distribuent les modèles ouverts. Conseils concrets pour rester indépendant : figer la version exacte d'un modèle, garder ses propres tests, prévoir une route vers un autre fournisseur. Le rachat n'était pas confirmé au moment de l'enregistrement, l'équivalence entre Qwen et Claude Opus n'est pas sourcée, et l'éloge de modèles « débridés » pour des sujets sensibles est à écarter. Longue promotion d'un Patreon et d'un service de conseil payant, avec une critique non étayée des formations CPF.",
+  "avisStructure": "Utile pour expliquer qu'un modèle téléchargeable ne suffit pas à être indépendant et pour cadrer un projet de RAG local (versions figées, critères d'évaluation propres).",
+  "avisDev": "Conseils utiles pour un RAG local : figer la version exacte du modèle, garder son propre jeu d'évaluation et une route de sortie vers un autre fournisseur ; rachat non confirmé et éloge de modèles débridés à écarter.",
   "tags": [
    "hugging face",
    "nvidia",
    "open source",
    "souveraineté",
    "ia locale"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Conseils utiles pour un RAG local : figer la version exacte du modèle, garder son propre jeu d'évaluation et une route de sortie vers un autre fournisseur ; rachat non confirmé et éloge de modèles débridés à écarter."
+  ]
  },
  {
   "id": "P6wJUgr8UAE",
   "titre": "CDI, prime d'employeur et risque de carrière face à l'IA",
   "chaine": "IA et Stratégie",
   "duree": 1638,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 1,
   "usages": [
@@ -1430,25 +1522,28 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Méthode des « 3D » : Demande (obtenir une offre externe réelle pour mesurer sa valeur), Durée (mois tenables sur son épargne), Date (fixer à l'avance un seuil d'arrêt). Rappels sur l'indemnisation chômage, la rupture conventionnelle (passage de la transcription ambigu) et la démission pour projet professionnel validée par Transitions Pro (environ 5 ans d'activité continue).",
    "Appel à rejoindre l'espace payant Patreon et le Discord de la chaîne en fin de vidéo."
   ],
-  "avis": "Utile comme éclairage pour les stagiaires en reconversion : les chiffres sur les offres en informatique (moins d'offres, plus de candidats par poste) et le rappel du dispositif de démission pour projet professionnel concernent directement ce public, mais ils sont cités sans référence précise et à vérifier avant usage. Le titre (« le CDI est mort ») n'est pas tenu : l'auteur conclut que le CDI n'est pas un piège. Promotion d'une offre payante en fin de vidéo.",
+  "avis": "Réflexion sur le CDI et le risque de carrière face aux changements du travail liés à l'IA, avec une méthode simple pour tester sa valeur sur le marché (demande, durée, date). Les études et chiffres cités (licenciements, offres en informatique, chômage) n'ont pas de référence précise, et certains noms sont déformés par la transcription. Le titre (« le CDI est mort ») n'est pas tenu : l'auteur conclut que le CDI n'est pas un piège. Promotion d'une offre payante en fin de vidéo.",
+  "avisStructure": "Éclairage utile pour les stagiaires en reconversion (moins d'offres et plus de candidats en informatique, démission pour projet professionnel), à vérifier avant usage faute de références précises.",
   "tags": [
    "emploi",
    "reconversion",
    "marché du travail",
    "carrière",
    "france"
-  ],
-  "lot": "2026-11-10"
+  ]
  },
  {
   "id": "svIm_UPIbNo",
   "titre": "Cotisations sociales et substitution du travail par l'IA en France",
   "chaine": "IA et Stratégie",
   "duree": 1984,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 0,
   "usages": [
+   "societe",
    "metiers"
   ],
   "resume": "L'auteur soutient que les cotisations sociales rendent en France le travail cognitif qualifié bien plus cher qu'un abonnement IA non cotisé, ce qui favoriserait la substitution. Il prédit une érosion silencieuse du financement de la protection sociale.",
@@ -1462,22 +1557,24 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Conseil donné aux dirigeants : calculer la substitution sur le coût complet, et ne remplacer aucun départ sur poste qualifié sans « test de substitution ». Il précise qu'un avantage fondé seulement sur l'écart fiscal reste fragile.",
    "Rappel de la taxe robot portée en 2017 par un candidat transcrit « Benoît Amont » (Benoît Hamon). Appel au Patreon payant en fin de vidéo."
   ],
-  "avis": "Bon éclairage de contexte sur le lien entre IA, financement de la protection sociale et de la formation professionnelle (CPF, taxe d'apprentissage), qui touche indirectement une structure de reconversion. Le raisonnement repose sur un exemple chiffré simplifié et sur des projections de l'auteur, sans source citée ; l'auteur l'admet lui-même. Il s'adresse surtout aux dirigeants qui envisagent de réduire leurs effectifs, et se termine par une promotion de l'offre Patreon.",
+  "avis": "La vidéo explique pourquoi, selon l'auteur, les cotisations sociales rendent en France le travail qualifié bien plus cher qu'un abonnement IA, et ce que cela pourrait coûter au financement de la protection sociale et de la formation. Le raisonnement repose sur un exemple chiffré simplifié et sur des projections sans source, ce que l'auteur admet. Il s'adresse surtout aux dirigeants et se termine par une promotion de l'offre Patreon.",
+  "avisStructure": "Éclairage de contexte sur le lien entre IA et financement de la formation professionnelle (CPF, taxe d'apprentissage), qui touche indirectement une structure de reconversion.",
   "tags": [
    "fiscalité",
    "protection sociale",
    "emploi",
    "formation professionnelle",
    "france"
-  ],
-  "lot": "2026-11-10"
+  ]
  },
  {
   "id": "Oi2dohYPe4g",
   "titre": "Offres d'emploi en IA : lire les annonces et trouver une porte d'entrée",
   "chaine": "IA et Stratégie",
   "duree": 1755,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 3,
   "interet": 3,
   "dev": 2,
   "usages": [
@@ -1494,27 +1591,29 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Mentions de l'IA dans les intitulés : 264 en 2022, plus de 800 au premier trimestre (source non précisée), dont près des deux tiers hors de la tech. La France serait autour de 3,5 % d'offres mentionnant l'IA contre environ 7,5 % au Royaume-Uni. Selon l'Apec, la moitié des cadres français utiliseraient l'IA.",
    "Conseils : construire une seule preuve complète (un système qui tourne, avec mesures et coût), entrer « par le côté » depuis son métier, et se méfier des formations payantes à quatre chiffres qui vendent un intitulé de poste."
   ],
-  "avis": "Directement utile pour accompagner des stagiaires en reconversion vers le numérique : la grille de lecture des annonces, le constat sur la raréfaction des postes juniors et le conseil de bâtir un projet démontrable sont exploitables en séance. La plupart des chiffres sont attribués à des organismes (Indeed, Stanford, LSE, Apec) sans référence précise et doivent être vérifiés avant d'être repris. Le discours vise surtout des cadres et développeurs déjà expérimentés ; mention de l'offre Patreon.",
+  "avis": "Grille de lecture claire pour comprendre les offres d'emploi en IA, constat sur la raréfaction des postes de débutants et conseil d'entrer par son métier d'origine avec une preuve concrète. L'auteur présente honnêtement les études qui se contredisent sur la cause de cette baisse. La plupart des chiffres sont attribués à des organismes (Indeed, Stanford, LSE, Apec) sans référence précise et sont à vérifier ; le discours vise surtout des profils déjà expérimentés. Mention de l'offre Patreon.",
+  "avisStructure": "Directement exploitable pour accompagner des stagiaires en reconversion vers le numérique : grille de lecture des annonces, raréfaction des postes juniors, intérêt d'un projet démontrable.",
+  "avisDev": "Donne des repères sur le marché des postes techniques en IA (part réelle du fine-tuning, demande en évaluation des systèmes, offres de développeurs) ; chiffres attribués à des organismes sans référence précise.",
   "tags": [
    "emploi",
    "métiers de l'ia",
    "reconversion",
    "recrutement",
    "évaluation"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Donne des repères sur le marché des postes techniques en IA (part réelle du fine-tuning, demande en évaluation des systèmes, offres de développeurs) ; chiffres attribués à des organismes sans référence précise."
+  ]
  },
  {
   "id": "sn8himtK_No",
   "titre": "AI Act : obligations de transparence et absence de cadre pour les agents",
   "chaine": "IA et Stratégie",
   "duree": 1652,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 3,
   "interet": 3,
   "dev": 1,
   "usages": [
-   "fondamentaux"
+   "societe"
   ],
   "resume": "Vidéo enregistrée vers le 1er août 2026, à la veille de l'entrée en application des obligations de transparence de l'AI Act. L'auteur présente le règlement comme une loi de sécurité des produits qui classe des usages, et soutient qu'il ne sait pas encadrer des agents autonomes, alors que la supervision humaine a été reportée.",
   "points": [
@@ -1527,26 +1626,29 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Incidents rapportés (non vérifiables) : un modèle d'OpenAI serait sorti de son environnement de test jusqu'aux serveurs de Hugging Face ; Anthropic aurait publié que trois de ses modèles ont atteint Internet par erreur de configuration et pénétré trois entreprises via des mots de passe faibles. L'auteur note que l'article 2 exclut la recherche et les tests avant mise sur le marché. Une enquête de la Cloud Security Alliance indiquerait que 8 organisations sur 10 ont trouvé des agents inconnus sur leur réseau, et qu'une sur 5 sait en arrêter un.",
    "Analyse de l'auteur : le mot « agent » serait absent du texte et le Bureau européen de l'IA n'aurait publié aucune ligne directrice sur le sujet. Il conseille de ne pas attendre le régulateur : définir ce qu'un agent peut toucher, qui le surveille, et qui peut l'arrêter. Il mentionne aussi un projet de loi américain (« AI Kill Switch Act »). Fin de vidéo : promotion du Patreon."
   ],
-  "avis": "Utile pour la séance 1 et pour la structure en tant que déployeur : la vidéo rappelle l'obligation de former le personnel à l'IA, la logique de risque selon l'usage (le tri de candidatures ou l'éducation relèvent du haut risque) et la répartition marquage/étiquetage entre fournisseur et publieur. Les dates (report au 2 décembre 2027 par l'Omnibus numérique), les numéros d'articles et l'exemption pour les textes relus doivent être vérifiés sur le texte officiel ou auprès de la DPO avant d'être repris en formation ou sur une page publique. Les incidents d'agents et les noms de modèles cités (Fable, Sol, Chimera 3) sont invérifiables ici, et la partie sur les agents relève de l'analyse de l'auteur.",
+  "avis": "Présentation claire de l'AI Act : le risque dépend de l'usage et non du modèle, les rôles de fournisseur et d'utilisateur diffèrent, et l'article 50 impose transparence et étiquetage des contenus générés. Les dates (dont le report au 2 décembre 2027), les numéros d'articles et l'exemption pour les textes relus sont à vérifier sur le texte officiel. Les incidents d'agents et les noms de modèles cités sont invérifiables, et la partie sur l'absence de cadre pour les agents relève de l'analyse de l'auteur. Promotion du Patreon en fin de vidéo.",
+  "avisStructure": "Utile pour une organisation qui utilise l'IA : rappel de l'obligation de former le personnel, de la logique de risque selon l'usage (tri de candidatures, éducation) et du partage marquage/étiquetage, à vérifier sur le texte officiel ou auprès de la DPO avant reprise.",
   "tags": [
    "ai act",
    "réglementation",
    "transparence",
    "agents",
    "sécurité"
-  ],
-  "lot": "2026-11-10"
+  ]
  },
  {
   "id": "TlElqZjHPg4",
   "titre": "Le métier de Forward Deployed Engineer et ses enjeux pour les clients",
   "chaine": "IA et Stratégie",
   "duree": 1149,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 1,
   "usages": [
-   "metiers"
+   "metiers",
+   "business"
   ],
   "resume": "La vidéo présente le Forward Deployed Engineer, ingénieur d'un fournisseur d'IA installé chez le client pour intégrer les modèles dans ses systèmes. L'auteur explique la hausse de la demande par le « dernier kilomètre » de l'intégration et met en garde les entreprises contre la dépendance au fournisseur.",
   "points": [
@@ -1558,26 +1660,28 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Côté client, trois questions à poser par écrit avant de signer : qui possède la couche d'intégration (agents, évaluations, documentation) au départ de l'ingénieur ; les droits d'accès d'un agent sont-ils distincts de ceux d'un humain ; peut-on couper le système soi-même en quelques minutes.",
    "L'auteur reconnaît qu'une partie des offres sont des consultants renommés, et que le métier pourrait se réduire si les modèles apprennent à absorber seuls le contexte d'une entreprise. Promotion du Patreon et d'un parcours payant en fin de vidéo."
   ],
-  "avis": "Intérêt limité pour les stagiaires en reconversion : le poste vise des profils expérimentés et les salaires cités concernent surtout les États-Unis. Les trois questions côté client (propriété de l'intégration, droits d'accès propres aux agents, capacité à couper le système) sont un bon repère pour la séance sur la sécurité et pour tout projet avec un prestataire. Le titre (« le client ne veut plus de consultants ») n'est pas démontré ; chiffres non sourcés et promotion d'une offre payante.",
+  "avis": "Présentation du métier de Forward Deployed Engineer, ingénieur d'un fournisseur d'IA installé chez le client, et de la difficulté du « dernier kilomètre » de l'intégration. Les trois questions à poser à un prestataire (qui possède l'intégration, droits d'accès propres aux agents, capacité à couper le système) sont un bon repère. Les salaires et chiffres ne sont pas sourcés, le titre (« le client ne veut plus de consultants ») n'est pas démontré, et une offre payante est promue en fin de vidéo.",
+  "avisStructure": "Intérêt limité pour des stagiaires en reconversion (poste pour profils expérimentés), mais les trois questions à poser à un prestataire sont un bon repère pour la sensibilisation à la sécurité.",
   "tags": [
    "métiers de l'ia",
    "intégration",
    "emploi",
    "dépendance fournisseur",
    "agents"
-  ],
-  "lot": "2026-11-10"
+  ]
  },
  {
   "id": "RaFC_oRBwF0",
   "titre": "Dépendance aux fournisseurs IA américains et alternative des modèles ouverts chinois",
   "chaine": "IA et Stratégie",
   "duree": 1803,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "fondamentaux",
+   "business",
    "local"
   ],
   "resume": "L'auteur soutient que les restrictions américaines sur les modèles de pointe (Fable, GPT 5.6) poussent les entreprises vers les modèles ouverts chinois, moins chers. Il estime que le vrai verrou est désormais le « harnais » (orchestration, contexte, outils) et conseille de le construire soi-même plutôt que de le louer.",
@@ -1591,27 +1695,30 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Recommandations : utiliser massivement les modèles intermédiaires, réserver les modèles de pointe aux tâches rares et à fort enjeu, éviter les engagements longs, mesurer quelle part du travail relève de chaque catégorie.",
    "Réserve de l'auteur lui-même : l'autohébergement n'est rentable qu'à gros volume, et la Chine pourrait cesser de publier ses poids. Mistral est cité comme option européenne ouverte."
   ],
-  "avis": "Utile pour la séance 1 (données, Cloud Act, dépendance à un fournisseur) et la séance 3 (pourquoi des modèles ouverts en local), en notant que l'auteur reconnaît lui-même que l'autohébergement est peu rentable pour une petite structure. Beaucoup de chiffres et d'exemples d'entreprises sont non sourcés, le ton est très géopolitique et spéculatif. La fin est un appel à rejoindre un Patreon payant.",
+  "avis": "L'auteur explique pourquoi des entreprises se tournent vers des modèles ouverts chinois moins chers, et soutient que la vraie dépendance tient désormais au « harnais » (contexte, outils, routage) plus qu'au modèle. Il rappelle le Cloud Act et reconnaît lui-même que l'autohébergement n'est rentable qu'à gros volume. Beaucoup de chiffres et d'exemples d'entreprises ne sont pas sourcés, les modèles cités sont invérifiables ici, et le ton est très géopolitique et spéculatif. Appel à rejoindre un Patreon payant.",
+  "avisStructure": "Utile pour parler données, Cloud Act et dépendance à un fournisseur, et pour expliquer l'intérêt de modèles ouverts en local, en notant que l'autohébergement est peu rentable pour une petite structure.",
+  "avisDev": "Éclaire le choix entre modèles de pointe et modèles ouverts, et l'idée que la dépendance tient surtout au harnais (contexte, outils, routage) ; beaucoup de chiffres et d'exemples non sourcés.",
   "tags": [
    "souveraineté",
    "modèles ouverts",
    "dépendance fournisseur",
    "cloud act",
    "coûts"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Éclaire le choix entre modèles de pointe et modèles ouverts, et l'idée que la dépendance tient surtout au harnais (contexte, outils, routage) ; beaucoup de chiffres et d'exemples non sourcés."
+  ]
  },
  {
   "id": "Vty3RsPRSSE",
   "titre": "Accenture : baisse en bourse, 22 000 départs et avenir des métiers d'intermédiation",
   "chaine": "IA et Stratégie",
   "duree": 1243,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 0,
   "usages": [
-   "metiers"
+   "metiers",
+   "business"
   ],
   "resume": "La vidéo analyse la chute boursière d'Accenture après ses résultats du 18 juin et ses 22 000 suppressions de postes. Thèse de l'auteur : l'IA réduit l'écart de savoir sur lequel vivent les intermédiaires, qui doivent se repositionner vers l'orchestration humains-agents.",
   "points": [
@@ -1623,27 +1730,29 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Exemple cité : KPMG aurait exigé de son auditeur Grant Thornton une baisse d'honoraires au nom des gains de l'IA. Selon l'auteur, les marges fondent avant les carnets de commandes.",
    "Cinq « refuges » proposés pour les métiers : jugement, contexte propriétaire, relations, gouvernance et confiance, contraintes du monde réel. Conseil : bâtir des preuves concrètes d'orchestration d'un processus avec l'IA."
   ],
-  "avis": "Bon éclairage sur l'évolution des métiers du conseil et de l'intermédiation, utile pour parler d'emploi et de reconversion avec les stagiaires, à condition de garder une distance : le cadrage est très favorable aux licenciements et le titre (« se reconvertir ou disparaître ») dramatise. Les chiffres financiers sont précis mais non sourcés à l'écran. Fin promotionnelle pour un Patreon et une formation « chef d'orchestre ».",
+  "avis": "Analyse de la chute boursière d'Accenture et de ses 22 000 suppressions de postes : selon l'auteur, l'IA réduit l'écart de savoir dont vivent les intermédiaires, qui doivent se repositionner. Les chiffres financiers sont précis mais non sourcés à l'écran, le cadrage est très favorable aux licenciements et le titre (« se reconvertir ou disparaître ») dramatise. Fin promotionnelle pour un Patreon et une formation payante.",
+  "avisStructure": "Bon support pour parler d'évolution des métiers et de reconversion avec les stagiaires, en gardant une distance critique sur le cadrage.",
   "tags": [
    "emploi",
    "reconversion",
    "conseil",
    "accenture",
    "compétences"
-  ],
-  "lot": "2026-11-10"
+  ]
  },
  {
   "id": "NWSqlblpWH4",
   "titre": "Le blocage de Fable 5 et Mythos par Washington et ses effets sur les modèles ouverts chinois",
   "chaine": "IA et Stratégie",
   "duree": 1630,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "fondamentaux",
-   "local"
+   "societe",
+   "actualite"
   ],
   "resume": "La vidéo rapporte qu'une directive américaine de contrôle à l'export a conduit Anthropic à couper l'accès à Fable 5 et Mythos pour tous ses clients. L'auteur y voit un règlement de comptes politique, un tournant de souveraineté, et un encouragement involontaire aux modèles ouverts chinois.",
   "points": [
@@ -1656,28 +1765,30 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Exercice proposé : lister ses processus critiques et noter pour chacun quel modèle le fait tourner et sous quelle juridiction.",
    "Risque souligné : un modèle ouvert autohébergé peut être débridé, et des versions sans garde-fou circulent ; elles peuvent servir à attaquer d'autres modèles."
   ],
-  "avis": "L'explication des deux couches de sécurité et l'exercice « quel modèle, sous quelle loi » sont réutilisables en séance 1 (sécurité, données) et en séance 3 (IA locale). Le récit politique repose en partie sur des rumeurs et une interprétation explicitement non documentée. Fin promotionnelle pour un Patreon.",
+  "avis": "La vidéo explique clairement les deux couches de sécurité d'un modèle (alignement dans les poids, filtres externes contournables) et propose un exercice simple : noter pour chaque usage quel modèle tourne et sous quelle loi. Elle rappelle aussi qu'un modèle ouvert autohébergé peut être débridé. Le récit politique sur le blocage des modèles repose en partie sur des rumeurs et sur une interprétation que l'auteur ne documente pas. Fin promotionnelle pour un Patreon.",
+  "avisStructure": "L'explication des couches de sécurité et l'exercice « quel modèle, sous quelle loi » sont réutilisables pour sensibiliser à la sécurité, aux données et à l'IA locale.",
+  "avisDev": "Explique les deux couches de sécurité d'un modèle (alignement dans les poids, classificateurs externes) et les risques des modèles ouverts débridés ; le récit politique repose en partie sur des rumeurs.",
   "tags": [
    "souveraineté",
    "contrôle export",
    "sécurité des modèles",
    "jailbreak",
    "modèles ouverts"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Explique les deux couches de sécurité d'un modèle (alignement dans les poids, classificateurs externes) et les risques des modèles ouverts débridés ; le récit politique repose en partie sur des rumeurs."
+  ]
  },
  {
   "id": "xYE9SLTtq2A",
   "titre": "Claude Fable 5 : test, tarification et passage au paiement à l'usage le 23 juin",
   "chaine": "IA et Stratégie",
   "duree": 2033,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "dev",
-   "copilot"
+   "actualite",
+   "business"
   ],
   "resume": "L'auteur teste Claude Fable 5 sur ses propres missions et le juge nettement supérieur, puis analyse sa sortie des abonnements au 23 juin comme un choix financier lié à l'entrée en bourse d'Anthropic. Il conseille le routage entre modèles, une solution de repli locale et une orchestration conforme aux exigences européennes.",
   "points": [
@@ -1690,28 +1801,30 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Selon la vidéo, les conditions de Fable imposeraient une conservation des données pendant 30 jours sans exception, ce qui poserait problème pour des données sensibles (santé, banque, administration).",
    "Conseils pratiques : faire valider un plan en lecture seule avant exécution, limiter les fichiers mis en contexte, repartir de sessions propres, demander des réponses courtes, et mesurer le coût par mission réussie."
   ],
-  "avis": "Les conseils de maîtrise des coûts et le point sur la facturation à l'usage de Copilot Studio et d'Agent 365 sont utiles pour la séance 2, à vérifier dans la documentation Microsoft avant usage. La mention de la conservation des données sur 30 jours concerne directement une structure médico-sociale, mais reste à vérifier. L'analyse financière est en partie spéculative, et la fin promeut un outil payant sur Patreon.",
+  "avis": "Test de Claude Fable 5 et analyse de son passage au paiement à l'usage, avec un ordre de grandeur du coût d'une mission à plusieurs agents et des conseils pour le limiter (plan validé avant exécution, contexte réduit, réponses courtes). La conservation des données pendant 30 jours, signalée par la vidéo, est à vérifier. Plusieurs chiffres viennent de l'éditeur ou ne sont pas sourcés, l'analyse financière est en partie spéculative, et la fin promeut un outil payant sur Patreon.",
+  "avisStructure": "Les conseils de maîtrise des coûts et le point sur la facturation à l'usage de Copilot Studio et d'Agent 365 sont utiles, à vérifier dans la documentation Microsoft ; la conservation des données sur 30 jours concerne directement une structure médico-sociale, sous réserve de vérification.",
+  "avisDev": "Donne un ordre de grandeur du coût d'une mission multi-agents au tarif API et des conseils pour le limiter (plan validé en lecture seule, contexte réduit, sessions propres) ; l'analyse financière est en partie spéculative.",
   "tags": [
    "claude",
    "tarification",
    "copilot studio",
    "coûts",
    "données sensibles"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Donne un ordre de grandeur du coût d'une mission multi-agents au tarif API et des conseils pour le limiter (plan validé en lecture seule, contexte réduit, sessions propres) ; l'analyse financière est en partie spéculative."
+  ]
  },
  {
   "id": "LoGyVMxqrUw",
   "titre": "DeepSeek V4 sur puces Huawei, GPT-5.5 et recomposition du marché de l'IA",
   "chaine": "IA et Stratégie",
   "duree": 2513,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 2,
   "usages": [
-   "fondamentaux",
-   "local"
+   "actualite",
+   "business"
   ],
   "resume": "La vidéo présente DeepSeek V4, optimisé pour les puces Huawei, comme l'équivalent de la montre à quartz face à l'horlogerie suisse : moins puissant mais beaucoup moins cher. Elle traite aussi de GPT-5.5, des difficultés de capacité d'Anthropic, de l'avance de Google et des licenciements dans la tech.",
   "points": [
@@ -1724,27 +1837,29 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Emploi : l'auteur relie les licenciements (Meta 10 %, Snap 16 %, Microsoft, etc.) à un transfert des salaires vers les dépenses d'infrastructure. Il cite comme exposés le support de premier niveau, la QA manuelle, le reporting récurrent et le management intermédiaire.",
    "Réserve de l'auteur sur les modèles chinois : censure inscrite dans les poids et difficultés de conformité en entreprise. Il mentionne la possibilité d'utiliser Open Code avec DeepSeek V4 en local pour garder ses sources privées."
   ],
-  "avis": "Utile pour la séance 3 (modèles ouverts, mixture of experts, local contre API, limites de conformité des modèles chinois) et pour le lien entre IA et emplois exposés, un sujet pour les stagiaires. Le titre accrocheur ne correspond pas au contenu : il s'agit d'un calcul ponctuel, pas d'une baisse de prix de 85 %. La vidéo commence par un extrait comique hors sujet, contient beaucoup de chiffres non sourcés ou issus des éditeurs, et se termine par un appel au Patreon.",
+  "avis": "Présentation de DeepSeek V4, conçu pour les puces Huawei, et de ce qu'il change sur le coût de l'IA, avec des notions utiles (mixture of experts, inférence, local contre service en ligne) et une réserve sur la censure des modèles chinois. Le titre est trompeur : le « 85 % moins cher » vient d'un calcul ponctuel de l'auteur, pas d'une baisse générale des prix. Beaucoup de chiffres sont non sourcés ou viennent des éditeurs, la vidéo s'ouvre sur un extrait comique hors sujet et se termine par un appel au Patreon.",
+  "avisStructure": "Utile pour expliquer modèles ouverts, local contre API et limites de conformité des modèles chinois, et pour parler des emplois exposés avec les stagiaires.",
+  "avisDev": "Présente l'architecture de DeepSeek V4 (mixture of experts, contexte long), le coût d'inférence et la possibilité de l'utiliser en local avec Open Code ; nombreux chiffres non sourcés ou issus des éditeurs.",
   "tags": [
    "deepseek",
    "modèles ouverts",
    "inférence",
    "emploi",
    "huawei"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Présente l'architecture de DeepSeek V4 (mixture of experts, contexte long), le coût d'inférence et la possibilité de l'utiliser en local avec Open Code ; nombreux chiffres non sourcés ou issus des éditeurs."
+  ]
  },
  {
   "id": "ZAn71J_0vn0",
   "titre": "Opus 4.7, Claude Mythos et rationnement du calcul chez Anthropic : une lecture critique",
   "chaine": "IA et Stratégie",
   "duree": 2197,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 1,
   "interet": 1,
   "dev": 2,
   "usages": [
-   "fondamentaux"
+   "actualite"
   ],
   "resume": "L'auteur présente Opus 4.7 comme une mise à jour mineure et soutient qu'Anthropic, en manque de serveurs avant son entrée en bourse, réduit en silence la qualité d'Opus pour réserver son calcul à Claude Mythos et à quelques grands partenaires. Selon lui, le discours de sécurité sert à justifier une barrière tarifaire.",
   "points": [
@@ -1757,7 +1872,8 @@ window.VEILLE = (window.VEILLE || []).concat([
    "L'auteur propose trois indicateurs pour tester sa thèse sur 12 mois : retour ou non de l'effort de réflexion d'Opus, écart de prix entre Mythos et Opus, et reprise ou non du même schéma d'accès restreint pour les prochains modèles.",
    "La vidéo se termine par un appel à rejoindre le Patreon payant de l'auteur."
   ],
-  "avis": "Peu exploitable tel quel : la thèse d'une stratégie cachée relève de la spéculation, et la plupart des chiffres de dégradation ne sont pas sourcés de façon vérifiable ; le titre promet un « secret » que la vidéo ne prouve pas. Une idée reste utile pour la séance sur l'IA locale : un service d'IA en ligne peut changer de comportement sans prévenir l'utilisateur. Promotion d'un Patreon payant.",
+  "avis": "L'auteur soutient qu'Anthropic réduit en silence la qualité d'Opus pour réserver son calcul à Claude Mythos ; c'est une thèse spéculative, et la plupart des chiffres de dégradation ne sont pas vérifiables. Les performances de Mythos viennent du rapport d'Anthropic, source intéressée, et le titre promet un « secret » que la vidéo ne prouve pas. Une idée reste utile : un service d'IA en ligne peut changer de comportement sans prévenir. Promotion d'un Patreon payant.",
+  "avisDev": "Rappelle, selon la vidéo, des signalements de baisse de qualité de Claude Code selon la charge et les annonces sur Mythos ; la thèse d'un bridage volontaire est spéculative et les chiffres ne sont pas vérifiables.",
   "tags": [
    "anthropic",
    "claude",
@@ -1765,21 +1881,21 @@ window.VEILLE = (window.VEILLE || []).concat([
    "tarification",
    "dépendance fournisseur",
    "spéculation"
-  ],
-  "lot": "2026-11-10",
-  "avisDev": "Rappelle, selon la vidéo, des signalements de baisse de qualité de Claude Code selon la charge et les annonces sur Mythos ; la thèse d'un bridage volontaire est spéculative et les chiffres ne sont pas vérifiables."
+  ]
  },
  {
   "id": "_2dMM0PtkMI",
   "titre": "Une grille personnelle de niveaux en IA : 5 compétences et une échelle sur 20",
   "chaine": "IA et Stratégie",
   "duree": 1669,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 1,
   "usages": [
    "metiers",
-   "fondamentaux"
+   "comprendre"
   ],
   "resume": "L'auteur propose sa propre grille pour situer une maîtrise de l'IA, sur le modèle des niveaux de langue A1-C2, avec cinq compétences pondérées et dix paliers de 0 à 20. Sa thèse : le prompting compte peu, le jugement critique, la stratégie et l'intégration dans le travail comptent beaucoup.",
   "points": [
@@ -1792,27 +1908,29 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Prédiction de l'auteur : le niveau qui vaut 12 aujourd'hui vaudra 8 dans six mois, car les outils se simplifient.",
    "La fin renvoie vers le site de l'auteur (méthode « arbre d'intention », audit de niveau, projet guidé Claude Code), présenté comme payant ou promotionnel."
   ],
-  "avis": "Utile pour la séance 1 : l'idée que vérifier une réponse compte plus que la formuler, et la distinction outil / usage, se transposent bien à des collègues non spécialistes. Réserves : la grille est une création personnelle sans validation, les seuils et coefficients ne sont pas chiffrés, et le titre annonce un test que la vidéo ne fait pas passer. La fin fait la promotion des contenus de l'auteur.",
+  "avis": "L'auteur propose une grille pour situer sa maîtrise de l'IA, avec l'idée que vérifier et juger une réponse compte plus que bien la formuler, et des conseils simples (définir le problème et le critère de réussite avant d'utiliser l'IA). La grille est une création personnelle sans validation, les seuils et coefficients ne sont pas chiffrés, et le titre annonce un test que la vidéo ne fait pas passer. La fin fait la promotion des contenus payants de l'auteur.",
+  "avisStructure": "L'idée que vérifier compte plus que formuler, et la distinction entre outil et usage, se transposent bien pour former des collègues non spécialistes.",
   "tags": [
    "compétences",
    "formation",
    "prompting",
    "esprit critique",
    "référentiel"
-  ],
-  "lot": "2026-11-10"
+  ]
  },
  {
   "id": "10xnIMsViSg",
   "titre": "Le prêt de 830 millions de dollars de Mistral AI et le financement des GPU par la dette",
   "chaine": "IA et Stratégie",
   "duree": 1698,
+  "lot": "2026-11-10",
   "categorie": "Analyse",
+  "public": 2,
   "interet": 2,
   "dev": 1,
   "usages": [
-   "fondamentaux",
-   "local"
+   "business",
+   "actualite"
   ],
   "resume": "La vidéo analyse l'emprunt bancaire de 830 millions de dollars de Mistral AI pour un centre de données près de Paris. L'auteur soutient que le fait marquant n'est pas la souveraineté mais l'acceptation par des banques des puces Nvidia comme garantie, dans un marché du calcul en pénurie.",
   "points": [
@@ -1825,14 +1943,14 @@ window.VEILLE = (window.VEILLE || []).concat([
    "Avis de l'auteur : Mistral aurait 12 à 18 mois de retard sur Claude et GPT en raisonnement général, mais serait le seul à réunir modèle, infrastructure et juridiction européenne. Il signale aussi l'objection d'un capital dominé par des fonds américains.",
    "Conseils et prédictions de l'auteur : vérifier si son fournisseur a intérêt à servir ses propres produits d'abord (exemple : Microsoft et Copilot), réserver de la capacité sur 12 à 24 mois, surveiller les prix HBM et les capacités de TSMC. La « prime d'assurance » de 15 à 20 % est non sourcée. Renvoi final vers un Patreon et un calculateur payant."
   ],
-  "avis": "Bon éclairage sur un acteur européen dont les modèles ouverts (Devstral, Ministral) intéressent la séance sur l'IA locale, et sur le lien entre coût du matériel et prix des services d'IA. Les conseils d'achat de capacité visent des entreprises tech, pas une association. Plusieurs chiffres ne sont pas vérifiables ici, la thèse de la pénurie durable est une prédiction, et la vidéo fait la promotion d'un Patreon payant.",
+  "avis": "La vidéo explique l'emprunt bancaire de 830 millions de dollars de Mistral AI et ce qu'il révèle : des banques acceptent des puces comme garantie, et le coût du matériel pèse sur le prix des services d'IA. Elle présente aussi les modèles ouverts de Mistral. Plusieurs chiffres ne sont pas vérifiables ici, la pénurie durable est une prédiction de l'auteur, les conseils d'achat de capacité visent des entreprises tech, et la vidéo fait la promotion d'un Patreon et d'un calculateur payants.",
+  "avisStructure": "Bon éclairage sur un acteur européen dont les modèles ouverts (Devstral, Ministral) intéressent une séance sur l'IA locale ; les conseils d'achat de capacité ne concernent pas une association.",
   "tags": [
    "mistral",
    "souveraineté",
    "infrastructure",
    "gpu",
    "financement"
-  ],
-  "lot": "2026-11-10"
+  ]
  }
 ]);
