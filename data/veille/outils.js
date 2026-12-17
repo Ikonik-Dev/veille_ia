@@ -1090,5 +1090,15 @@ window.OUTILS_VEILLE = [
   "videos": [
    "bub7d_XdSsI"
   ]
+ },
+ {
+  "nom": "Magnitude",
+  "quoi": "Dépôt GitHub qui fait tourner un gros modèle en local en répartissant ses experts entre carte graphique, mémoire et disque ; vitesse selon le matériel.",
+  "donnees": "Local",
+  "interet": 2,
+  "categorie": "IA locale",
+  "videos": [
+   "_UHon3s0HxU"
+  ]
  }
 ];
