@@ -1,4 +1,4 @@
-/* Veille — page #/veille et #/veille/<id> : chiffres, bascule structure / dev, tuiles par usage,
+/* Veille — page #/veille et #/veille/<id> : chiffres, trois lectures (pour tous, structure, dev), tuiles par usage,
    filtres, liste groupée par priorité, synthèse et panneau de fiche. */
 (function (VIA) {
   "use strict";
@@ -21,6 +21,7 @@
     var n = function (f) { return V.filter(f).length; };
     return '<ul class="stats">' +
       "<li><b>" + V.length + "</b><span>fiches</span></li>" +
+      "<li><b>" + n(function (v) { return v.public === 3; }) + "</b><span>à voir</span></li>" +
       "<li><b>" + n(function (v) { return v.interet === 3; }) + "</b><span>à voir pour la structure</span></li>" +
       "<li><b>" + n(function (v) { return v.dev === 3; }) + "</b><span>à tester pour le dev</span></li>" +
       (dernier ? "<li><b>" + n(function (v) { return v.lot === dernier; }) + "</b><span>ajoutées le " + u.esc(u.formatDate(dernier)) + "</span></li>" : "") +
@@ -93,12 +94,12 @@
     u.setNav("veille");
     document.title = "Veille vidéo — Veille IA";
     var meta = lotsEtChaines(), dernier = meta.lots[0] || "";
-    var lens = u.store("veille:lens") === "dev" ? "dev" : "structure";
+    var lens = m.LENS[u.store("veille:lens")] ? u.store("veille:lens") : "public";
     var state = { q: "", u: "", ch: "", lot: "", court: false, tri: "score" };
     var main = VIA.main;
 
     main.innerHTML =
-      '<section class="hero"><h1>Veille vidéo</h1><p>Des vidéos YouTube sur l\'IA, résumées à partir de leurs sous-titres. Chaque fiche a deux avis : son utilité pour la structure et son intérêt pour le développeur. Les affirmations des vidéos sont rapportées, pas validées.</p>' + statsHtml(dernier) + "</section>" +
+      '<section class="hero"><h1>Veille vidéo</h1><p>Des vidéos YouTube sur l\'IA, résumées à partir de leurs sous-titres. Chaque fiche a un avis pour tous, et deux lectures complémentaires : pour une structure qui forme ses équipes, et pour un développeur. Les affirmations des vidéos sont rapportées, pas validées.</p>' + statsHtml(dernier) + "</section>" +
       lensHtml(lens) +
       '<ul class="usages" id="usages"></ul>' +
       toolbarHtml(meta) +

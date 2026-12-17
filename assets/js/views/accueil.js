@@ -28,8 +28,8 @@
   function view() {
     u.setNav("accueil");
     document.title = "Veille IA — Formations et veille technique";
-    // Fiches d'intérêt élevé pour la structure, les plus récentes d'abord
-    var top = d.VEILLE.filter(function (v) { return v.interet === 3; })
+    // Fiches « à voir » pour tous, les plus récentes d'abord
+    var top = d.VEILLE.filter(function (v) { return v.public === 3; })
       .sort(function (a, b) { return b.lot.localeCompare(a.lot); });
     var cards = d.FORMATIONS.map(formationCard).join("");
     var nbF = d.FORMATIONS.length;
@@ -37,7 +37,7 @@
     VIA.main.innerHTML =
       '<section class="hero">' +
         "<h1>Ce que j'apprends sur l'IA, partagé avec l'équipe</h1>" +
-        "<p>Deux sources réunies : les formations suivies (notes structurées et outils présentés) et une veille sur des vidéos YouTube, chacune résumée avec un avis sur son utilité pour la structure.</p>" +
+        "<p>Deux sources réunies : les formations suivies (notes structurées et outils présentés) et une veille sur des vidéos YouTube, chacune résumée avec un avis.</p>" +
         '<ul class="stats">' +
           "<li><b>" + nbF + "</b><span>formation" + (nbF > 1 ? "s" : "") + "</span></li>" +
           "<li><b>" + d.VEILLE.length + "</b><span>fiches de veille</span></li>" +

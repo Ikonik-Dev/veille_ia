@@ -1,27 +1,39 @@
 /* Veille — règles de lecture des fiches, sans rendu HTML.
-   Deux lectures d'une même fiche : utilité pour la structure (champ interet) et intérêt pour le développeur (champ dev). */
+   Trois lectures d'une même fiche : pour tous (champ public), pour la structure (champ interet) et pour le développeur (champ dev). */
 (function (VIA) {
   "use strict";
   var u = VIA.u;
 
-  // Tuiles d'entrée ; « k » est la valeur du champ usages des fiches
+  // Tuiles d'entrée par thème ; « k » est la valeur du champ usages des fiches
   var USAGES = [
-    { k: "fondamentaux", label: "Fondamentaux et sécurité", sub: "Comprendre l'IA, vérifier, protéger les données" },
-    { k: "copilot", label: "Copilot", sub: "Microsoft 365 et Copilot Chat" },
-    { k: "local", label: "IA locale et RAG", sub: "Modèles sur nos machines, documents internes" },
-    { k: "metiers", label: "Métiers et compétences", sub: "Évolution du travail, compétences à acquérir" },
-    { k: "dev", label: "Développement", sub: "Agents de code, outils et techniques" }
+    { k: "comprendre", label: "Comprendre l'IA", sub: "Fonctionnement, limites, vocabulaire" },
+    { k: "actualite", label: "Actualité et modèles", sub: "Sorties, annonces, comparatifs" },
+    { k: "quotidien", label: "Outils du quotidien", sub: "Assistants, Copilot, productivité" },
+    { k: "creation", label: "Création", sub: "Image, vidéo, audio, design" },
+    { k: "local", label: "IA locale et données", sub: "Modèles chez soi, RAG, souveraineté" },
+    { k: "dev", label: "Développement", sub: "Agents de code, outils, techniques" },
+    { k: "metiers", label: "Travail et métiers", sub: "Emploi, compétences, formation" },
+    { k: "societe", label: "Société et sécurité", sub: "Arnaques, deepfakes, droit, éthique" },
+    { k: "business", label: "Business et économie", sub: "Entreprises, marchés, promesses" },
+    { k: "autres", label: "Autres sujets", sub: "Numérique hors IA" }
   ];
 
+  // Trois lectures d'une même fiche, chacune avec sa note
   var LENS = {
+    public: {
+      label: "Pour tous", prefixe: "Tous : ", top: "à voir",
+      score: function (v) { return v.public || 0; },
+      niveaux: { 3: "À voir", 2: "Intéressant", 1: "Secondaire", 0: "Secondaire" },
+      groupes: { 3: "À voir en priorité", 2: "Intéressant", 1: "Secondaire" }
+    },
     structure: {
-      label: "Pour la structure", prefixe: "", top: "à voir",
+      label: "Pour la structure", prefixe: "Structure : ", top: "à voir",
       score: function (v) { return v.interet || 0; },
       niveaux: { 3: "À voir", 2: "Contexte", 1: "Faible", 0: "Faible" },
       groupes: { 3: "À voir en priorité", 2: "Bon éclairage de contexte", 1: "Moins prioritaires" }
     },
     dev: {
-      label: "Pour mon dev", prefixe: "Dev : ", top: "à tester",
+      label: "Pour le dev", prefixe: "Dev : ", top: "à tester",
       score: function (v) { return v.dev || 0; },
       niveaux: { 3: "À tester", 2: "Utile", 1: "Marginal", 0: "Hors dev" },
       groupes: { 3: "À tester ou à approfondir", 2: "Bon éclairage technique", 1: "Peu ou pas technique" }
@@ -39,7 +51,7 @@
   function isCourt(v) { return !!(v.duree && v.duree < COURT); }
 
   function texte(v) {
-    return u.norm([v.titre, v.chaine, v.resume, v.avis, v.avisDev || "", (v.points || []).join(" "), (v.tags || []).join(" ")].join(" "));
+    return u.norm([v.titre, v.chaine, v.resume, v.avis, v.avisStructure || "", v.avisDev || "", (v.points || []).join(" "), (v.tags || []).join(" ")].join(" "));
   }
 
   // state : { q, u, ch, lot, court } ; ignoreUsage sert au calcul des compteurs des tuiles
