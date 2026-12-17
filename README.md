@@ -26,7 +26,7 @@ assets/js/
   views/veille/model.js          → thèmes, trois lectures (pour tous / structure / dev), filtres et tri (sans HTML)
   views/veille/fiche.js          → ligne de liste et fiche complète
   views/veille/panel.js          → panneau latéral
-  views/veille/index.js          → assemblage de la page Veille
+  views/veille/index.js          → page Veille : arrivée guidée (cette semaine, à voir, en bref, thèmes) et liste paginée
   views/animer/contenu.js        → onglets d'une séance ; animer/index.js → guide, horloge, clavier
   ui/header.js                   → thème clair / sombre, onglet Animer discret
   main.js                        → démarrage (chargé en dernier)
