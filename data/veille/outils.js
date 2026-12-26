@@ -71,7 +71,8 @@ window.OUTILS_VEILLE = [
   "categorie": "IA locale",
   "videos": [
    "MNFZoZUExSQ"
-  ]
+  ],
+  "essentielDev": true
  },
  {
   "nom": "OpenRouter",
@@ -148,7 +149,8 @@ window.OUTILS_VEILLE = [
    "GaYppkDHRMQ",
    "8UrUiW3gV-g",
    "T3LBqy8SnFU"
-  ]
+  ],
+  "essentielDev": true
  },
  {
   "nom": "Copilot Cowork",
@@ -198,7 +200,8 @@ window.OUTILS_VEILLE = [
   "categorie": "Agents & automatisation",
   "videos": [
    "dl-7TX31xO8",
-   "ADJj3VMFWmM"
+   "ADJj3VMFWmM",
+   "09VqSK9D9yU"
   ]
  },
  {
@@ -261,7 +264,8 @@ window.OUTILS_VEILLE = [
   "interet": 2,
   "categorie": "Développement",
   "videos": [
-   "LoGyVMxqrUw"
+   "LoGyVMxqrUw",
+   "0yB4y_ouqpQ"
   ]
  },
  {
@@ -406,7 +410,8 @@ window.OUTILS_VEILLE = [
   "categorie": "Agents & automatisation",
   "videos": [
    "post-8-repos",
-   "TQ36-U2r_FM"
+   "TQ36-U2r_FM",
+   "GtUjxhVbmro"
   ]
  },
  {
@@ -427,7 +432,8 @@ window.OUTILS_VEILLE = [
   "categorie": "Image & vidéo",
   "videos": [
    "x7ZVkvNfxk4",
-   "KwEmkBM-RQo"
+   "KwEmkBM-RQo",
+   "3o-78iDaolE"
   ]
  },
  {
@@ -732,7 +738,8 @@ window.OUTILS_VEILLE = [
   "interet": 3,
   "categorie": "Sécurité",
   "videos": [
-   "yABJeawdhWo"
+   "yABJeawdhWo",
+   "mEg81ZbIrlg"
   ]
  },
  {
@@ -744,7 +751,8 @@ window.OUTILS_VEILLE = [
   "videos": [
    "2Ti48KW51Gg",
    "BpEiVsIs1yU",
-   "QfrcerXKBtw"
+   "QfrcerXKBtw",
+   "gJGurMqeNRA"
   ]
  },
  {
@@ -777,7 +785,8 @@ window.OUTILS_VEILLE = [
    "PBydIj_m5n8",
    "h3nnaBEEqrY",
    "CdzKD9v5ysk",
-   "TI1RxOGLYb8"
+   "TI1RxOGLYb8",
+   "Z2dKbtYYgrY"
   ]
  },
  {
@@ -877,7 +886,8 @@ window.OUTILS_VEILLE = [
   "interet": 1,
   "categorie": "Modèles & accès",
   "videos": [
-   "fJTEUyC93jE"
+   "fJTEUyC93jE",
+   "9ZUlIiWJa0E"
   ]
  },
  {
@@ -887,7 +897,8 @@ window.OUTILS_VEILLE = [
   "interet": 2,
   "categorie": "Développement",
   "videos": [
-   "fJTEUyC93jE"
+   "fJTEUyC93jE",
+   "GtUjxhVbmro"
   ]
  },
  {
@@ -939,7 +950,8 @@ window.OUTILS_VEILLE = [
   "categorie": "Développement",
   "videos": [
    "78CsfHYxyOs"
-  ]
+  ],
+  "essentielDev": true
  },
  {
   "nom": "Playwright",
@@ -949,7 +961,8 @@ window.OUTILS_VEILLE = [
   "categorie": "Développement",
   "videos": [
    "78CsfHYxyOs"
-  ]
+  ],
+  "essentielDev": true
  },
  {
   "nom": "Ponytail",
@@ -958,7 +971,8 @@ window.OUTILS_VEILLE = [
   "interet": 1,
   "categorie": "Développement",
   "videos": [
-   "78CsfHYxyOs"
+   "78CsfHYxyOs",
+   "GtUjxhVbmro"
   ]
  },
  {
@@ -1100,5 +1114,207 @@ window.OUTILS_VEILLE = [
   "videos": [
    "_UHon3s0HxU"
   ]
+ },
+ {
+  "nom": "Unlimited SVG",
+  "quoi": "Modèle open source qui reconstruit une image en fichier SVG modifiable, avec des calques ; présenté comme assez petit pour tourner sur un ordinateur personnel.",
+  "donnees": "Local",
+  "interet": 1,
+  "categorie": "Image & vidéo",
+  "videos": [
+   "gdR3ddO1qOI"
+  ]
+ },
+ {
+  "nom": "ScreenWeaver",
+  "quoi": "Assistant qui découpe un chapitre de manga ou de BD en cases et en plans, pour l'animer ensuite avec un modèle vidéo (Kling).",
+  "donnees": "En ligne",
+  "interet": 1,
+  "categorie": "Image & vidéo",
+  "videos": [
+   "jmbLx_EKhPs"
+  ]
+ },
+ {
+  "nom": "Skydive (ChatGPT)",
+  "quoi": "Mode de ChatGPT qui voit l'écran en continu, entend la voix et pilote le Mac ; réservé à macOS et aux abonnements Pro ou Business, hors Europe selon les vidéos.",
+  "donnees": "En ligne",
+  "interet": 2,
+  "categorie": "Agents & automatisation",
+  "videos": [
+   "_E2803d_PCU",
+   "U53OAsDjFXI"
+  ]
+ },
+ {
+  "nom": "Freefall",
+  "quoi": "Alternative open source à Skydive pour piloter son ordinateur à la voix, avec le modèle de son choix, y compris local. Très récente.",
+  "donnees": "Variable",
+  "interet": 2,
+  "categorie": "Agents & automatisation",
+  "videos": [
+   "SoFWyKU7bNQ",
+   "_E2803d_PCU",
+   "9ZUlIiWJa0E"
+  ]
+ },
+ {
+  "nom": "GrokBot",
+  "quoi": "Application d'agents autonomes de xAI : assistant principal, équipes d'agents avec leur propre ordinateur dans le cloud, modèles d'agents à importer, routines.",
+  "donnees": "En ligne",
+  "interet": 1,
+  "categorie": "Agents & automatisation",
+  "videos": [
+   "WMN1Ugsb15E"
+  ]
+ },
+ {
+  "nom": "Napkin",
+  "quoi": "Skill Claude Code qui fait tenir à l'agent un carnet de ses propres erreurs pour ne pas les répéter.",
+  "donnees": "Variable",
+  "interet": 2,
+  "categorie": "Développement",
+  "videos": [
+   "GtUjxhVbmro"
+  ]
+ },
+ {
+  "nom": "Awesome Design MD",
+  "quoi": "Collection de fichiers DESIGN.md décrivant les règles de design de plus de 130 sites connus, à donner à un agent de code.",
+  "donnees": "Local",
+  "interet": 2,
+  "categorie": "Développement",
+  "videos": [
+   "GtUjxhVbmro"
+  ]
+ },
+ {
+  "nom": "Deep Agents (LangChain)",
+  "quoi": "Kit de développement de LangChain pour construire son agent : planification, contexte, sous-agents, middlewares pour les droits et la validation humaine, reprise via LangGraph.",
+  "donnees": "Variable",
+  "interet": 2,
+  "categorie": "Agents & automatisation",
+  "videos": [
+   "09VqSK9D9yU"
+  ]
+ },
+ {
+  "nom": "Ruflo",
+  "quoi": "Outil open source qui orchestre plus de 100 agents dans Claude Code avec une mémoire partagée et route chaque tâche vers un modèle adapté (gains annoncés non sourcés).",
+  "donnees": "Variable",
+  "interet": 1,
+  "categorie": "Développement",
+  "videos": [
+   "2lJrgb0qUDE"
+  ]
+ },
+ {
+  "nom": "Mistral 5 (Nano et Flash)",
+  "quoi": "Modèles ouverts de Mistral en mélange d'experts (environ 95 et 472 milliards de paramètres, 7 et 25 milliards actifs), exécutables en local avec assez de mémoire.",
+  "donnees": "Local",
+  "interet": 3,
+  "categorie": "IA locale",
+  "videos": [
+   "CoalkrlKVfU"
+  ]
+ },
+ {
+  "nom": "gstack",
+  "quoi": "Commandes pour Claude Code publiées par Garry Tan : challenger une idée avant de coder, relire le code, tester l'application dans un vrai navigateur.",
+  "donnees": "Variable",
+  "interet": 2,
+  "categorie": "Développement",
+  "videos": [
+   "NKl2gK3AkRk"
+  ]
+ },
+ {
+  "nom": "Skills de Matt Pocock",
+  "quoi": "Skills qui donnent des habitudes de développeur à un agent de code, notamment poser des questions avant de coder.",
+  "donnees": "Variable",
+  "interet": 2,
+  "categorie": "Développement",
+  "videos": [
+   "NKl2gK3AkRk"
+  ]
+ },
+ {
+  "nom": "Soup",
+  "quoi": "Outil open source pour adapter un modèle à ses données sur un ordinateur portable, en chargeant le modèle couche par couche (lent).",
+  "donnees": "Local",
+  "interet": 1,
+  "categorie": "IA locale",
+  "videos": [
+   "QVf-hYFnsMw"
+  ]
+ },
+ {
+  "nom": "Dots (ChatGPT)",
+  "quoi": "Agents proactifs dans ChatGPT, qui reviennent vers l'utilisateur sans qu'on le leur demande.",
+  "donnees": "En ligne",
+  "interet": 1,
+  "categorie": "Texte & assistants",
+  "videos": [
+   "gS0SX2VReJY"
+  ]
+ },
+ {
+  "nom": "Expo",
+  "quoi": "Outil open source pour créer une application mobile, l'essayer sur son téléphone par QR code et la compiler dans le cloud pour l'App Store.",
+  "donnees": "Variable",
+  "interet": 2,
+  "categorie": "Développement",
+  "videos": [
+   "gsnsTNWJles"
+  ]
+ },
+ {
+  "nom": "Kinetic",
+  "quoi": "Compétence de motion design pour Codex ou Claude Code : une phrase donne une vidéo animée et son code (nom à confirmer).",
+  "donnees": "Variable",
+  "interet": 1,
+  "categorie": "Image & vidéo",
+  "videos": [
+   "9ZUlIiWJa0E"
+  ]
+ },
+ {
+  "nom": "Picsart AI Playground",
+  "quoi": "Générateur de vidéos à partir d'un texte, présenté pour produire des comptines pour enfants en série.",
+  "donnees": "En ligne",
+  "interet": 1,
+  "categorie": "Image & vidéo",
+  "videos": [
+   "SsVrPZdHcK0"
+  ]
+ },
+ {
+  "nom": "Blender MCP",
+  "quoi": "Serveur MCP qui permet à Claude de construire et modifier une scène dans Blender.",
+  "donnees": "Local",
+  "interet": 1,
+  "categorie": "Image & vidéo",
+  "videos": [
+   "JdndHAgPmpQ"
+  ]
+ },
+ {
+  "nom": "Decepticon",
+  "quoi": "Agent open source (Apache-2.0) de test d'intrusion : il enchaîne reconnaissance, exploitation et élévation de privilèges dans un bac à sable Kali Linux. Demande Docker et Docker Compose ; se pilote en ligne de commande ou depuis Claude Code (MCP). Modèles en ligne ou Ollama en local. À n'utiliser que sur un système dont le propriétaire a donné une autorisation écrite, de préférence une copie de test sans données réelles.",
+  "donnees": "Variable",
+  "interet": 2,
+  "categorie": "Sécurité",
+  "essentielDev": true,
+  "videos": [],
+  "url": "https://github.com/BitterSecurity/Decepticon"
+ },
+ {
+  "nom": "prompts.chat",
+  "quoi": "Bibliothèque ouverte de prompts et de skills (ancien « Awesome ChatGPT Prompts »), avec un serveur MCP et un plugin Claude Code. Prompts dans le domaine public (CC0), code sous licence MIT. Peut s'héberger chez soi (Node.js et PostgreSQL). Contenus proposés par les utilisateurs : à relire avant usage, surtout les skills.",
+  "donnees": "Variable",
+  "interet": 2,
+  "categorie": "Texte & assistants",
+  "videos": [],
+  "url": "https://prompts.chat/"
  }
 ];
