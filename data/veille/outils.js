@@ -71,7 +71,8 @@ window.OUTILS_VEILLE = [
   "categorie": "IA locale",
   "videos": [
    "MNFZoZUExSQ"
-  ]
+  ],
+  "essentielDev": true
  },
  {
   "nom": "OpenRouter",
@@ -148,7 +149,8 @@ window.OUTILS_VEILLE = [
    "GaYppkDHRMQ",
    "8UrUiW3gV-g",
    "T3LBqy8SnFU"
-  ]
+  ],
+  "essentielDev": true
  },
  {
   "nom": "Copilot Cowork",
@@ -948,7 +950,8 @@ window.OUTILS_VEILLE = [
   "categorie": "Développement",
   "videos": [
    "78CsfHYxyOs"
-  ]
+  ],
+  "essentielDev": true
  },
  {
   "nom": "Playwright",
@@ -958,7 +961,8 @@ window.OUTILS_VEILLE = [
   "categorie": "Développement",
   "videos": [
    "78CsfHYxyOs"
-  ]
+  ],
+  "essentielDev": true
  },
  {
   "nom": "Ponytail",
@@ -1283,5 +1287,24 @@ window.OUTILS_VEILLE = [
   "videos": [
    "JdndHAgPmpQ"
   ]
+ },
+ {
+  "nom": "Decepticon",
+  "quoi": "Agent open source (Apache-2.0) de test d'intrusion : il enchaîne reconnaissance, exploitation et élévation de privilèges dans un bac à sable Kali Linux. Demande Docker et Docker Compose ; se pilote en ligne de commande ou depuis Claude Code (MCP). Modèles en ligne ou Ollama en local. À n'utiliser que sur un système dont le propriétaire a donné une autorisation écrite, de préférence une copie de test sans données réelles.",
+  "donnees": "Variable",
+  "interet": 2,
+  "categorie": "Sécurité",
+  "essentielDev": true,
+  "videos": [],
+  "url": "https://github.com/BitterSecurity/Decepticon"
+ },
+ {
+  "nom": "prompts.chat",
+  "quoi": "Bibliothèque ouverte de prompts et de skills (ancien « Awesome ChatGPT Prompts »), avec un serveur MCP et un plugin Claude Code. Prompts dans le domaine public (CC0), code sous licence MIT. Peut s'héberger chez soi (Node.js et PostgreSQL). Contenus proposés par les utilisateurs : à relire avant usage, surtout les skills.",
+  "donnees": "Variable",
+  "interet": 2,
+  "categorie": "Texte & assistants",
+  "videos": [],
+  "url": "https://prompts.chat/"
  }
 ];

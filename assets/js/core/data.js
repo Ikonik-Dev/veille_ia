@@ -17,7 +17,7 @@
     function cle(nom) { return u.norm(nom).replace(/[^a-z0-9]/g, ""); }
     deFormations.forEach(function (o) {
       var x = { nom: o.nom, url: o.url, categorie: o.categorie, description: o.description, aVerifier: o.aVerifier,
-        formations: (o.formations || []).slice(), videos: [], interet: o.interet || 0, donnees: o.donnees || "" };
+        formations: (o.formations || []).slice(), videos: [], interet: o.interet || 0, donnees: o.donnees || "", essentielDev: !!o.essentielDev };
       index[cle(o.nom)] = x; out.push(x);
     });
     deVeille.forEach(function (o) {
@@ -27,10 +27,11 @@
         x.interet = Math.max(x.interet, o.interet || 0);
         if (!x.donnees) x.donnees = o.donnees || "";
         if (!x.url && o.url) x.url = o.url;
+        if (o.essentielDev) x.essentielDev = true;
         return;
       }
       x = { nom: o.nom, url: o.url || "", categorie: o.categorie || "Repéré en veille", description: o.quoi,
-        formations: [], videos: (o.videos || []).slice(), interet: o.interet || 0, donnees: o.donnees || "" };
+        formations: [], videos: (o.videos || []).slice(), interet: o.interet || 0, donnees: o.donnees || "", essentielDev: !!o.essentielDev };
       index[k] = x; out.push(x);
     });
     return out;

@@ -45,11 +45,13 @@
     var cats = [];
     d.OUTILS.forEach(function (o) { if (cats.indexOf(o.categorie) === -1) cats.push(o.categorie); });
     cats.sort(function (a, b) { return a.localeCompare(b, "fr"); });
+    var essentiels = d.OUTILS.filter(function (o) { return o.essentielDev; }).sort(compare);
     var state = { q: "", cat: "", src: "", data: "" };
     var main = VIA.main;
 
     main.innerHTML =
       '<section class="hero"><h1>Boîte à outils</h1><p>Les outils présentés en formation ou repérés en veille. L\'indication « Local / Variable / En ligne » dit où partent les données. Avant d\'y mettre des données de personnes accompagnées ou de collègues : vérifier avec le DPO.</p></section>' +
+      (essentiels.length ? '<section class="tools-featured" aria-label="Outils essentiels pour le dev"><h2>Outils essentiels pour le dev</h2><p class="featured-sub">À connaître en priorité pour développer avec l\'IA. Épinglés à la main, affichés en haut quels que soient les filtres.</p>' + grid(essentiels) + "</section>" : "") +
       '<div class="toolbar">' +
         '<input class="search" type="search" placeholder="Rechercher un outil, un usage…" aria-label="Rechercher un outil">' +
         '<div class="chips" role="group" aria-label="Filtrer par origine">' +
@@ -69,6 +71,7 @@
     function render() {
       var q = u.norm(state.q);
       var arr = d.OUTILS.filter(function (o) {
+        if (o.essentielDev) return false;
         if (state.cat && o.categorie !== state.cat) return false;
         if (state.data && o.donnees !== state.data) return false;
         if (state.src === "f" && !o.formations.length) return false;
