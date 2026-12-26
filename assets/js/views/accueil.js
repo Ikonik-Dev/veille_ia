@@ -28,8 +28,8 @@
   function view() {
     u.setNav("accueil");
     document.title = "Veille IA — Formations et veille technique";
-    // Fiches « à voir » pour tous, les plus récentes d'abord
-    var top = d.VEILLE.filter(function (v) { return v.public === 3; })
+    // Fiches « à tester » pour le dev, les plus récentes d'abord
+    var top = d.VEILLE.filter(function (v) { return v.dev === 3; })
       .sort(function (a, b) { return b.lot.localeCompare(a.lot); });
     var cards = d.FORMATIONS.map(formationCard).join("");
     var nbF = d.FORMATIONS.length;
@@ -46,7 +46,7 @@
       "</section>" +
       '<div class="section-title"><h2>Formations suivies</h2><a href="#/outils">Voir la boîte à outils →</a></div>' +
       (cards ? '<ol class="timeline">' + cards + "</ol>" : '<p class="empty">Aucune formation pour le moment.</p>') +
-      '<div class="section-title"><h2>Veille : les vidéos à voir en priorité</h2><a href="#/veille">Toute la veille →</a></div>' +
+      '<div class="section-title"><h2>Veille : à tester ou à approfondir</h2><a href="#/veille">Toute la veille →</a></div>' +
       (top.length ? '<ul class="vlist">' + top.map(ficheResume).join("") + "</ul>" : '<p class="empty">Aucune fiche pour le moment.</p>');
   }
 
