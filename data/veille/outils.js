@@ -1290,12 +1290,21 @@ window.OUTILS_VEILLE = [
  },
  {
   "nom": "Decepticon",
-  "quoi": "Framework open source (Apache-2.0) de red team piloté par IA : 16 agents spécialisés (reconnaissance, exploitation, Active Directory, cloud…) qui s'exécutent dans une sandbox Kali conteneurisée, pilotables en ligne de commande ou via MCP depuis Claude Code. Pour des tests d'intrusion autorisés, sur ses propres systèmes uniquement. Modèles au choix : Anthropic, OpenAI, Gemini ou Ollama en local.",
+  "quoi": "Agent open source (Apache-2.0) de test d'intrusion : il enchaîne reconnaissance, exploitation et élévation de privilèges dans un bac à sable Kali Linux. Demande Docker et Docker Compose ; se pilote en ligne de commande ou depuis Claude Code (MCP). Modèles en ligne ou Ollama en local. À n'utiliser que sur un système dont le propriétaire a donné une autorisation écrite, de préférence une copie de test sans données réelles.",
   "donnees": "Variable",
   "interet": 2,
   "categorie": "Sécurité",
   "essentielDev": true,
   "videos": [],
   "url": "https://github.com/BitterSecurity/Decepticon"
+ },
+ {
+  "nom": "prompts.chat",
+  "quoi": "Bibliothèque ouverte de prompts et de skills (ancien « Awesome ChatGPT Prompts »), avec un serveur MCP et un plugin Claude Code. Prompts dans le domaine public (CC0), code sous licence MIT. Peut s'héberger chez soi (Node.js et PostgreSQL). Contenus proposés par les utilisateurs : à relire avant usage, surtout les skills.",
+  "donnees": "Variable",
+  "interet": 2,
+  "categorie": "Texte & assistants",
+  "videos": [],
+  "url": "https://prompts.chat/"
  }
 ];
