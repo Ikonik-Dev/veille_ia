@@ -1,5 +1,5 @@
 /* Veille — règles de lecture des fiches, sans rendu HTML.
-   Trois lectures d'une même fiche : pour tous (champ public), pour la structure (champ interet) et pour le développeur (champ dev). */
+   Trois lectures d'une même fiche : pour le développeur (champ dev, lecture par défaut), pour tous (champ public) et pour la structure (champ interet). */
 (function (VIA) {
   "use strict";
   var u = VIA.u;
@@ -20,6 +20,12 @@
 
   // Trois lectures d'une même fiche, chacune avec sa note
   var LENS = {
+    dev: {
+      label: "Pour le dev", prefixe: "Dev : ", top: "à tester",
+      score: function (v) { return v.dev || 0; },
+      niveaux: { 3: "À tester", 2: "Utile", 1: "Marginal", 0: "Hors dev" },
+      groupes: { 3: "À tester ou à approfondir", 2: "Bon éclairage technique", 1: "Peu ou pas technique" }
+    },
     public: {
       label: "Pour tous", prefixe: "Tous : ", top: "à voir",
       score: function (v) { return v.public || 0; },
@@ -31,12 +37,6 @@
       score: function (v) { return v.interet || 0; },
       niveaux: { 3: "À voir", 2: "Contexte", 1: "Faible", 0: "Faible" },
       groupes: { 3: "À voir en priorité", 2: "Bon éclairage de contexte", 1: "Moins prioritaires" }
-    },
-    dev: {
-      label: "Pour le dev", prefixe: "Dev : ", top: "à tester",
-      score: function (v) { return v.dev || 0; },
-      niveaux: { 3: "À tester", 2: "Utile", 1: "Marginal", 0: "Hors dev" },
-      groupes: { 3: "À tester ou à approfondir", 2: "Bon éclairage technique", 1: "Peu ou pas technique" }
     }
   };
 

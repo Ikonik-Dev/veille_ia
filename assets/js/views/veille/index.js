@@ -1,6 +1,6 @@
 /* Veille — page #/veille et #/veille/<id>.
    Deux modes : l'arrivée (cette semaine, à voir, en bref, thèmes) et la liste (un thème, une recherche,
-   toute la veille), paginée par 20. La lecture choisie (pour tous / structure / dev) vaut pour les deux. */
+   toute la veille), paginée par 20. La lecture choisie (dev / pour tous / structure) vaut pour les deux. */
 (function (VIA) {
   "use strict";
   var u = VIA.u, d = VIA.data, m = VIA.veille.model, fiche = VIA.veille.fiche;
@@ -166,13 +166,13 @@
     u.setNav("veille");
     document.title = "Veille vidéo — Veille IA";
     var meta = lotsEtChaines(), dernier = meta.lots[0] || "";
-    var lens = m.LENS[u.store("veille:lens")] ? u.store("veille:lens") : "public";
+    var lens = m.LENS[u.store("veille:lens")] ? u.store("veille:lens") : "dev";
     var vide = { mode: "accueil", q: "", u: "", ch: "", lot: "", court: false, tri: "score", top: false, shown: PAGE };
     var state = Object.assign({}, vide);
     var main = VIA.main;
 
     main.innerHTML =
-      '<section class="hero vhero"><h1>Veille vidéo</h1><p>' + d.VEILLE.length + " vidéos sur l'IA, résumées à partir de leurs sous-titres et notées pour trois lectures : pour tous, pour une structure qui forme ses équipes, pour un développeur. Les affirmations des vidéos sont rapportées, pas validées.</p></section>" +
+      '<section class="hero vhero"><h1>Veille vidéo</h1><p>' + d.VEILLE.length + " vidéos sur l'IA, résumées à partir de leurs sous-titres et notées pour trois lectures : pour un développeur, pour tous, pour une structure qui forme ses équipes. Les affirmations des vidéos sont rapportées, pas validées.</p></section>" +
       '<div id="vtop"></div><div id="vbody"></div>' +
       VIA.veille.panel.html();
 

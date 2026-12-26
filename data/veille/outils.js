@@ -139,7 +139,7 @@ window.OUTILS_VEILLE = [
   "nom": "Claude Code",
   "quoi": "Agent de code en terminal qui lit un fichier de consignes CLAUDE.md à chaque session.",
   "donnees": "En ligne",
-  "interet": 2,
+  "interet": 3,
   "categorie": "Développement",
   "videos": [
    "8ZJI4uCp6bA",
@@ -176,7 +176,7 @@ window.OUTILS_VEILLE = [
   "nom": "Dependency-Track",
   "quoi": "Suit dans le temps les composants et leurs failles à partir des nomenclatures logicielles.",
   "donnees": "Local",
-  "interet": 2,
+  "interet": 3,
   "categorie": "Sécurité",
   "videos": [
    "wpcMuC090N4"
@@ -186,7 +186,7 @@ window.OUTILS_VEILLE = [
   "nom": "git worktree",
   "quoi": "Copie de travail isolée par tâche pour que plusieurs agents ne modifient pas les mêmes fichiers.",
   "donnees": "Local",
-  "interet": 2,
+  "interet": 3,
   "categorie": "Développement",
   "videos": [
    "8ZJI4uCp6bA"
@@ -196,7 +196,7 @@ window.OUTILS_VEILLE = [
   "nom": "Hermes Agent",
   "quoi": "Harnais d'agent open source avec mémoire, tâches planifiées et compétences, piloté par messagerie.",
   "donnees": "Variable",
-  "interet": 2,
+  "interet": 3,
   "categorie": "Agents & automatisation",
   "videos": [
    "dl-7TX31xO8",
@@ -249,7 +249,7 @@ window.OUTILS_VEILLE = [
   "nom": "n8n",
   "quoi": "Automatise des enchaînements de tâches ; peut appeler un modèle local comme agent.",
   "donnees": "Variable",
-  "interet": 2,
+  "interet": 3,
   "categorie": "Agents & automatisation",
   "videos": [
    "CItBUagS0-w",
@@ -261,7 +261,7 @@ window.OUTILS_VEILLE = [
   "nom": "Open Code",
   "quoi": "Agent de code cité comme alternative à Claude Code pour utiliser un modèle local.",
   "donnees": "Variable",
-  "interet": 2,
+  "interet": 3,
   "categorie": "Développement",
   "videos": [
    "LoGyVMxqrUw",
@@ -292,7 +292,7 @@ window.OUTILS_VEILLE = [
   "nom": "Skill d'audit de Cloudflare",
   "quoi": "Des agents cherchent les failles d'une application, un agent sceptique confirme ou écarte chacune.",
   "donnees": "Variable",
-  "interet": 2,
+  "interet": 3,
   "categorie": "Sécurité",
   "videos": [
    "hyoonDrL1LU"
@@ -312,7 +312,7 @@ window.OUTILS_VEILLE = [
   "nom": "vLLM",
   "quoi": "Moteur d'inférence optimisé pour servir beaucoup de requêtes en parallèle.",
   "donnees": "Local",
-  "interet": 2,
+  "interet": 3,
   "categorie": "IA locale",
   "videos": [
    "rVC-86vbVpk"
@@ -355,7 +355,7 @@ window.OUTILS_VEILLE = [
   "nom": "Claude Code Security",
   "quoi": "Outil d'Anthropic en aperçu de recherche qui analyse le code source, signale des failles et propose des correctifs.",
   "donnees": "En ligne",
-  "interet": 1,
+  "interet": 3,
   "categorie": "Sécurité",
   "videos": [
    "l0IKxKpJ968"
@@ -365,7 +365,7 @@ window.OUTILS_VEILLE = [
   "nom": "Codex (OpenAI)",
   "quoi": "Espace de travail agentique d'OpenAI capable de piloter un navigateur ou macOS, testé par l'auteur.",
   "donnees": "En ligne",
-  "interet": 1,
+  "interet": 2,
   "categorie": "Développement",
   "videos": [
    "LoGyVMxqrUw"
@@ -385,7 +385,7 @@ window.OUTILS_VEILLE = [
   "nom": "Docker Desktop",
   "quoi": "Fait tourner des conteneurs de développement ; l'auteur conseille de baisser la mémoire qu'il réserve par défaut.",
   "donnees": "Local",
-  "interet": 1,
+  "interet": 2,
   "categorie": "Développement",
   "videos": [
    "IHs3jiBz6yU"
@@ -552,7 +552,7 @@ window.OUTILS_VEILLE = [
   "nom": "OpenClaw",
   "quoi": "Framework open source pour faire tourner des agents personnels autour d'un modèle de langage.",
   "donnees": "Variable",
-  "interet": 1,
+  "interet": 2,
   "categorie": "Agents & automatisation",
   "videos": [
    "1l6-lOKL5l0",
@@ -583,7 +583,7 @@ window.OUTILS_VEILLE = [
   "nom": "Scrapy",
   "quoi": "Framework Python open source pour collecter et extraire des données de sites web.",
   "donnees": "Local",
-  "interet": 1,
+  "interet": 2,
   "categorie": "Développement",
   "videos": [
    "rYUItp5ykvg"
@@ -603,7 +603,7 @@ window.OUTILS_VEILLE = [
   "nom": "Tailscale",
   "quoi": "Relie deux machines par un réseau privé virtuel pour déporter les agents sur un ancien ordinateur sans ouvrir de ports.",
   "donnees": "Variable",
-  "interet": 1,
+  "interet": 2,
   "categorie": "Sécurité",
   "videos": [
    "IHs3jiBz6yU"
@@ -675,7 +675,7 @@ window.OUTILS_VEILLE = [
   "nom": "Testcontainers",
   "quoi": "Lance de vraies bases de données ou API dans des conteneurs pendant les tests d'intégration, pour vérifier qu'un programme communique bien avec l'extérieur.",
   "donnees": "Local",
-  "interet": 1,
+  "interet": 2,
   "categorie": "Développement",
   "videos": [
    "AiytemqB_F0"
@@ -946,7 +946,7 @@ window.OUTILS_VEILLE = [
   "nom": "Context7",
   "quoi": "Plugin qui fournit à Claude Code la documentation à jour des bibliothèques utilisées.",
   "donnees": "Variable",
-  "interet": 2,
+  "interet": 3,
   "categorie": "Développement",
   "videos": [
    "78CsfHYxyOs"
@@ -957,7 +957,7 @@ window.OUTILS_VEILLE = [
   "nom": "Playwright",
   "quoi": "Pilote un vrai navigateur pour que l'agent teste les pages d'un site comme un visiteur.",
   "donnees": "Local",
-  "interet": 2,
+  "interet": 3,
   "categorie": "Développement",
   "videos": [
    "78CsfHYxyOs"
@@ -968,7 +968,7 @@ window.OUTILS_VEILLE = [
   "nom": "Ponytail",
   "quoi": "Plugin Claude Code qui ferait vérifier qu'un code est utile ou n'existe pas déjà avant de l'écrire.",
   "donnees": "Variable",
-  "interet": 1,
+  "interet": 2,
   "categorie": "Développement",
   "videos": [
    "78CsfHYxyOs",
@@ -999,7 +999,7 @@ window.OUTILS_VEILLE = [
   "nom": "Reverse API Engineer",
   "quoi": "Outil open source : un agent navigue sur un site puis génère un outil réutilisable pour en extraire les données.",
   "donnees": "Variable",
-  "interet": 1,
+  "interet": 2,
   "categorie": "Agents & automatisation",
   "videos": [
    "VBwY5-4wbHM"
@@ -1039,7 +1039,7 @@ window.OUTILS_VEILLE = [
   "nom": "llama.cpp",
   "quoi": "Moteur d'inférence open source pour faire tourner en local des modèles quantifiés (format GGUF).",
   "donnees": "Local",
-  "interet": 2,
+  "interet": 3,
   "categorie": "IA locale",
   "videos": [
    "1G9SWVxtwj0"
@@ -1192,7 +1192,7 @@ window.OUTILS_VEILLE = [
   "nom": "Deep Agents (LangChain)",
   "quoi": "Kit de développement de LangChain pour construire son agent : planification, contexte, sous-agents, middlewares pour les droits et la validation humaine, reprise via LangGraph.",
   "donnees": "Variable",
-  "interet": 2,
+  "interet": 3,
   "categorie": "Agents & automatisation",
   "videos": [
    "09VqSK9D9yU"

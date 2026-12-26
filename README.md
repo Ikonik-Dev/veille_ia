@@ -3,7 +3,7 @@
 Site statique (HTML, CSS, JavaScript, sans dépendance) qui réunit deux sources pour l'équipe :
 
 - les **formations IA suivies** : notes structurées, points à retenir, outils présentés ;
-- une **veille sur des vidéos YouTube**, pour toute personne curieuse de l'IA : une fiche par vidéo liée à l'IA ou au numérique, avec un avis et trois notes (pour tous, pour une structure qui forme ses équipes, pour un développeur).
+- une **veille sur des vidéos YouTube**, pour toute personne curieuse de l'IA : une fiche par vidéo liée à l'IA ou au numérique, avec un avis et trois notes (pour un développeur, pour tous, pour une structure qui forme ses équipes).
 
 Les outils des deux sources sont regroupés dans une seule boîte à outils.
 
@@ -23,7 +23,7 @@ assets/js/
   core/data.js                   → accès aux données, fusion des outils formations + veille
   core/router.js                 → navigation par ancre (#/page/…) ; chaque vue s'y enregistre
   views/accueil.js, formation.js, outils.js, methode.js
-  views/veille/model.js          → thèmes, trois lectures (pour tous / structure / dev), filtres et tri (sans HTML)
+  views/veille/model.js          → thèmes, trois lectures (dev par défaut / pour tous / structure), filtres et tri (sans HTML)
   views/veille/fiche.js          → ligne de liste et fiche complète
   views/veille/panel.js          → panneau latéral
   views/veille/index.js          → page Veille : arrivée guidée (cette semaine, à voir, en bref, thèmes) et liste paginée
@@ -91,6 +91,8 @@ Thèmes (`usages`) : `comprendre` (fonctionnement, limites, vocabulaire), `actua
 Pour un post (pas une vidéo), ajouter `"url": "https://www.youtube.com/post/…"`.
 
 Un outil cité dans une vidéo s'ajoute dans `window.OUTILS_VEILLE` (`data/veille/outils.js`) avec `nom`, `quoi`, `donnees` (`Local`, `Variable` ou `En ligne`), `interet`, `categorie` et `videos` (la liste des identifiants). S'il existe déjà côté formations sous le même nom, les deux sont fusionnés automatiquement ; sinon, utiliser `alias` pour indiquer le nom côté formations.
+
+L'`interet` d'un outil se juge d'abord du point de vue du développeur, jamais à la baisse parce que l'outil sert peu à la structure.
 
 Champ optionnel `"essentielDev": true` : épingle l'outil dans la section « Outils essentiels pour le dev », affichée en haut de la boîte à outils quels que soient les filtres (liste choisie à la main, hors du reste de la grille).
 
