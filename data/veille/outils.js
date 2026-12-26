@@ -1106,6 +1106,16 @@ window.OUTILS_VEILLE = [
   ]
  },
  {
+  "nom": "Magnitude",
+  "quoi": "Dépôt GitHub qui fait tourner un gros modèle en local en répartissant ses experts entre carte graphique, mémoire et disque ; vitesse selon le matériel.",
+  "donnees": "Local",
+  "interet": 2,
+  "categorie": "IA locale",
+  "videos": [
+   "_UHon3s0HxU"
+  ]
+ },
+ {
   "nom": "Unlimited SVG",
   "quoi": "Modèle open source qui reconstruit une image en fichier SVG modifiable, avec des calques ; présenté comme assez petit pour tourner sur un ordinateur personnel.",
   "donnees": "Local",
