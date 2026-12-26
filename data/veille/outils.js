@@ -1302,7 +1302,7 @@ window.OUTILS_VEILLE = [
   "nom": "Decepticon",
   "quoi": "Agent open source (Apache-2.0) de test d'intrusion : il enchaîne reconnaissance, exploitation et élévation de privilèges dans un bac à sable Kali Linux. Demande Docker et Docker Compose ; se pilote en ligne de commande ou depuis Claude Code (MCP). Modèles en ligne ou Ollama en local. À n'utiliser que sur un système dont le propriétaire a donné une autorisation écrite, de préférence une copie de test sans données réelles.",
   "donnees": "Variable",
-  "interet": 2,
+  "interet": 3,
   "categorie": "Sécurité",
   "essentielDev": true,
   "videos": [],
