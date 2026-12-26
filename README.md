@@ -92,6 +92,8 @@ Pour un post (pas une vidéo), ajouter `"url": "https://www.youtube.com/post/…
 
 Un outil cité dans une vidéo s'ajoute dans `window.OUTILS_VEILLE` (`data/veille/outils.js`) avec `nom`, `quoi`, `donnees` (`Local`, `Variable` ou `En ligne`), `interet`, `categorie` et `videos` (la liste des identifiants). S'il existe déjà côté formations sous le même nom, les deux sont fusionnés automatiquement ; sinon, utiliser `alias` pour indiquer le nom côté formations.
 
+Champ optionnel `"essentielDev": true` : épingle l'outil dans la section « Outils essentiels pour le dev », affichée en haut de la boîte à outils quels que soient les filtres (liste choisie à la main, hors du reste de la grille).
+
 Avant de publier : `node tools/check.js` (ids uniques, champs obligatoires, valeurs autorisées, lots bien chargés par `index.html`).
 
 ## Publier sur GitHub Pages

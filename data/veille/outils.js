@@ -71,7 +71,8 @@ window.OUTILS_VEILLE = [
   "categorie": "IA locale",
   "videos": [
    "MNFZoZUExSQ"
-  ]
+  ],
+  "essentielDev": true
  },
  {
   "nom": "OpenRouter",
@@ -148,7 +149,8 @@ window.OUTILS_VEILLE = [
    "GaYppkDHRMQ",
    "8UrUiW3gV-g",
    "T3LBqy8SnFU"
-  ]
+  ],
+  "essentielDev": true
  },
  {
   "nom": "Copilot Cowork",
@@ -948,7 +950,8 @@ window.OUTILS_VEILLE = [
   "categorie": "Développement",
   "videos": [
    "78CsfHYxyOs"
-  ]
+  ],
+  "essentielDev": true
  },
  {
   "nom": "Playwright",
@@ -958,7 +961,8 @@ window.OUTILS_VEILLE = [
   "categorie": "Développement",
   "videos": [
    "78CsfHYxyOs"
-  ]
+  ],
+  "essentielDev": true
  },
  {
   "nom": "Ponytail",
@@ -1283,5 +1287,15 @@ window.OUTILS_VEILLE = [
   "videos": [
    "JdndHAgPmpQ"
   ]
+ },
+ {
+  "nom": "Decepticon",
+  "quoi": "Framework open source (Apache-2.0) de red team piloté par IA : 16 agents spécialisés (reconnaissance, exploitation, Active Directory, cloud…) qui s'exécutent dans une sandbox Kali conteneurisée, pilotables en ligne de commande ou via MCP depuis Claude Code. Pour des tests d'intrusion autorisés, sur ses propres systèmes uniquement. Modèles au choix : Anthropic, OpenAI, Gemini ou Ollama en local.",
+  "donnees": "Variable",
+  "interet": 2,
+  "categorie": "Sécurité",
+  "essentielDev": true,
+  "videos": [],
+  "url": "https://github.com/BitterSecurity/Decepticon"
  }
 ];
